@@ -1,0 +1,2001 @@
+order_id,customer_id,customer_name,city,category,product,quantity,unit_price,discount_percent,discount_amount,total_amount,payment_method,order_date
+1,328,Rahul,Chennai,Home,Table,2,9344,0,0.0,18688.0,UPI,2025-10-30
+2,217,Bala,Chennai,Electronics,Mobile,2,33318,20,13327.2,53308.8,UPI,2025-10-15
+3,102,Anjali,Mumbai,Fashion,Jacket,5,18431,0,0.0,92155.0,Credit Card,2025-12-24
+4,217,Sneha,Bengaluru,Fashion,Jeans,3,6898,0,0.0,20694.0,Cash on Delivery,2025-02-19
+5,184,Sneha,Delhi,Home,Chair,4,35342,0,0.0,141368.0,Cash on Delivery,2025-02-10
+6,283,Vijay,Pune,Sports,Gym Gloves,5,12801,0,0.0,64005.0,UPI,2025-12-05
+7,117,Vijay,Chennai,Fashion,Shirt,4,18417,15,11050.2,62617.8,Debit Card,2025-03-25
+8,190,Sneha,Hyderabad,Home,Chair,5,41813,5,10453.25,198611.75,Credit Card,2025-03-25
+9,237,Priya,Bengaluru,Sports,Football,3,3865,5,579.75,11015.25,UPI,2025-06-11
+10,206,Vijay,Chennai,Fashion,Shoes,2,43154,15,12946.2,73361.8,Cash on Delivery,2025-11-26
+11,235,Arjun,Bengaluru,Fashion,Jeans,5,35522,10,17761.0,159849.0,Cash on Delivery,2025-10-26
+12,205,Sneha,Hyderabad,Fashion,Jacket,1,49730,0,0.0,49730.0,UPI,2025-03-20
+13,322,Arjun,Pune,Beauty,Perfume,4,25209,20,20167.2,80668.8,Cash on Delivery,2025-09-28
+14,129,Anjali,Chennai,Electronics,Headphones,3,7510,10,2253.0,20277.0,Cash on Delivery,2025-03-22
+15,233,Bala,Pune,Home,Table,5,7173,10,3586.5,32278.5,Credit Card,2025-03-20
+16,192,Arjun,Delhi,Sports,Cricket Bat,5,21443,15,16082.25,91132.75,UPI,2025-02-27
+17,476,Sneha,Bengaluru,Fashion,Shirt,2,37382,0,0.0,74764.0,UPI,2025-09-06
+18,418,Rahul,Delhi,Fashion,Jeans,4,36231,5,7246.2,137677.8,Debit Card,2025-09-28
+19,447,Meena,Mumbai,Fashion,Jeans,3,26348,10,7904.4,71139.6,Cash on Delivery,2025-09-22
+20,232,Rahul,Hyderabad,Fashion,Shirt,3,1578,20,946.8,3787.2,Credit Card,2025-10-29
+21,113,Bala,Chennai,Electronics,Mobile,1,2258,10,225.8,2032.2,UPI,2025-09-21
+22,122,Vijay,Pune,Beauty,Face Wash,5,8871,20,8871.0,35484.0,Cash on Delivery,2025-05-05
+23,402,Divya,Mumbai,Fashion,Shirt,1,43387,15,6508.05,36878.95,Debit Card,2025-08-05
+24,211,Divya,Pune,Electronics,Laptop,1,26586,10,2658.6,23927.4,UPI,2025-05-08
+25,99,Kiran,Delhi,Beauty,Face Wash,4,12225,10,4890.0,44010.0,Cash on Delivery,2025-05-08
+26,448,Rahul,Mumbai,Sports,Cricket Bat,1,42938,20,8587.6,34350.4,UPI,2025-02-17
+27,475,Kiran,Hyderabad,Beauty,Shampoo,4,14208,15,8524.8,48307.2,UPI,2025-03-26
+28,195,Bala,Mumbai,Home,Bedsheet,3,27922,20,16753.2,67012.8,Cash on Delivery,2025-03-21
+29,98,Vijay,Hyderabad,Electronics,Laptop,3,3946,0,0.0,11838.0,Cash on Delivery,2025-09-15
+30,471,Anjali,Hyderabad,Electronics,Laptop,2,4690,20,1876.0,7504.0,UPI,2025-12-12
+31,442,Kiran,Mumbai,Electronics,Mobile,5,39162,0,0.0,195810.0,UPI,2025-08-03
+32,337,Meena,Delhi,Sports,Gym Gloves,3,13586,10,4075.8,36682.2,Credit Card,2025-05-16
+33,203,Arjun,Pune,Home,Bedsheet,3,49474,0,0.0,148422.0,UPI,2025-08-23
+34,319,Meena,Chennai,Electronics,Mobile,5,17580,5,4395.0,83505.0,Debit Card,2025-02-05
+35,451,Kiran,Bengaluru,Home,Table,4,35800,10,14320.0,128880.0,UPI,2025-12-08
+36,419,Anjali,Bengaluru,Electronics,Mobile,3,7764,0,0.0,23292.0,Credit Card,2025-05-20
+37,145,Meena,Hyderabad,Home,Table,3,33322,15,14994.9,84971.1,Debit Card,2025-01-27
+38,48,Priya,Bengaluru,Electronics,Laptop,3,8773,10,2631.9,23687.1,Credit Card,2025-08-15
+39,283,Priya,Delhi,Electronics,Laptop,1,45486,5,2274.3,43211.7,UPI,2025-07-09
+40,299,Anjali,Hyderabad,Beauty,Face Wash,1,20402,10,2040.2,18361.8,UPI,2025-07-03
+41,108,Kiran,Pune,Electronics,Headphones,5,26832,20,26832.0,107328.0,Credit Card,2025-05-02
+42,443,Arjun,Hyderabad,Beauty,Perfume,2,48471,10,9694.2,87247.8,Cash on Delivery,2025-12-09
+43,443,Kiran,Bengaluru,Fashion,Shirt,4,2737,15,1642.2,9305.8,Credit Card,2025-04-13
+44,419,Divya,Bengaluru,Home,Table,2,1750,5,175.0,3325.0,Cash on Delivery,2025-06-18
+45,143,Rahul,Bengaluru,Home,Bedsheet,5,21902,0,0.0,109510.0,UPI,2025-05-14
+46,92,Meena,Bengaluru,Electronics,Laptop,5,28679,10,14339.5,129055.5,Debit Card,2025-08-12
+47,311,Anjali,Chennai,Beauty,Face Wash,3,3108,15,1398.6,7925.4,UPI,2025-09-24
+48,474,Anjali,Pune,Fashion,Shoes,4,4785,10,1914.0,17226.0,Debit Card,2025-12-06
+49,435,Rahul,Pune,Home,Lamp,4,21576,15,12945.6,73358.4,Debit Card,2025-10-11
+50,66,Kiran,Mumbai,Beauty,Face Wash,5,37496,10,18748.0,168732.0,Cash on Delivery,2025-10-08
+51,427,Bala,Bengaluru,Home,Table,4,38209,20,30567.2,122268.8,Debit Card,2025-08-27
+52,227,Divya,Pune,Fashion,Jacket,2,43378,0,0.0,86756.0,Debit Card,2025-09-21
+53,340,Meena,Bengaluru,Electronics,Mobile,3,14922,5,2238.3,42527.7,Credit Card,2025-01-13
+54,24,Kiran,Mumbai,Sports,Cricket Bat,4,27360,20,21888.0,87552.0,Credit Card,2025-12-23
+55,197,Divya,Mumbai,Fashion,Jeans,1,49415,0,0.0,49415.0,Cash on Delivery,2025-04-23
+56,91,Anjali,Mumbai,Electronics,Mobile,1,30114,5,1505.7,28608.3,Cash on Delivery,2025-12-08
+57,272,Anjali,Delhi,Home,Bedsheet,5,47338,20,47338.0,189352.0,Cash on Delivery,2025-10-08
+58,229,Arjun,Pune,Beauty,Shampoo,3,49468,5,7420.2,140983.8,Debit Card,2025-09-24
+59,249,Kiran,Bengaluru,Beauty,Perfume,3,15567,10,4670.1,42030.9,Debit Card,2025-06-13
+60,458,Anjali,Chennai,Fashion,Jeans,2,25302,5,2530.2,48073.8,Credit Card,2025-02-02
+61,213,Priya,Bengaluru,Sports,Yoga Mat,4,4280,5,856.0,16264.0,Cash on Delivery,2025-07-19
+62,464,Meena,Pune,Electronics,Smartwatch,4,586,10,234.4,2109.6,Debit Card,2025-07-19
+63,437,Priya,Delhi,Sports,Football,4,14580,10,5832.0,52488.0,Cash on Delivery,2025-09-06
+64,15,Priya,Bengaluru,Beauty,Face Wash,4,8564,20,6851.2,27404.8,UPI,2025-07-21
+65,304,Meena,Pune,Electronics,Laptop,4,9093,15,5455.8,30916.2,Credit Card,2025-01-26
+66,134,Priya,Bengaluru,Fashion,Jacket,3,22318,15,10043.1,56910.9,Debit Card,2025-08-04
+67,130,Rahul,Mumbai,Electronics,Laptop,3,14894,0,0.0,44682.0,UPI,2025-01-16
+68,487,Kiran,Hyderabad,Electronics,Mobile,2,8472,15,2541.6,14402.4,UPI,2025-10-16
+69,486,Kiran,Mumbai,Home,Lamp,2,39907,20,15962.8,63851.2,UPI,2025-03-25
+70,494,Vijay,Chennai,Sports,Cricket Bat,3,37935,15,17070.75,96734.25,Cash on Delivery,2025-04-12
+71,39,Meena,Pune,Fashion,Shirt,3,45043,20,27025.8,108103.2,UPI,2025-10-17
+72,401,Bala,Bengaluru,Sports,Yoga Mat,3,4719,20,2831.4,11325.6,Debit Card,2025-01-07
+73,435,Priya,Mumbai,Electronics,Smartwatch,3,41853,15,18833.85,106725.15,Credit Card,2025-08-11
+74,91,Anjali,Pune,Home,Bedsheet,4,28745,20,22996.0,91984.0,Debit Card,2025-06-15
+75,437,Kiran,Chennai,Home,Bedsheet,2,49383,15,14814.9,83951.1,Cash on Delivery,2025-06-22
+76,15,Divya,Bengaluru,Fashion,Jacket,2,23453,10,4690.6,42215.4,Debit Card,2025-05-24
+77,451,Meena,Pune,Home,Chair,5,12721,0,0.0,63605.0,Credit Card,2025-07-28
+78,251,Anjali,Hyderabad,Beauty,Shampoo,4,1330,0,0.0,5320.0,Debit Card,2025-04-24
+79,208,Kiran,Bengaluru,Sports,Gym Gloves,4,36472,20,29177.6,116710.4,Debit Card,2025-08-06
+80,382,Anjali,Bengaluru,Home,Bedsheet,3,20294,10,6088.2,54793.8,Credit Card,2025-03-03
+81,370,Kiran,Bengaluru,Electronics,Mobile,2,14380,15,4314.0,24446.0,Debit Card,2025-10-29
+82,390,Anjali,Delhi,Home,Chair,2,19614,5,1961.4,37266.6,Debit Card,2025-04-02
+83,155,Bala,Pune,Sports,Football,3,3182,0,0.0,9546.0,Debit Card,2025-12-24
+84,484,Arjun,Pune,Beauty,Perfume,1,37821,10,3782.1,34038.9,Cash on Delivery,2025-09-03
+85,226,Sneha,Hyderabad,Electronics,Headphones,4,7676,0,0.0,30704.0,Cash on Delivery,2025-09-09
+86,38,Meena,Pune,Electronics,Mobile,2,37086,10,7417.2,66754.8,UPI,2025-05-08
+87,61,Anjali,Mumbai,Sports,Football,5,25128,15,18846.0,106794.0,Cash on Delivery,2025-06-02
+88,441,Meena,Mumbai,Home,Chair,5,48702,0,0.0,243510.0,Credit Card,2025-11-17
+89,109,Vijay,Pune,Electronics,Mobile,2,11591,20,4636.4,18545.6,UPI,2025-03-22
+90,2,Priya,Mumbai,Sports,Yoga Mat,3,2339,5,350.85,6666.15,Debit Card,2025-12-28
+91,145,Divya,Chennai,Fashion,Shoes,5,43531,5,10882.75,206772.25,Cash on Delivery,2025-02-28
+92,279,Kiran,Pune,Fashion,Shoes,2,4879,0,0.0,9758.0,Credit Card,2025-06-07
+93,305,Meena,Bengaluru,Beauty,Perfume,4,45333,10,18133.2,163198.8,Cash on Delivery,2025-05-20
+94,257,Anjali,Mumbai,Beauty,Perfume,5,2812,15,2109.0,11951.0,Debit Card,2025-11-06
+95,129,Bala,Chennai,Fashion,Shirt,3,37964,0,0.0,113892.0,Credit Card,2025-08-29
+96,266,Divya,Bengaluru,Fashion,Jacket,4,6179,15,3707.4,21008.6,Debit Card,2025-07-29
+97,171,Sneha,Pune,Electronics,Mobile,3,27177,15,12229.65,69301.35,Debit Card,2025-12-06
+98,484,Priya,Delhi,Electronics,Smartwatch,1,20812,10,2081.2,18730.8,Debit Card,2025-03-01
+99,497,Priya,Delhi,Electronics,Smartwatch,4,3752,5,750.4,14257.6,Debit Card,2025-11-15
+100,388,Divya,Pune,Beauty,Perfume,2,17701,20,7080.4,28321.6,Credit Card,2025-05-28
+101,225,Divya,Chennai,Electronics,Mobile,2,20565,20,8226.0,32904.0,UPI,2025-10-10
+102,209,Rahul,Hyderabad,Electronics,Smartwatch,1,42648,5,2132.4,40515.6,Cash on Delivery,2025-05-30
+103,261,Vijay,Mumbai,Beauty,Shampoo,2,30135,20,12054.0,48216.0,Credit Card,2025-07-16
+104,98,Meena,Delhi,Fashion,Shirt,3,27393,10,8217.9,73961.1,Debit Card,2025-01-02
+105,145,Vijay,Delhi,Sports,Yoga Mat,2,29464,20,11785.6,47142.4,Cash on Delivery,2025-06-26
+106,171,Anjali,Delhi,Beauty,Shampoo,3,12563,5,1884.45,35804.55,Cash on Delivery,2025-04-30
+107,439,Priya,Chennai,Home,Bedsheet,4,25502,5,5100.4,96907.6,Cash on Delivery,2025-01-19
+108,65,Anjali,Delhi,Home,Chair,4,6734,20,5387.2,21548.8,Cash on Delivery,2025-01-08
+109,370,Arjun,Mumbai,Fashion,Shirt,4,17568,10,7027.2,63244.8,Cash on Delivery,2025-11-29
+110,42,Sneha,Pune,Sports,Yoga Mat,3,41277,15,18574.65,105256.35,UPI,2025-11-13
+111,36,Kiran,Pune,Home,Table,1,28640,0,0.0,28640.0,UPI,2025-08-16
+112,86,Vijay,Chennai,Electronics,Headphones,1,19426,10,1942.6,17483.4,Debit Card,2025-08-09
+113,75,Kiran,Delhi,Beauty,Face Wash,2,11673,0,0.0,23346.0,Cash on Delivery,2025-11-14
+114,350,Kiran,Mumbai,Sports,Football,2,30421,10,6084.2,54757.8,Cash on Delivery,2025-05-11
+115,342,Bala,Mumbai,Home,Table,1,29149,10,2914.9,26234.1,Debit Card,2025-11-24
+116,493,Priya,Pune,Home,Bedsheet,3,13255,15,5964.75,33800.25,Cash on Delivery,2025-02-24
+117,122,Priya,Delhi,Home,Lamp,3,1637,15,736.65,4174.35,Debit Card,2025-01-05
+118,290,Bala,Delhi,Beauty,Cream,2,39984,10,7996.8,71971.2,Credit Card,2025-11-22
+119,98,Meena,Bengaluru,Fashion,Shirt,1,20446,15,3066.9,17379.1,UPI,2025-10-24
+120,187,Arjun,Chennai,Home,Lamp,4,11710,5,2342.0,44498.0,Credit Card,2025-10-04
+121,449,Sneha,Delhi,Sports,Gym Gloves,2,17040,15,5112.0,28968.0,Debit Card,2025-06-23
+122,412,Rahul,Mumbai,Electronics,Mobile,2,44523,15,13356.9,75689.1,Debit Card,2025-02-16
+123,405,Priya,Chennai,Home,Chair,4,24355,10,9742.0,87678.0,Cash on Delivery,2025-11-23
+124,482,Sneha,Chennai,Fashion,Jacket,1,40802,20,8160.4,32641.6,Debit Card,2025-11-09
+125,114,Rahul,Pune,Beauty,Cream,4,7846,5,1569.2,29814.8,UPI,2025-01-20
+126,156,Divya,Chennai,Electronics,Mobile,5,9090,15,6817.5,38632.5,Cash on Delivery,2025-07-09
+127,344,Anjali,Mumbai,Sports,Football,4,43120,0,0.0,172480.0,Cash on Delivery,2025-11-12
+128,209,Vijay,Chennai,Home,Table,4,29343,5,5868.6,111503.4,Debit Card,2025-02-20
+129,352,Sneha,Delhi,Home,Chair,4,18280,5,3656.0,69464.0,UPI,2025-08-21
+130,47,Kiran,Pune,Sports,Cricket Bat,1,22056,5,1102.8,20953.2,Credit Card,2025-10-17
+131,106,Rahul,Delhi,Fashion,Jeans,2,21732,5,2173.2,41290.8,UPI,2025-05-22
+132,440,Arjun,Hyderabad,Sports,Gym Gloves,2,7404,0,0.0,14808.0,Credit Card,2025-01-08
+133,184,Kiran,Delhi,Home,Chair,2,17591,0,0.0,35182.0,Credit Card,2025-08-04
+134,270,Rahul,Pune,Electronics,Smartwatch,4,23926,20,19140.8,76563.2,UPI,2025-08-20
+135,258,Kiran,Delhi,Electronics,Headphones,4,42361,0,0.0,169444.0,UPI,2025-09-03
+136,434,Priya,Mumbai,Electronics,Smartwatch,4,5016,0,0.0,20064.0,Debit Card,2025-11-08
+137,76,Rahul,Hyderabad,Home,Lamp,4,39350,20,31480.0,125920.0,Debit Card,2025-08-21
+138,259,Meena,Mumbai,Electronics,Laptop,5,47440,5,11860.0,225340.0,Cash on Delivery,2025-08-20
+139,455,Kiran,Mumbai,Home,Bedsheet,4,27462,0,0.0,109848.0,Debit Card,2025-08-07
+140,161,Vijay,Bengaluru,Fashion,Jacket,1,6178,0,0.0,6178.0,UPI,2025-08-10
+141,50,Sneha,Hyderabad,Sports,Cricket Bat,5,37004,20,37004.0,148016.0,Debit Card,2025-12-10
+142,63,Priya,Bengaluru,Beauty,Perfume,3,39548,10,11864.4,106779.6,Debit Card,2025-02-23
+143,296,Anjali,Hyderabad,Fashion,Jacket,2,7292,10,1458.4,13125.6,Debit Card,2025-02-28
+144,391,Vijay,Delhi,Fashion,Jacket,5,40945,20,40945.0,163780.0,UPI,2025-11-08
+145,476,Vijay,Chennai,Fashion,Shoes,3,22470,10,6741.0,60669.0,UPI,2025-04-03
+146,446,Arjun,Delhi,Beauty,Perfume,2,48760,0,0.0,97520.0,UPI,2025-09-29
+147,111,Priya,Mumbai,Beauty,Cream,2,24451,10,4890.2,44011.8,Debit Card,2025-10-18
+148,306,Rahul,Chennai,Fashion,Jeans,5,3461,0,0.0,17305.0,Debit Card,2025-08-15
+149,339,Priya,Mumbai,Sports,Yoga Mat,4,18102,5,3620.4,68787.6,UPI,2025-06-26
+150,221,Rahul,Bengaluru,Sports,Yoga Mat,5,43921,10,21960.5,197644.5,UPI,2025-04-23
+151,203,Meena,Chennai,Electronics,Mobile,3,14043,5,2106.45,40022.55,Debit Card,2025-05-29
+152,168,Rahul,Chennai,Beauty,Shampoo,2,8666,15,2599.8,14732.2,Credit Card,2025-09-14
+153,287,Sneha,Chennai,Beauty,Perfume,4,1428,15,856.8,4855.2,UPI,2025-06-10
+154,295,Priya,Delhi,Beauty,Shampoo,3,7748,15,3486.6,19757.4,UPI,2025-06-16
+155,88,Meena,Mumbai,Home,Chair,4,7137,5,1427.4,27120.6,Cash on Delivery,2025-10-29
+156,206,Anjali,Chennai,Beauty,Cream,3,14720,10,4416.0,39744.0,Credit Card,2025-02-09
+157,262,Rahul,Delhi,Sports,Football,3,23209,5,3481.35,66145.65,Credit Card,2025-02-22
+158,75,Vijay,Hyderabad,Fashion,Jeans,1,11809,15,1771.35,10037.65,Cash on Delivery,2025-10-16
+159,390,Meena,Mumbai,Sports,Gym Gloves,3,10093,15,4541.85,25737.15,UPI,2025-08-29
+160,227,Vijay,Bengaluru,Sports,Cricket Bat,3,33448,0,0.0,100344.0,Debit Card,2025-08-25
+161,232,Bala,Chennai,Home,Lamp,1,42448,0,0.0,42448.0,Cash on Delivery,2025-08-25
+162,298,Anjali,Pune,Electronics,Smartwatch,5,42918,5,10729.5,203860.5,Debit Card,2025-11-06
+163,244,Anjali,Hyderabad,Electronics,Smartwatch,1,22707,0,0.0,22707.0,Credit Card,2025-01-21
+164,127,Divya,Mumbai,Sports,Football,3,24635,10,7390.5,66514.5,Cash on Delivery,2025-07-29
+165,397,Sneha,Pune,Sports,Cricket Bat,3,4519,10,1355.7,12201.3,UPI,2025-10-13
+166,348,Priya,Bengaluru,Home,Table,3,5541,20,3324.6,13298.4,Credit Card,2025-06-29
+167,159,Priya,Hyderabad,Sports,Cricket Bat,3,36829,15,16573.05,93913.95,Debit Card,2025-03-07
+168,344,Anjali,Chennai,Beauty,Cream,1,23963,10,2396.3,21566.7,Credit Card,2025-04-20
+169,175,Divya,Hyderabad,Fashion,Jeans,2,5257,10,1051.4,9462.6,UPI,2025-09-17
+170,395,Anjali,Pune,Sports,Cricket Bat,3,40703,5,6105.45,116003.55,Cash on Delivery,2025-03-20
+171,84,Arjun,Pune,Sports,Football,4,3063,15,1837.8,10414.2,Debit Card,2025-12-13
+172,369,Kiran,Mumbai,Sports,Gym Gloves,4,15535,20,12428.0,49712.0,Credit Card,2025-06-08
+173,495,Divya,Hyderabad,Home,Bedsheet,4,18666,15,11199.6,63464.4,Cash on Delivery,2025-03-24
+174,419,Kiran,Delhi,Fashion,Shoes,1,42220,15,6333.0,35887.0,Debit Card,2025-10-11
+175,479,Rahul,Pune,Sports,Cricket Bat,3,5696,5,854.4,16233.6,Debit Card,2025-08-19
+176,464,Anjali,Hyderabad,Beauty,Perfume,2,29765,10,5953.0,53577.0,UPI,2025-08-01
+177,28,Priya,Delhi,Home,Table,4,5548,10,2219.2,19972.8,Credit Card,2025-01-15
+178,164,Rahul,Pune,Home,Table,2,2710,10,542.0,4878.0,Cash on Delivery,2025-12-23
+179,426,Arjun,Pune,Beauty,Shampoo,5,544,0,0.0,2720.0,UPI,2025-05-12
+180,111,Arjun,Delhi,Sports,Yoga Mat,1,19081,5,954.05,18126.95,Debit Card,2025-03-04
+181,25,Kiran,Mumbai,Sports,Yoga Mat,1,7465,15,1119.75,6345.25,UPI,2025-11-20
+182,264,Meena,Hyderabad,Fashion,Shoes,4,302,20,241.6,966.4,Debit Card,2025-05-04
+183,293,Priya,Hyderabad,Electronics,Headphones,1,34675,20,6935.0,27740.0,UPI,2025-07-19
+184,448,Divya,Chennai,Beauty,Cream,3,49176,0,0.0,147528.0,Debit Card,2025-02-04
+185,177,Kiran,Pune,Electronics,Headphones,2,3105,10,621.0,5589.0,Debit Card,2025-11-26
+186,90,Divya,Pune,Beauty,Face Wash,2,4335,15,1300.5,7369.5,UPI,2025-05-31
+187,104,Bala,Hyderabad,Electronics,Headphones,3,33976,15,15289.2,86638.8,Cash on Delivery,2025-05-10
+188,19,Kiran,Bengaluru,Home,Chair,3,18105,0,0.0,54315.0,Debit Card,2025-08-12
+189,456,Priya,Pune,Beauty,Shampoo,3,12443,15,5599.35,31729.65,Cash on Delivery,2025-07-08
+190,474,Anjali,Bengaluru,Electronics,Smartwatch,1,28420,20,5684.0,22736.0,Credit Card,2025-10-07
+191,151,Sneha,Chennai,Electronics,Headphones,3,20286,15,9128.7,51729.3,Cash on Delivery,2025-03-27
+192,354,Divya,Bengaluru,Beauty,Perfume,3,40494,15,18222.3,103259.7,Debit Card,2025-11-24
+193,406,Bala,Chennai,Beauty,Cream,5,49345,5,12336.25,234388.75,UPI,2025-03-15
+194,435,Meena,Pune,Beauty,Perfume,2,4606,5,460.6,8751.4,Debit Card,2025-07-05
+195,197,Meena,Chennai,Sports,Football,4,24511,10,9804.4,88239.6,Cash on Delivery,2025-02-09
+196,294,Arjun,Delhi,Home,Bedsheet,3,42769,10,12830.7,115476.3,Credit Card,2025-02-28
+197,14,Arjun,Mumbai,Sports,Yoga Mat,5,7917,10,3958.5,35626.5,Debit Card,2025-12-27
+198,229,Kiran,Delhi,Home,Bedsheet,2,8237,5,823.7,15650.3,UPI,2025-08-20
+199,89,Divya,Chennai,Home,Lamp,1,36244,20,7248.8,28995.2,Debit Card,2025-06-03
+200,436,Arjun,Pune,Fashion,Shoes,5,14895,0,0.0,74475.0,Credit Card,2025-03-13
+201,122,Divya,Chennai,Home,Lamp,4,36352,5,7270.4,138137.6,UPI,2025-02-03
+202,159,Priya,Pune,Beauty,Shampoo,4,37876,0,0.0,151504.0,Credit Card,2025-06-12
+203,329,Rahul,Mumbai,Beauty,Cream,2,36330,20,14532.0,58128.0,Credit Card,2025-03-08
+204,222,Anjali,Chennai,Electronics,Mobile,3,10990,5,1648.5,31321.5,Debit Card,2025-12-30
+205,116,Sneha,Delhi,Home,Chair,3,13064,20,7838.4,31353.6,Debit Card,2025-03-06
+206,321,Vijay,Delhi,Sports,Cricket Bat,5,42207,5,10551.75,200483.25,Credit Card,2025-03-29
+207,338,Meena,Pune,Sports,Gym Gloves,5,2899,0,0.0,14495.0,UPI,2025-01-24
+208,486,Meena,Bengaluru,Fashion,Jacket,5,42076,0,0.0,210380.0,Cash on Delivery,2025-11-18
+209,280,Vijay,Pune,Home,Bedsheet,2,45091,15,13527.3,76654.7,Debit Card,2025-08-21
+210,38,Bala,Hyderabad,Beauty,Shampoo,4,30637,5,6127.4,116420.6,Debit Card,2025-11-07
+211,74,Sneha,Pune,Home,Lamp,4,8769,10,3507.6,31568.4,UPI,2025-06-13
+212,124,Divya,Chennai,Home,Bedsheet,2,9432,0,0.0,18864.0,UPI,2025-05-29
+213,485,Priya,Delhi,Beauty,Face Wash,2,21658,20,8663.2,34652.8,Debit Card,2025-04-08
+214,391,Arjun,Mumbai,Sports,Yoga Mat,4,20420,15,12252.0,69428.0,UPI,2025-02-16
+215,484,Priya,Delhi,Beauty,Face Wash,2,38430,10,7686.0,69174.0,UPI,2025-01-26
+216,145,Divya,Delhi,Beauty,Cream,5,735,0,0.0,3675.0,Cash on Delivery,2025-03-10
+217,452,Vijay,Pune,Home,Bedsheet,3,3165,15,1424.25,8070.75,UPI,2025-10-19
+218,288,Kiran,Bengaluru,Sports,Gym Gloves,1,25519,20,5103.8,20415.2,Cash on Delivery,2025-10-09
+219,144,Meena,Pune,Sports,Cricket Bat,2,6536,15,1960.8,11111.2,Debit Card,2025-06-23
+220,286,Sneha,Hyderabad,Fashion,Jacket,5,2838,0,0.0,14190.0,UPI,2025-03-12
+221,366,Sneha,Mumbai,Sports,Yoga Mat,2,39931,20,15972.4,63889.6,Credit Card,2025-06-17
+222,477,Meena,Bengaluru,Fashion,Jacket,5,48652,10,24326.0,218934.0,Debit Card,2025-09-17
+223,425,Anjali,Delhi,Beauty,Cream,4,1290,10,516.0,4644.0,Debit Card,2025-12-11
+224,57,Priya,Delhi,Home,Chair,5,31302,10,15651.0,140859.0,Credit Card,2025-01-27
+225,299,Divya,Hyderabad,Sports,Yoga Mat,2,44812,5,4481.2,85142.8,UPI,2025-10-21
+226,486,Rahul,Hyderabad,Electronics,Smartwatch,3,27645,5,4146.75,78788.25,Cash on Delivery,2025-12-20
+227,105,Priya,Delhi,Sports,Yoga Mat,1,46453,5,2322.65,44130.35,Credit Card,2025-10-15
+228,167,Divya,Delhi,Beauty,Cream,2,30324,20,12129.6,48518.4,Debit Card,2025-10-07
+229,182,Vijay,Delhi,Beauty,Face Wash,2,18484,20,7393.6,29574.4,Debit Card,2025-04-26
+230,483,Vijay,Bengaluru,Fashion,Jacket,3,31644,10,9493.2,85438.8,Debit Card,2025-05-28
+231,63,Meena,Pune,Sports,Yoga Mat,4,22818,5,4563.6,86708.4,Debit Card,2025-01-22
+232,148,Rahul,Bengaluru,Beauty,Cream,4,14223,5,2844.6,54047.4,Debit Card,2025-10-15
+233,357,Vijay,Hyderabad,Electronics,Mobile,2,3526,20,1410.4,5641.6,Credit Card,2025-11-23
+234,120,Bala,Chennai,Beauty,Cream,4,6789,5,1357.8,25798.2,UPI,2025-10-09
+235,476,Arjun,Mumbai,Beauty,Shampoo,2,49739,10,9947.8,89530.2,Debit Card,2025-05-27
+236,331,Bala,Chennai,Sports,Football,5,48610,0,0.0,243050.0,Credit Card,2025-08-02
+237,452,Arjun,Chennai,Beauty,Shampoo,2,49286,10,9857.2,88714.8,UPI,2025-01-05
+238,153,Meena,Delhi,Electronics,Headphones,3,29976,20,17985.6,71942.4,Cash on Delivery,2025-03-10
+239,436,Anjali,Mumbai,Home,Table,1,21871,5,1093.55,20777.45,Cash on Delivery,2025-11-28
+240,132,Arjun,Chennai,Home,Lamp,5,44397,5,11099.25,210885.75,Credit Card,2025-11-09
+241,439,Priya,Mumbai,Sports,Gym Gloves,1,26469,0,0.0,26469.0,Credit Card,2025-03-13
+242,245,Sneha,Hyderabad,Electronics,Headphones,4,15635,15,9381.0,53159.0,Debit Card,2025-06-18
+243,155,Meena,Pune,Sports,Cricket Bat,3,43039,10,12911.7,116205.3,Credit Card,2025-02-01
+244,342,Rahul,Mumbai,Home,Table,4,45162,20,36129.6,144518.4,Debit Card,2025-12-20
+245,61,Vijay,Bengaluru,Sports,Football,2,8953,15,2685.9,15220.1,Credit Card,2025-08-21
+246,383,Meena,Bengaluru,Beauty,Shampoo,5,43722,5,10930.5,207679.5,Credit Card,2025-12-15
+247,387,Meena,Chennai,Sports,Yoga Mat,5,46322,10,23161.0,208449.0,UPI,2025-10-16
+248,58,Bala,Delhi,Sports,Football,5,35370,5,8842.5,168007.5,Credit Card,2025-06-17
+249,438,Anjali,Mumbai,Electronics,Mobile,5,32235,0,0.0,161175.0,Cash on Delivery,2025-01-29
+250,233,Arjun,Delhi,Beauty,Shampoo,5,3983,20,3983.0,15932.0,Cash on Delivery,2025-12-11
+251,414,Vijay,Pune,Electronics,Smartwatch,3,397,5,59.55,1131.45,UPI,2025-01-24
+252,217,Sneha,Pune,Electronics,Laptop,1,31137,0,0.0,31137.0,Debit Card,2025-07-29
+253,93,Arjun,Pune,Beauty,Cream,4,29595,15,17757.0,100623.0,Cash on Delivery,2025-02-11
+254,350,Anjali,Hyderabad,Home,Chair,2,35409,15,10622.7,60195.3,Credit Card,2025-04-25
+255,428,Bala,Chennai,Home,Bedsheet,5,27995,20,27995.0,111980.0,Cash on Delivery,2025-04-28
+256,127,Divya,Bengaluru,Fashion,Shoes,2,47715,0,0.0,95430.0,UPI,2025-12-05
+257,215,Meena,Chennai,Fashion,Jeans,1,6812,20,1362.4,5449.6,UPI,2025-08-17
+258,307,Bala,Hyderabad,Electronics,Smartwatch,4,15557,20,12445.6,49782.4,Credit Card,2025-01-29
+259,72,Anjali,Bengaluru,Fashion,Shoes,5,39385,10,19692.5,177232.5,Credit Card,2025-06-04
+260,449,Arjun,Pune,Sports,Football,4,19893,10,7957.2,71614.8,UPI,2025-10-13
+261,486,Meena,Pune,Fashion,Jacket,5,32681,0,0.0,163405.0,Debit Card,2025-11-26
+262,344,Priya,Delhi,Home,Bedsheet,4,9979,10,3991.6,35924.4,Cash on Delivery,2025-04-05
+263,387,Anjali,Mumbai,Fashion,Jeans,3,46571,5,6985.65,132727.35,Cash on Delivery,2025-01-30
+264,288,Priya,Mumbai,Sports,Football,4,16115,10,6446.0,58014.0,Credit Card,2025-06-19
+265,332,Rahul,Mumbai,Home,Chair,5,47686,5,11921.5,226508.5,UPI,2025-05-18
+266,194,Meena,Delhi,Electronics,Laptop,2,38707,20,15482.8,61931.2,Credit Card,2025-09-03
+267,107,Sneha,Bengaluru,Electronics,Mobile,2,48793,0,0.0,97586.0,Cash on Delivery,2025-05-05
+268,357,Meena,Pune,Fashion,Jacket,2,36381,10,7276.2,65485.8,Debit Card,2025-07-14
+269,239,Anjali,Pune,Home,Lamp,3,23769,20,14261.4,57045.6,Cash on Delivery,2025-08-27
+270,51,Divya,Bengaluru,Fashion,Shoes,3,27327,0,0.0,81981.0,Credit Card,2025-03-16
+271,9,Vijay,Delhi,Sports,Yoga Mat,3,10188,5,1528.2,29035.8,Debit Card,2025-04-28
+272,195,Meena,Hyderabad,Beauty,Cream,3,32222,15,14499.9,82166.1,Cash on Delivery,2025-03-28
+273,376,Sneha,Hyderabad,Fashion,Jacket,2,35729,0,0.0,71458.0,UPI,2025-02-08
+274,484,Bala,Chennai,Beauty,Face Wash,2,4654,5,465.4,8842.6,UPI,2025-04-22
+275,259,Divya,Bengaluru,Electronics,Smartwatch,4,1230,0,0.0,4920.0,Cash on Delivery,2025-01-07
+276,9,Anjali,Pune,Home,Lamp,1,33113,15,4966.95,28146.05,Credit Card,2025-02-24
+277,471,Rahul,Delhi,Fashion,Jeans,2,40817,20,16326.8,65307.2,Debit Card,2025-07-01
+278,137,Priya,Chennai,Home,Bedsheet,4,37227,5,7445.4,141462.6,Credit Card,2025-06-03
+279,351,Rahul,Pune,Electronics,Laptop,4,25055,15,15033.0,85187.0,Cash on Delivery,2025-01-29
+280,327,Bala,Pune,Fashion,Shirt,4,28636,10,11454.4,103089.6,UPI,2025-09-28
+281,471,Bala,Hyderabad,Fashion,Jacket,3,3251,0,0.0,9753.0,Debit Card,2025-10-06
+282,289,Bala,Hyderabad,Home,Chair,2,38671,5,3867.1,73474.9,Cash on Delivery,2025-02-09
+283,154,Arjun,Delhi,Fashion,Jacket,5,21940,15,16455.0,93245.0,Credit Card,2025-12-19
+284,371,Rahul,Delhi,Home,Chair,1,28845,5,1442.25,27402.75,UPI,2025-06-24
+285,310,Meena,Delhi,Beauty,Cream,1,41757,10,4175.7,37581.3,Cash on Delivery,2025-09-09
+286,117,Sneha,Delhi,Beauty,Shampoo,2,44744,20,17897.6,71590.4,Cash on Delivery,2025-02-13
+287,396,Meena,Bengaluru,Fashion,Shirt,1,17761,5,888.05,16872.95,Cash on Delivery,2025-12-31
+288,402,Arjun,Pune,Beauty,Cream,3,7182,0,0.0,21546.0,UPI,2025-06-07
+289,228,Sneha,Bengaluru,Electronics,Mobile,1,12480,15,1872.0,10608.0,Cash on Delivery,2025-10-13
+290,285,Anjali,Mumbai,Electronics,Laptop,1,23394,20,4678.8,18715.2,UPI,2025-11-02
+291,307,Sneha,Mumbai,Electronics,Headphones,4,25614,0,0.0,102456.0,Credit Card,2025-10-20
+292,267,Arjun,Pune,Beauty,Face Wash,2,17823,10,3564.6,32081.4,Debit Card,2025-09-10
+293,75,Rahul,Hyderabad,Beauty,Cream,4,19844,15,11906.4,67469.6,UPI,2025-07-04
+294,129,Kiran,Pune,Beauty,Face Wash,4,7210,5,1442.0,27398.0,Debit Card,2025-01-04
+295,486,Priya,Bengaluru,Sports,Yoga Mat,3,29050,10,8715.0,78435.0,Cash on Delivery,2025-11-30
+296,499,Meena,Hyderabad,Home,Lamp,5,45766,5,11441.5,217388.5,Cash on Delivery,2025-06-10
+297,91,Priya,Bengaluru,Home,Bedsheet,5,16087,10,8043.5,72391.5,Cash on Delivery,2025-05-24
+298,419,Priya,Bengaluru,Electronics,Mobile,5,35958,5,8989.5,170800.5,UPI,2025-08-25
+299,483,Kiran,Mumbai,Home,Chair,4,44304,15,26582.4,150633.6,Credit Card,2025-11-21
+300,156,Kiran,Bengaluru,Fashion,Jacket,4,5047,15,3028.2,17159.8,Cash on Delivery,2025-10-26
+301,206,Anjali,Delhi,Beauty,Perfume,3,46182,20,27709.2,110836.8,UPI,2025-02-25
+302,394,Kiran,Pune,Home,Table,5,3103,20,3103.0,12412.0,Cash on Delivery,2025-06-19
+303,495,Priya,Chennai,Electronics,Laptop,3,14749,20,8849.4,35397.6,Credit Card,2025-08-17
+304,192,Priya,Mumbai,Sports,Football,3,1809,15,814.05,4612.95,UPI,2025-06-01
+305,213,Rahul,Chennai,Fashion,Shoes,3,22683,15,10207.35,57841.65,Credit Card,2025-09-24
+306,248,Sneha,Mumbai,Electronics,Smartwatch,4,21100,0,0.0,84400.0,Debit Card,2025-01-23
+307,415,Rahul,Chennai,Home,Chair,2,48728,5,4872.8,92583.2,Credit Card,2025-10-10
+308,82,Sneha,Delhi,Beauty,Shampoo,2,26745,5,2674.5,50815.5,Credit Card,2025-11-24
+309,337,Priya,Mumbai,Electronics,Mobile,4,39010,15,23406.0,132634.0,Cash on Delivery,2025-01-03
+310,361,Kiran,Hyderabad,Home,Chair,5,6868,20,6868.0,27472.0,Credit Card,2025-07-07
+311,167,Kiran,Mumbai,Electronics,Headphones,4,34784,10,13913.6,125222.4,Cash on Delivery,2025-11-09
+312,201,Meena,Chennai,Home,Lamp,4,40659,5,8131.8,154504.2,Debit Card,2025-11-11
+313,303,Rahul,Pune,Fashion,Shoes,1,15835,10,1583.5,14251.5,UPI,2025-04-04
+314,192,Arjun,Delhi,Beauty,Shampoo,5,9235,20,9235.0,36940.0,Cash on Delivery,2025-08-05
+315,96,Divya,Pune,Sports,Football,5,11135,15,8351.25,47323.75,Debit Card,2025-03-13
+316,96,Sneha,Mumbai,Sports,Cricket Bat,3,828,15,372.6,2111.4,Credit Card,2025-04-10
+317,418,Priya,Delhi,Sports,Yoga Mat,4,45072,15,27043.2,153244.8,Cash on Delivery,2025-12-30
+318,431,Divya,Mumbai,Fashion,Shirt,5,2222,5,555.5,10554.5,Debit Card,2025-01-17
+319,141,Kiran,Delhi,Home,Table,4,37270,15,22362.0,126718.0,UPI,2025-10-21
+320,59,Vijay,Delhi,Home,Chair,4,36005,5,7201.0,136819.0,Cash on Delivery,2025-02-22
+321,377,Kiran,Bengaluru,Electronics,Smartwatch,3,23044,0,0.0,69132.0,Cash on Delivery,2025-03-02
+322,398,Kiran,Hyderabad,Sports,Gym Gloves,5,41669,15,31251.75,177093.25,Credit Card,2025-11-12
+323,72,Kiran,Hyderabad,Electronics,Headphones,5,18621,20,18621.0,74484.0,Credit Card,2025-06-15
+324,361,Vijay,Bengaluru,Sports,Gym Gloves,5,44718,0,0.0,223590.0,Credit Card,2025-07-30
+325,471,Bala,Bengaluru,Fashion,Jeans,2,9784,10,1956.8,17611.2,Credit Card,2025-12-13
+326,202,Divya,Hyderabad,Sports,Gym Gloves,4,24787,15,14872.2,84275.8,UPI,2025-11-21
+327,407,Rahul,Mumbai,Sports,Gym Gloves,3,29998,15,13499.1,76494.9,Debit Card,2025-10-25
+328,2,Rahul,Pune,Beauty,Cream,1,35224,15,5283.6,29940.4,Credit Card,2025-08-08
+329,423,Kiran,Mumbai,Home,Lamp,3,22335,20,13401.0,53604.0,Credit Card,2025-10-17
+330,437,Divya,Bengaluru,Electronics,Laptop,1,41237,15,6185.55,35051.45,UPI,2025-03-05
+331,476,Arjun,Mumbai,Beauty,Perfume,4,13459,5,2691.8,51144.2,Debit Card,2025-03-23
+332,448,Vijay,Chennai,Home,Lamp,1,24569,5,1228.45,23340.55,UPI,2025-07-22
+333,321,Vijay,Pune,Fashion,Jacket,1,46317,0,0.0,46317.0,UPI,2025-04-20
+334,245,Rahul,Hyderabad,Sports,Football,5,44763,15,33572.25,190242.75,UPI,2025-01-05
+335,357,Sneha,Chennai,Beauty,Face Wash,4,4841,5,968.2,18395.8,Cash on Delivery,2025-02-15
+336,375,Rahul,Chennai,Home,Lamp,3,9186,15,4133.7,23424.3,Credit Card,2025-11-25
+337,347,Arjun,Chennai,Sports,Cricket Bat,5,42799,5,10699.75,203295.25,Cash on Delivery,2025-06-29
+338,370,Kiran,Pune,Fashion,Jacket,5,45194,15,33895.5,192074.5,Credit Card,2025-02-14
+339,460,Rahul,Hyderabad,Electronics,Smartwatch,3,28340,10,8502.0,76518.0,Credit Card,2025-05-07
+340,142,Rahul,Hyderabad,Sports,Gym Gloves,1,43349,10,4334.9,39014.1,Credit Card,2025-09-23
+341,311,Anjali,Hyderabad,Beauty,Cream,1,15885,15,2382.75,13502.25,Cash on Delivery,2025-02-27
+342,124,Divya,Pune,Sports,Cricket Bat,5,990,10,495.0,4455.0,Debit Card,2025-03-09
+343,199,Meena,Mumbai,Home,Table,4,4983,0,0.0,19932.0,UPI,2025-01-08
+344,135,Kiran,Chennai,Electronics,Smartwatch,5,18975,20,18975.0,75900.0,Cash on Delivery,2025-08-05
+345,360,Priya,Chennai,Sports,Football,3,5678,10,1703.4,15330.6,UPI,2025-09-19
+346,472,Kiran,Hyderabad,Sports,Gym Gloves,4,38632,0,0.0,154528.0,Debit Card,2025-12-24
+347,224,Kiran,Chennai,Fashion,Shirt,4,7801,15,4680.6,26523.4,UPI,2025-06-08
+348,342,Arjun,Chennai,Electronics,Mobile,1,10936,15,1640.4,9295.6,Debit Card,2025-09-25
+349,265,Vijay,Hyderabad,Home,Table,3,48233,0,0.0,144699.0,UPI,2025-06-21
+350,414,Priya,Bengaluru,Sports,Cricket Bat,3,46882,20,28129.2,112516.8,UPI,2025-09-12
+351,234,Anjali,Bengaluru,Electronics,Smartwatch,5,11136,10,5568.0,50112.0,Credit Card,2025-05-11
+352,396,Rahul,Delhi,Electronics,Mobile,5,368,0,0.0,1840.0,UPI,2025-05-06
+353,24,Divya,Bengaluru,Beauty,Face Wash,2,2517,20,1006.8,4027.2,Cash on Delivery,2025-04-25
+354,165,Kiran,Mumbai,Home,Lamp,1,37656,10,3765.6,33890.4,UPI,2025-09-15
+355,345,Bala,Hyderabad,Fashion,Shirt,4,4717,15,2830.2,16037.8,Debit Card,2025-06-09
+356,168,Rahul,Delhi,Beauty,Perfume,3,13351,10,4005.3,36047.7,Debit Card,2025-11-15
+357,125,Divya,Bengaluru,Sports,Yoga Mat,2,48202,20,19280.8,77123.2,Credit Card,2025-03-19
+358,4,Priya,Chennai,Fashion,Shoes,1,22155,0,0.0,22155.0,Cash on Delivery,2025-06-07
+359,54,Kiran,Delhi,Fashion,Jacket,4,4125,5,825.0,15675.0,Debit Card,2025-02-17
+360,23,Kiran,Delhi,Beauty,Cream,4,49214,0,0.0,196856.0,UPI,2025-09-16
+361,69,Priya,Chennai,Sports,Cricket Bat,4,43613,5,8722.6,165729.4,Credit Card,2025-05-30
+362,134,Sneha,Mumbai,Home,Lamp,4,18022,5,3604.4,68483.6,UPI,2025-04-14
+363,70,Meena,Chennai,Fashion,Shirt,2,29662,15,8898.6,50425.4,Debit Card,2025-07-28
+364,62,Anjali,Bengaluru,Fashion,Jacket,3,30565,10,9169.5,82525.5,UPI,2025-02-16
+365,81,Vijay,Pune,Sports,Cricket Bat,2,21682,5,2168.2,41195.8,UPI,2025-12-31
+366,128,Sneha,Mumbai,Sports,Cricket Bat,3,17250,5,2587.5,49162.5,UPI,2025-07-27
+367,438,Divya,Delhi,Sports,Football,1,30480,0,0.0,30480.0,Credit Card,2025-03-04
+368,7,Bala,Hyderabad,Fashion,Jeans,4,24595,0,0.0,98380.0,Debit Card,2025-02-08
+369,12,Rahul,Hyderabad,Beauty,Face Wash,1,21928,0,0.0,21928.0,UPI,2025-08-25
+370,26,Arjun,Delhi,Beauty,Shampoo,4,2132,15,1279.2,7248.8,Cash on Delivery,2025-03-30
+371,182,Kiran,Hyderabad,Home,Lamp,4,9940,0,0.0,39760.0,Credit Card,2025-11-28
+372,152,Divya,Mumbai,Sports,Yoga Mat,1,5948,10,594.8,5353.2,Cash on Delivery,2025-03-12
+373,215,Kiran,Pune,Sports,Football,5,1479,15,1109.25,6285.75,Debit Card,2025-09-03
+374,279,Divya,Bengaluru,Sports,Gym Gloves,4,17923,5,3584.6,68107.4,UPI,2025-06-13
+375,306,Kiran,Chennai,Home,Chair,4,34896,10,13958.4,125625.6,Credit Card,2025-03-23
+376,52,Kiran,Pune,Fashion,Shoes,5,48503,0,0.0,242515.0,Credit Card,2025-10-22
+377,434,Priya,Bengaluru,Fashion,Jeans,2,39031,10,7806.2,70255.8,Debit Card,2025-10-30
+378,15,Sneha,Delhi,Sports,Football,5,12536,15,9402.0,53278.0,Debit Card,2025-03-31
+379,252,Bala,Chennai,Electronics,Mobile,5,14539,0,0.0,72695.0,Cash on Delivery,2025-01-01
+380,170,Meena,Hyderabad,Fashion,Shoes,2,21406,0,0.0,42812.0,UPI,2025-03-17
+381,301,Arjun,Chennai,Sports,Gym Gloves,1,24683,15,3702.45,20980.55,UPI,2025-06-22
+382,155,Sneha,Hyderabad,Fashion,Jacket,4,42744,10,17097.6,153878.4,Credit Card,2025-12-29
+383,496,Anjali,Pune,Sports,Gym Gloves,2,43816,20,17526.4,70105.6,Credit Card,2025-07-13
+384,158,Vijay,Hyderabad,Fashion,Shirt,5,25863,20,25863.0,103452.0,UPI,2025-04-04
+385,309,Sneha,Delhi,Fashion,Shirt,4,9417,10,3766.8,33901.2,UPI,2025-05-02
+386,178,Sneha,Hyderabad,Electronics,Headphones,4,946,10,378.4,3405.6,Credit Card,2025-05-08
+387,355,Rahul,Bengaluru,Home,Chair,1,3355,15,503.25,2851.75,Cash on Delivery,2025-08-03
+388,497,Arjun,Mumbai,Beauty,Shampoo,3,35984,15,16192.8,91759.2,UPI,2025-09-03
+389,404,Meena,Pune,Fashion,Jeans,4,5030,0,0.0,20120.0,Debit Card,2025-01-11
+390,164,Vijay,Chennai,Electronics,Headphones,2,24806,5,2480.6,47131.4,UPI,2025-10-08
+391,483,Rahul,Bengaluru,Sports,Yoga Mat,1,28467,5,1423.35,27043.65,Cash on Delivery,2025-03-22
+392,28,Rahul,Bengaluru,Fashion,Jeans,4,45891,20,36712.8,146851.2,Debit Card,2025-12-05
+393,145,Vijay,Hyderabad,Electronics,Laptop,4,37671,20,30136.8,120547.2,Cash on Delivery,2025-03-20
+394,28,Sneha,Chennai,Beauty,Perfume,3,43586,20,26151.6,104606.4,Cash on Delivery,2025-04-13
+395,50,Bala,Hyderabad,Fashion,Shoes,1,31235,0,0.0,31235.0,Debit Card,2025-07-23
+396,242,Divya,Pune,Home,Chair,5,25596,5,6399.0,121581.0,Debit Card,2025-07-15
+397,190,Arjun,Mumbai,Electronics,Headphones,4,30678,10,12271.2,110440.8,Credit Card,2025-05-18
+398,289,Bala,Hyderabad,Electronics,Laptop,3,35684,15,16057.8,90994.2,Credit Card,2025-10-11
+399,32,Priya,Delhi,Beauty,Shampoo,5,15643,15,11732.25,66482.75,Debit Card,2025-02-10
+400,203,Bala,Delhi,Sports,Football,1,49823,15,7473.45,42349.55,Credit Card,2025-03-27
+401,498,Kiran,Hyderabad,Fashion,Shirt,4,5335,15,3201.0,18139.0,Credit Card,2025-11-18
+402,76,Meena,Bengaluru,Home,Chair,1,25634,20,5126.8,20507.2,Cash on Delivery,2025-10-10
+403,167,Vijay,Delhi,Beauty,Perfume,5,38707,20,38707.0,154828.0,Cash on Delivery,2025-02-27
+404,213,Arjun,Hyderabad,Sports,Cricket Bat,1,37076,0,0.0,37076.0,Debit Card,2025-10-02
+405,451,Sneha,Mumbai,Home,Bedsheet,4,37688,20,30150.4,120601.6,Cash on Delivery,2025-01-20
+406,89,Vijay,Mumbai,Fashion,Jacket,1,26138,10,2613.8,23524.2,Credit Card,2025-01-26
+407,382,Divya,Bengaluru,Home,Chair,3,20061,10,6018.3,54164.7,Debit Card,2025-09-09
+408,440,Rahul,Hyderabad,Fashion,Shoes,4,21228,10,8491.2,76420.8,Cash on Delivery,2025-11-06
+409,331,Rahul,Hyderabad,Beauty,Face Wash,4,48758,15,29254.8,165777.2,Debit Card,2025-01-29
+410,264,Arjun,Chennai,Home,Bedsheet,2,34559,20,13823.6,55294.4,UPI,2025-03-30
+411,99,Kiran,Chennai,Fashion,Shirt,4,3513,10,1405.2,12646.8,Credit Card,2025-05-21
+412,189,Divya,Delhi,Beauty,Perfume,1,16055,10,1605.5,14449.5,Cash on Delivery,2025-11-01
+413,229,Arjun,Mumbai,Sports,Gym Gloves,3,10916,10,3274.8,29473.2,UPI,2025-05-26
+414,15,Priya,Chennai,Fashion,Jeans,2,42626,5,4262.6,80989.4,Credit Card,2025-05-18
+415,334,Priya,Delhi,Electronics,Laptop,4,8871,5,1774.2,33709.8,UPI,2025-04-25
+416,130,Meena,Bengaluru,Home,Bedsheet,4,23053,15,13831.8,78380.2,Debit Card,2025-04-22
+417,239,Vijay,Pune,Sports,Yoga Mat,5,6905,0,0.0,34525.0,Debit Card,2025-10-15
+418,332,Meena,Delhi,Home,Lamp,1,31771,0,0.0,31771.0,Debit Card,2025-05-22
+419,328,Sneha,Bengaluru,Home,Lamp,2,10025,20,4010.0,16040.0,Credit Card,2025-01-30
+420,413,Meena,Mumbai,Home,Table,1,43152,15,6472.8,36679.2,Debit Card,2025-05-13
+421,465,Priya,Mumbai,Beauty,Perfume,5,46604,20,46604.0,186416.0,Credit Card,2025-06-25
+422,372,Kiran,Pune,Sports,Yoga Mat,3,33447,10,10034.1,90306.9,Credit Card,2025-12-03
+423,449,Anjali,Hyderabad,Home,Chair,4,8584,10,3433.6,30902.4,Credit Card,2025-12-15
+424,461,Sneha,Pune,Electronics,Mobile,3,14836,10,4450.8,40057.2,Cash on Delivery,2025-06-19
+425,191,Vijay,Delhi,Home,Bedsheet,1,31037,0,0.0,31037.0,UPI,2025-08-30
+426,456,Kiran,Delhi,Electronics,Smartwatch,5,19753,15,14814.75,83950.25,UPI,2025-03-19
+427,71,Kiran,Bengaluru,Beauty,Shampoo,2,20934,5,2093.4,39774.6,UPI,2025-09-07
+428,171,Arjun,Bengaluru,Electronics,Laptop,4,18125,5,3625.0,68875.0,Credit Card,2025-10-23
+429,392,Arjun,Mumbai,Electronics,Mobile,5,28623,15,21467.25,121647.75,Cash on Delivery,2025-08-08
+430,495,Divya,Mumbai,Electronics,Laptop,5,13268,10,6634.0,59706.0,UPI,2025-06-14
+431,388,Anjali,Hyderabad,Electronics,Laptop,2,15028,10,3005.6,27050.4,Debit Card,2025-03-08
+432,53,Priya,Delhi,Sports,Gym Gloves,2,4478,0,0.0,8956.0,Debit Card,2025-05-29
+433,234,Anjali,Delhi,Sports,Gym Gloves,4,45208,5,9041.6,171790.4,Debit Card,2025-09-08
+434,184,Kiran,Hyderabad,Beauty,Perfume,2,14901,5,1490.1,28311.9,Credit Card,2025-01-12
+435,302,Anjali,Hyderabad,Electronics,Headphones,1,24788,10,2478.8,22309.2,UPI,2025-11-01
+436,25,Rahul,Pune,Electronics,Laptop,1,27513,15,4126.95,23386.05,Cash on Delivery,2025-03-05
+437,281,Vijay,Mumbai,Fashion,Jeans,1,19933,15,2989.95,16943.05,UPI,2025-12-06
+438,267,Vijay,Delhi,Sports,Football,4,7075,20,5660.0,22640.0,UPI,2025-05-25
+439,59,Rahul,Mumbai,Fashion,Jeans,3,34484,5,5172.6,98279.4,Debit Card,2025-12-27
+440,210,Vijay,Hyderabad,Electronics,Smartwatch,2,45302,15,13590.6,77013.4,Debit Card,2025-05-01
+441,2,Bala,Pune,Electronics,Laptop,5,44045,15,33033.75,187191.25,Credit Card,2025-02-16
+442,400,Anjali,Chennai,Electronics,Headphones,2,30133,10,6026.6,54239.4,Debit Card,2025-08-26
+443,26,Rahul,Hyderabad,Electronics,Headphones,3,44552,10,13365.6,120290.4,Cash on Delivery,2025-03-01
+444,49,Bala,Chennai,Fashion,Jeans,3,23630,15,10633.5,60256.5,Debit Card,2025-02-17
+445,191,Sneha,Hyderabad,Electronics,Smartwatch,4,30119,10,12047.6,108428.4,Cash on Delivery,2025-12-20
+446,436,Divya,Mumbai,Fashion,Shirt,2,45824,0,0.0,91648.0,Credit Card,2025-02-23
+447,214,Meena,Mumbai,Sports,Yoga Mat,2,40263,15,12078.9,68447.1,Debit Card,2025-11-10
+448,15,Arjun,Mumbai,Beauty,Perfume,4,29080,0,0.0,116320.0,UPI,2025-05-14
+449,336,Sneha,Chennai,Sports,Football,3,34219,20,20531.4,82125.6,UPI,2025-08-10
+450,339,Kiran,Mumbai,Home,Bedsheet,2,36791,20,14716.4,58865.6,UPI,2025-01-06
+451,330,Arjun,Delhi,Beauty,Shampoo,2,5106,15,1531.8,8680.2,Debit Card,2025-05-04
+452,170,Vijay,Chennai,Sports,Football,5,42360,15,31770.0,180030.0,Cash on Delivery,2025-05-01
+453,41,Divya,Mumbai,Sports,Yoga Mat,1,32866,15,4929.9,27936.1,Debit Card,2025-03-02
+454,255,Bala,Chennai,Beauty,Shampoo,1,36712,20,7342.4,29369.6,UPI,2025-02-16
+455,406,Meena,Delhi,Home,Table,4,22538,10,9015.2,81136.8,UPI,2025-04-25
+456,433,Divya,Bengaluru,Sports,Yoga Mat,3,47118,15,21203.1,120150.9,UPI,2025-02-19
+457,389,Kiran,Chennai,Home,Lamp,3,36093,20,21655.8,86623.2,Debit Card,2025-12-26
+458,55,Bala,Hyderabad,Beauty,Face Wash,4,7209,10,2883.6,25952.4,Credit Card,2025-04-07
+459,62,Priya,Hyderabad,Beauty,Face Wash,3,7262,15,3267.9,18518.1,UPI,2025-11-21
+460,429,Meena,Chennai,Beauty,Shampoo,5,33243,5,8310.75,157904.25,Cash on Delivery,2025-01-03
+461,272,Bala,Delhi,Beauty,Shampoo,5,11813,20,11813.0,47252.0,Credit Card,2025-03-07
+462,54,Priya,Pune,Sports,Gym Gloves,5,25409,15,19056.75,107988.25,Credit Card,2025-05-21
+463,204,Sneha,Bengaluru,Beauty,Face Wash,2,27249,20,10899.6,43598.4,Debit Card,2025-12-26
+464,281,Sneha,Pune,Sports,Football,2,13943,20,5577.2,22308.8,Debit Card,2025-12-18
+465,177,Arjun,Pune,Fashion,Shoes,1,23284,20,4656.8,18627.2,Cash on Delivery,2025-10-26
+466,293,Priya,Pune,Sports,Gym Gloves,4,1036,20,828.8,3315.2,UPI,2025-01-13
+467,196,Arjun,Chennai,Electronics,Mobile,3,49364,5,7404.6,140687.4,Debit Card,2025-12-16
+468,129,Arjun,Chennai,Home,Table,5,2317,10,1158.5,10426.5,Cash on Delivery,2025-02-22
+469,316,Anjali,Hyderabad,Sports,Yoga Mat,2,33683,10,6736.6,60629.4,UPI,2025-07-15
+470,199,Priya,Pune,Home,Chair,1,48937,10,4893.7,44043.3,Credit Card,2025-11-14
+471,445,Divya,Hyderabad,Home,Table,2,19479,15,5843.7,33114.3,Credit Card,2025-12-16
+472,39,Arjun,Hyderabad,Sports,Cricket Bat,4,2863,15,1717.8,9734.2,Debit Card,2025-10-12
+473,136,Arjun,Hyderabad,Sports,Gym Gloves,1,21863,15,3279.45,18583.55,Credit Card,2025-01-21
+474,79,Sneha,Delhi,Electronics,Headphones,4,37730,20,30184.0,120736.0,Debit Card,2025-02-07
+475,402,Sneha,Delhi,Fashion,Jeans,5,4668,20,4668.0,18672.0,Credit Card,2025-08-01
+476,279,Anjali,Mumbai,Electronics,Headphones,2,14182,10,2836.4,25527.6,Debit Card,2025-07-04
+477,151,Kiran,Delhi,Sports,Yoga Mat,5,49491,0,0.0,247455.0,UPI,2025-12-09
+478,178,Divya,Hyderabad,Sports,Football,1,44931,10,4493.1,40437.9,Cash on Delivery,2025-02-28
+479,198,Vijay,Delhi,Home,Chair,5,24773,20,24773.0,99092.0,Cash on Delivery,2025-09-07
+480,23,Vijay,Pune,Fashion,Shoes,5,5596,0,0.0,27980.0,Credit Card,2025-10-03
+481,274,Bala,Pune,Electronics,Mobile,2,45118,15,13535.4,76700.6,UPI,2025-04-16
+482,276,Priya,Pune,Electronics,Mobile,1,30295,10,3029.5,27265.5,UPI,2025-02-14
+483,38,Bala,Hyderabad,Home,Chair,5,15118,10,7559.0,68031.0,Cash on Delivery,2025-07-18
+484,231,Priya,Mumbai,Home,Chair,4,44325,0,0.0,177300.0,UPI,2025-11-25
+485,369,Meena,Chennai,Sports,Cricket Bat,1,23642,20,4728.4,18913.6,UPI,2025-05-29
+486,403,Vijay,Delhi,Electronics,Headphones,4,25196,15,15117.6,85666.4,UPI,2025-08-31
+487,81,Anjali,Hyderabad,Fashion,Jacket,5,19531,5,4882.75,92772.25,Debit Card,2025-12-13
+488,455,Sneha,Chennai,Sports,Football,1,2937,0,0.0,2937.0,Cash on Delivery,2025-10-03
+489,281,Rahul,Bengaluru,Fashion,Shoes,2,27243,20,10897.2,43588.8,Credit Card,2025-03-24
+490,95,Kiran,Delhi,Home,Table,1,12085,20,2417.0,9668.0,UPI,2025-10-09
+491,237,Anjali,Chennai,Home,Chair,3,6635,5,995.25,18909.75,Cash on Delivery,2025-06-19
+492,183,Arjun,Pune,Fashion,Shirt,3,40800,0,0.0,122400.0,Credit Card,2025-06-12
+493,249,Divya,Bengaluru,Sports,Gym Gloves,5,10187,20,10187.0,40748.0,Debit Card,2025-06-11
+494,491,Priya,Hyderabad,Electronics,Headphones,2,14717,15,4415.1,25018.9,Debit Card,2025-07-04
+495,69,Sneha,Mumbai,Beauty,Shampoo,3,20219,15,9098.55,51558.45,UPI,2025-03-31
+496,331,Meena,Chennai,Home,Table,5,13073,10,6536.5,58828.5,UPI,2025-02-08
+497,457,Bala,Delhi,Electronics,Smartwatch,5,14143,0,0.0,70715.0,Debit Card,2025-10-06
+498,458,Anjali,Mumbai,Fashion,Shoes,4,14834,20,11867.2,47468.8,Debit Card,2025-03-10
+499,238,Anjali,Delhi,Electronics,Smartwatch,3,33110,0,0.0,99330.0,Credit Card,2025-11-11
+500,351,Arjun,Delhi,Fashion,Jacket,2,11940,20,4776.0,19104.0,Credit Card,2025-09-05
+501,481,Sneha,Chennai,Fashion,Jacket,2,4319,10,863.8,7774.2,Debit Card,2025-04-30
+502,22,Kiran,Delhi,Home,Bedsheet,4,29995,0,0.0,119980.0,UPI,2025-11-29
+503,166,Rahul,Pune,Sports,Gym Gloves,3,38121,20,22872.6,91490.4,Credit Card,2025-07-12
+504,335,Priya,Bengaluru,Sports,Cricket Bat,5,16687,15,12515.25,70919.75,Credit Card,2025-09-22
+505,208,Sneha,Bengaluru,Beauty,Shampoo,5,632,20,632.0,2528.0,Credit Card,2025-08-14
+506,85,Kiran,Chennai,Sports,Gym Gloves,2,10046,5,1004.6,19087.4,Credit Card,2025-07-05
+507,309,Rahul,Pune,Fashion,Jacket,3,47402,0,0.0,142206.0,Cash on Delivery,2025-12-12
+508,246,Divya,Hyderabad,Sports,Football,4,1671,5,334.2,6349.8,UPI,2025-03-07
+509,294,Meena,Hyderabad,Fashion,Shirt,5,9824,0,0.0,49120.0,Credit Card,2025-05-13
+510,473,Arjun,Delhi,Beauty,Perfume,3,5819,5,872.85,16584.15,Cash on Delivery,2025-11-07
+511,242,Divya,Hyderabad,Fashion,Jacket,5,9552,20,9552.0,38208.0,Credit Card,2025-11-16
+512,338,Anjali,Bengaluru,Fashion,Shoes,4,39294,20,31435.2,125740.8,UPI,2025-04-28
+513,194,Priya,Hyderabad,Electronics,Laptop,2,34456,20,13782.4,55129.6,Cash on Delivery,2025-03-18
+514,311,Rahul,Hyderabad,Beauty,Perfume,5,33186,0,0.0,165930.0,UPI,2025-09-04
+515,338,Arjun,Delhi,Sports,Cricket Bat,4,34412,15,20647.2,117000.8,Debit Card,2025-01-23
+516,358,Anjali,Mumbai,Fashion,Jacket,4,23171,20,18536.8,74147.2,UPI,2025-08-06
+517,69,Vijay,Mumbai,Fashion,Shirt,3,39409,20,23645.4,94581.6,Cash on Delivery,2025-05-12
+518,97,Bala,Pune,Electronics,Laptop,5,671,15,503.25,2851.75,Credit Card,2025-12-19
+519,412,Sneha,Mumbai,Home,Chair,2,28123,20,11249.2,44996.8,Debit Card,2025-05-14
+520,438,Anjali,Mumbai,Sports,Gym Gloves,5,18259,15,13694.25,77600.75,Credit Card,2025-07-31
+521,283,Anjali,Mumbai,Fashion,Shoes,5,36566,15,27424.5,155405.5,Debit Card,2025-06-07
+522,296,Sneha,Pune,Beauty,Face Wash,1,49208,5,2460.4,46747.6,Cash on Delivery,2025-12-25
+523,487,Arjun,Chennai,Fashion,Jacket,3,36282,20,21769.2,87076.8,UPI,2025-03-24
+524,200,Bala,Chennai,Fashion,Jacket,5,28732,0,0.0,143660.0,UPI,2025-05-15
+525,114,Sneha,Chennai,Sports,Cricket Bat,4,26456,20,21164.8,84659.2,Debit Card,2025-12-31
+526,494,Meena,Chennai,Fashion,Jacket,4,901,5,180.2,3423.8,Debit Card,2025-04-10
+527,18,Meena,Delhi,Sports,Football,5,11307,0,0.0,56535.0,Debit Card,2025-05-03
+528,336,Bala,Hyderabad,Electronics,Headphones,4,23342,15,14005.2,79362.8,Cash on Delivery,2025-10-28
+529,103,Anjali,Chennai,Electronics,Laptop,5,18844,20,18844.0,75376.0,Debit Card,2025-06-27
+530,494,Vijay,Hyderabad,Sports,Football,4,26673,20,21338.4,85353.6,UPI,2025-05-14
+531,90,Priya,Delhi,Electronics,Laptop,5,19484,10,9742.0,87678.0,UPI,2025-09-20
+532,490,Vijay,Delhi,Sports,Gym Gloves,4,24912,20,19929.6,79718.4,Cash on Delivery,2025-05-05
+533,388,Sneha,Mumbai,Beauty,Perfume,4,7819,10,3127.6,28148.4,UPI,2025-07-15
+534,325,Kiran,Pune,Fashion,Shoes,4,23340,20,18672.0,74688.0,UPI,2025-12-25
+535,427,Vijay,Hyderabad,Home,Chair,4,44351,10,17740.4,159663.6,UPI,2025-10-11
+536,477,Arjun,Mumbai,Home,Lamp,2,37798,10,7559.6,68036.4,Credit Card,2025-12-16
+537,477,Kiran,Mumbai,Fashion,Jeans,2,17593,5,1759.3,33426.7,Credit Card,2025-04-14
+538,428,Kiran,Delhi,Home,Table,1,8056,0,0.0,8056.0,Cash on Delivery,2025-11-11
+539,4,Anjali,Chennai,Beauty,Cream,5,20871,15,15653.25,88701.75,Debit Card,2025-09-09
+540,94,Anjali,Bengaluru,Beauty,Face Wash,5,8604,0,0.0,43020.0,Cash on Delivery,2025-09-02
+541,482,Anjali,Chennai,Sports,Gym Gloves,4,45179,5,9035.8,171680.2,Cash on Delivery,2025-03-03
+542,358,Anjali,Mumbai,Home,Chair,1,44378,5,2218.9,42159.1,Cash on Delivery,2025-10-25
+543,52,Sneha,Bengaluru,Sports,Gym Gloves,2,36150,10,7230.0,65070.0,Credit Card,2025-05-18
+544,242,Meena,Bengaluru,Home,Table,4,27983,5,5596.6,106335.4,Cash on Delivery,2025-12-25
+545,386,Sneha,Bengaluru,Beauty,Cream,4,11989,20,9591.2,38364.8,Credit Card,2025-10-22
+546,352,Kiran,Chennai,Home,Table,5,28525,15,21393.75,121231.25,Credit Card,2025-03-16
+547,410,Arjun,Mumbai,Electronics,Mobile,4,32941,5,6588.2,125175.8,Debit Card,2025-09-07
+548,154,Vijay,Delhi,Sports,Cricket Bat,4,6686,5,1337.2,25406.8,UPI,2025-04-21
+549,417,Vijay,Mumbai,Electronics,Smartwatch,3,17224,10,5167.2,46504.8,Debit Card,2025-10-14
+550,286,Vijay,Bengaluru,Electronics,Smartwatch,1,23209,20,4641.8,18567.2,Credit Card,2025-10-23
+551,295,Anjali,Hyderabad,Home,Lamp,3,44318,20,26590.8,106363.2,Cash on Delivery,2025-08-17
+552,456,Rahul,Mumbai,Sports,Gym Gloves,4,41599,5,8319.8,158076.2,Credit Card,2025-11-24
+553,414,Sneha,Mumbai,Sports,Yoga Mat,1,5384,5,269.2,5114.8,Debit Card,2025-04-27
+554,161,Sneha,Pune,Home,Lamp,5,42447,15,31835.25,180399.75,Debit Card,2025-08-16
+555,400,Sneha,Pune,Sports,Yoga Mat,4,11165,5,2233.0,42427.0,UPI,2025-03-06
+556,373,Kiran,Pune,Home,Chair,2,11138,15,3341.4,18934.6,UPI,2025-02-18
+557,33,Divya,Delhi,Electronics,Laptop,4,34539,0,0.0,138156.0,UPI,2025-05-15
+558,317,Arjun,Chennai,Beauty,Cream,2,16413,10,3282.6,29543.4,Cash on Delivery,2025-11-17
+559,65,Arjun,Delhi,Fashion,Shirt,1,43686,10,4368.6,39317.4,Debit Card,2025-09-01
+560,240,Anjali,Bengaluru,Sports,Yoga Mat,2,45919,20,18367.6,73470.4,Credit Card,2025-10-30
+561,306,Divya,Pune,Sports,Yoga Mat,5,42129,20,42129.0,168516.0,Debit Card,2025-06-27
+562,247,Anjali,Hyderabad,Electronics,Smartwatch,3,24171,15,10876.95,61636.05,Debit Card,2025-03-21
+563,156,Bala,Chennai,Sports,Football,3,18993,15,8546.85,48432.15,UPI,2025-12-19
+564,473,Divya,Mumbai,Home,Chair,4,19396,20,15516.8,62067.2,Credit Card,2025-01-04
+565,281,Sneha,Hyderabad,Beauty,Shampoo,4,16577,5,3315.4,62992.6,Cash on Delivery,2025-07-13
+566,113,Vijay,Chennai,Beauty,Face Wash,5,40387,10,20193.5,181741.5,Debit Card,2025-11-29
+567,381,Anjali,Bengaluru,Beauty,Face Wash,1,12154,5,607.7,11546.3,Debit Card,2025-02-26
+568,327,Divya,Delhi,Beauty,Cream,5,32443,5,8110.75,154104.25,Debit Card,2025-01-10
+569,78,Bala,Delhi,Electronics,Mobile,1,18688,10,1868.8,16819.2,Credit Card,2025-08-13
+570,373,Bala,Hyderabad,Electronics,Mobile,1,32547,5,1627.35,30919.65,Debit Card,2025-08-04
+571,160,Divya,Bengaluru,Beauty,Perfume,3,5457,5,818.55,15552.45,UPI,2025-05-17
+572,398,Priya,Chennai,Sports,Yoga Mat,2,12795,10,2559.0,23031.0,Cash on Delivery,2025-01-07
+573,63,Kiran,Mumbai,Beauty,Face Wash,1,13253,15,1987.95,11265.05,UPI,2025-09-24
+574,341,Kiran,Mumbai,Beauty,Cream,3,10594,0,0.0,31782.0,UPI,2025-05-10
+575,247,Vijay,Hyderabad,Home,Chair,2,7600,5,760.0,14440.0,Cash on Delivery,2025-06-16
+576,8,Arjun,Bengaluru,Sports,Cricket Bat,4,16131,0,0.0,64524.0,UPI,2025-10-25
+577,402,Divya,Pune,Sports,Football,3,6064,5,909.6,17282.4,Credit Card,2025-09-13
+578,47,Meena,Bengaluru,Electronics,Laptop,3,42442,5,6366.3,120959.7,UPI,2025-03-06
+579,250,Kiran,Bengaluru,Sports,Gym Gloves,4,48250,5,9650.0,183350.0,UPI,2025-12-19
+580,194,Sneha,Pune,Fashion,Shoes,1,32004,15,4800.6,27203.4,Debit Card,2025-10-05
+581,357,Divya,Hyderabad,Sports,Football,5,22984,10,11492.0,103428.0,Cash on Delivery,2025-05-21
+582,445,Meena,Delhi,Fashion,Shirt,5,10359,15,7769.25,44025.75,Debit Card,2025-05-15
+583,278,Sneha,Mumbai,Electronics,Smartwatch,2,1426,20,570.4,2281.6,Debit Card,2025-11-14
+584,123,Sneha,Pune,Electronics,Smartwatch,2,34545,15,10363.5,58726.5,Credit Card,2025-11-10
+585,145,Sneha,Mumbai,Home,Chair,1,34488,0,0.0,34488.0,UPI,2025-03-08
+586,92,Bala,Hyderabad,Electronics,Smartwatch,2,6671,0,0.0,13342.0,Cash on Delivery,2025-12-03
+587,251,Anjali,Delhi,Sports,Gym Gloves,1,24209,5,1210.45,22998.55,UPI,2025-01-07
+588,477,Kiran,Pune,Beauty,Perfume,4,42072,0,0.0,168288.0,Debit Card,2025-10-13
+589,381,Priya,Bengaluru,Electronics,Headphones,5,2864,0,0.0,14320.0,Debit Card,2025-02-09
+590,484,Kiran,Delhi,Electronics,Laptop,2,35042,15,10512.6,59571.4,Credit Card,2025-04-09
+591,270,Kiran,Delhi,Fashion,Jacket,1,42052,20,8410.4,33641.6,Debit Card,2025-12-12
+592,235,Priya,Chennai,Fashion,Jeans,5,26516,20,26516.0,106064.0,Debit Card,2025-12-03
+593,81,Anjali,Delhi,Beauty,Cream,3,36250,10,10875.0,97875.0,Debit Card,2025-07-31
+594,392,Priya,Pune,Home,Table,5,35958,5,8989.5,170800.5,Cash on Delivery,2025-10-09
+595,475,Vijay,Bengaluru,Beauty,Shampoo,4,212,0,0.0,848.0,Debit Card,2025-11-02
+596,9,Anjali,Hyderabad,Home,Chair,3,14741,5,2211.15,42011.85,Debit Card,2025-01-12
+597,396,Vijay,Delhi,Sports,Football,1,2673,15,400.95,2272.05,Debit Card,2025-03-21
+598,71,Vijay,Bengaluru,Sports,Football,2,16993,10,3398.6,30587.4,UPI,2025-10-20
+599,205,Meena,Hyderabad,Electronics,Headphones,4,11531,15,6918.6,39205.4,UPI,2025-11-01
+600,329,Vijay,Chennai,Sports,Yoga Mat,1,3864,10,386.4,3477.6,Debit Card,2025-08-11
+601,214,Rahul,Hyderabad,Sports,Cricket Bat,4,3747,10,1498.8,13489.2,UPI,2025-06-13
+602,277,Meena,Hyderabad,Home,Table,2,3510,15,1053.0,5967.0,Cash on Delivery,2025-11-01
+603,295,Anjali,Chennai,Fashion,Jacket,3,26042,5,3906.3,74219.7,Credit Card,2025-06-22
+604,43,Divya,Delhi,Electronics,Smartwatch,3,5775,15,2598.75,14726.25,Cash on Delivery,2025-12-24
+605,67,Arjun,Mumbai,Sports,Football,4,26107,20,20885.6,83542.4,Credit Card,2025-10-15
+606,316,Anjali,Hyderabad,Fashion,Shirt,3,28384,10,8515.2,76636.8,UPI,2025-02-27
+607,344,Priya,Mumbai,Home,Lamp,2,21219,10,4243.8,38194.2,UPI,2025-06-06
+608,87,Sneha,Delhi,Beauty,Face Wash,4,3141,5,628.2,11935.8,Credit Card,2025-12-17
+609,192,Arjun,Pune,Electronics,Laptop,1,16128,20,3225.6,12902.4,Credit Card,2025-05-28
+610,8,Sneha,Pune,Electronics,Headphones,4,31079,0,0.0,124316.0,Debit Card,2025-04-18
+611,379,Anjali,Hyderabad,Fashion,Shoes,5,31855,20,31855.0,127420.0,Credit Card,2025-12-22
+612,358,Bala,Mumbai,Sports,Cricket Bat,3,11362,0,0.0,34086.0,Debit Card,2025-04-13
+613,405,Meena,Bengaluru,Electronics,Smartwatch,1,4564,15,684.6,3879.4,Debit Card,2025-12-06
+614,437,Sneha,Chennai,Electronics,Headphones,4,15349,15,9209.4,52186.6,UPI,2025-06-11
+615,249,Meena,Delhi,Electronics,Mobile,2,33010,15,9903.0,56117.0,UPI,2025-01-21
+616,127,Anjali,Bengaluru,Home,Bedsheet,4,48984,5,9796.8,186139.2,UPI,2025-06-27
+617,351,Sneha,Bengaluru,Home,Table,5,18279,0,0.0,91395.0,Debit Card,2025-07-18
+618,456,Bala,Delhi,Home,Table,2,22599,15,6779.7,38418.3,Credit Card,2025-02-14
+619,374,Priya,Delhi,Sports,Football,4,15952,20,12761.6,51046.4,Credit Card,2025-08-07
+620,497,Vijay,Delhi,Home,Bedsheet,5,8835,5,2208.75,41966.25,Credit Card,2025-10-25
+621,278,Kiran,Hyderabad,Home,Table,4,9712,20,7769.6,31078.4,Credit Card,2025-06-12
+622,35,Anjali,Delhi,Electronics,Mobile,3,9736,0,0.0,29208.0,Debit Card,2025-07-31
+623,493,Priya,Bengaluru,Beauty,Cream,2,12516,0,0.0,25032.0,Credit Card,2025-04-05
+624,14,Meena,Delhi,Home,Table,5,15416,5,3854.0,73226.0,UPI,2025-07-03
+625,41,Divya,Hyderabad,Sports,Yoga Mat,3,12257,15,5515.65,31255.35,Cash on Delivery,2025-08-31
+626,71,Arjun,Hyderabad,Fashion,Shirt,4,1183,10,473.2,4258.8,Cash on Delivery,2025-04-24
+627,381,Kiran,Hyderabad,Electronics,Mobile,4,40639,15,24383.4,138172.6,Debit Card,2025-08-23
+628,455,Kiran,Mumbai,Beauty,Perfume,5,48390,15,36292.5,205657.5,Debit Card,2025-07-21
+629,314,Meena,Delhi,Sports,Cricket Bat,5,7364,15,5523.0,31297.0,Cash on Delivery,2025-01-22
+630,450,Kiran,Delhi,Sports,Yoga Mat,1,36749,15,5512.35,31236.65,UPI,2025-04-08
+631,150,Divya,Mumbai,Home,Lamp,4,11110,15,6666.0,37774.0,Debit Card,2025-11-10
+632,471,Bala,Pune,Sports,Football,4,42542,15,25525.2,144642.8,UPI,2025-09-14
+633,58,Arjun,Delhi,Sports,Football,4,27303,10,10921.2,98290.8,Cash on Delivery,2025-01-13
+634,92,Divya,Delhi,Fashion,Jacket,1,16589,10,1658.9,14930.1,Credit Card,2025-03-05
+635,47,Rahul,Pune,Beauty,Cream,1,34528,15,5179.2,29348.8,Credit Card,2025-07-13
+636,282,Priya,Chennai,Fashion,Shoes,5,43422,5,10855.5,206254.5,Credit Card,2025-03-16
+637,92,Bala,Mumbai,Home,Lamp,4,19125,5,3825.0,72675.0,UPI,2025-03-09
+638,492,Kiran,Chennai,Sports,Gym Gloves,1,30257,15,4538.55,25718.45,Cash on Delivery,2025-10-06
+639,414,Bala,Delhi,Beauty,Face Wash,2,38791,15,11637.3,65944.7,Cash on Delivery,2025-07-29
+640,227,Rahul,Delhi,Sports,Cricket Bat,2,36070,10,7214.0,64926.0,Credit Card,2025-01-26
+641,95,Arjun,Chennai,Home,Chair,2,2325,20,930.0,3720.0,Debit Card,2025-06-19
+642,472,Rahul,Chennai,Electronics,Smartwatch,2,10773,10,2154.6,19391.4,Credit Card,2025-08-22
+643,384,Meena,Bengaluru,Electronics,Laptop,3,21356,10,6406.8,57661.2,Cash on Delivery,2025-02-04
+644,389,Priya,Delhi,Electronics,Headphones,4,9017,0,0.0,36068.0,Debit Card,2025-06-18
+645,270,Priya,Delhi,Fashion,Jeans,5,4013,0,0.0,20065.0,UPI,2025-09-05
+646,371,Meena,Pune,Home,Bedsheet,5,20941,10,10470.5,94234.5,Debit Card,2025-03-08
+647,315,Meena,Mumbai,Sports,Yoga Mat,4,11990,20,9592.0,38368.0,Credit Card,2025-12-29
+648,149,Kiran,Chennai,Electronics,Laptop,4,41190,0,0.0,164760.0,Credit Card,2025-11-12
+649,213,Priya,Chennai,Home,Lamp,5,41979,5,10494.75,199400.25,UPI,2025-11-24
+650,104,Vijay,Bengaluru,Electronics,Headphones,3,33406,20,20043.6,80174.4,Debit Card,2025-01-04
+651,59,Sneha,Bengaluru,Beauty,Perfume,2,12915,10,2583.0,23247.0,Debit Card,2025-12-11
+652,246,Divya,Chennai,Fashion,Jacket,2,41304,15,12391.2,70216.8,Debit Card,2025-08-25
+653,402,Priya,Pune,Electronics,Headphones,5,47711,10,23855.5,214699.5,UPI,2025-04-17
+654,296,Sneha,Bengaluru,Electronics,Mobile,3,2242,10,672.6,6053.4,Cash on Delivery,2025-11-17
+655,274,Arjun,Delhi,Sports,Yoga Mat,2,39206,0,0.0,78412.0,Debit Card,2025-12-28
+656,440,Sneha,Pune,Electronics,Headphones,4,5888,15,3532.8,20019.2,Credit Card,2025-07-10
+657,232,Vijay,Hyderabad,Sports,Gym Gloves,2,7555,10,1511.0,13599.0,UPI,2025-04-14
+658,468,Rahul,Mumbai,Sports,Cricket Bat,4,32971,5,6594.2,125289.8,Credit Card,2025-06-24
+659,473,Divya,Pune,Sports,Gym Gloves,3,9590,0,0.0,28770.0,Credit Card,2025-04-16
+660,371,Bala,Mumbai,Beauty,Perfume,1,20580,0,0.0,20580.0,UPI,2025-06-20
+661,240,Bala,Chennai,Sports,Gym Gloves,1,38050,10,3805.0,34245.0,Credit Card,2025-06-14
+662,103,Kiran,Bengaluru,Home,Lamp,4,44182,0,0.0,176728.0,Debit Card,2025-03-18
+663,81,Vijay,Chennai,Electronics,Laptop,2,35755,10,7151.0,64359.0,Debit Card,2025-05-19
+664,73,Vijay,Delhi,Fashion,Jeans,1,20606,20,4121.2,16484.8,Debit Card,2025-10-04
+665,228,Bala,Hyderabad,Electronics,Smartwatch,1,7142,15,1071.3,6070.7,UPI,2025-02-14
+666,219,Priya,Hyderabad,Sports,Yoga Mat,5,23506,10,11753.0,105777.0,Debit Card,2025-04-12
+667,366,Anjali,Chennai,Beauty,Face Wash,1,45983,15,6897.45,39085.55,UPI,2025-08-22
+668,159,Divya,Mumbai,Fashion,Jeans,2,40631,10,8126.2,73135.8,Debit Card,2025-07-20
+669,94,Sneha,Bengaluru,Beauty,Shampoo,1,4483,15,672.45,3810.55,UPI,2025-06-29
+670,246,Divya,Hyderabad,Home,Lamp,5,37862,5,9465.5,179844.5,UPI,2025-07-27
+671,419,Rahul,Bengaluru,Sports,Cricket Bat,3,35114,15,15801.3,89540.7,Cash on Delivery,2025-10-30
+672,212,Kiran,Delhi,Fashion,Jeans,4,25353,0,0.0,101412.0,Debit Card,2025-04-17
+673,417,Meena,Mumbai,Beauty,Cream,5,45690,5,11422.5,217027.5,Credit Card,2025-12-06
+674,343,Rahul,Pune,Sports,Yoga Mat,1,39008,20,7801.6,31206.4,Cash on Delivery,2025-06-16
+675,285,Rahul,Mumbai,Fashion,Shoes,4,4761,20,3808.8,15235.2,UPI,2025-12-17
+676,417,Meena,Mumbai,Home,Bedsheet,1,6133,5,306.65,5826.35,Credit Card,2025-10-25
+677,463,Bala,Hyderabad,Fashion,Jacket,5,19303,15,14477.25,82037.75,Cash on Delivery,2025-04-11
+678,106,Sneha,Bengaluru,Sports,Gym Gloves,4,47241,10,18896.4,170067.6,UPI,2025-10-26
+679,5,Meena,Delhi,Beauty,Face Wash,3,4290,10,1287.0,11583.0,UPI,2025-01-01
+680,361,Anjali,Bengaluru,Electronics,Headphones,1,15616,15,2342.4,13273.6,Cash on Delivery,2025-11-17
+681,163,Priya,Mumbai,Beauty,Shampoo,5,14042,5,3510.5,66699.5,Cash on Delivery,2025-03-13
+682,97,Anjali,Mumbai,Home,Bedsheet,2,19105,5,1910.5,36299.5,Credit Card,2025-01-06
+683,37,Bala,Hyderabad,Beauty,Shampoo,2,5748,5,574.8,10921.2,Cash on Delivery,2025-08-22
+684,458,Meena,Mumbai,Sports,Football,4,33585,15,20151.0,114189.0,Cash on Delivery,2025-07-16
+685,182,Kiran,Hyderabad,Beauty,Perfume,5,32847,5,8211.75,156023.25,Debit Card,2025-07-30
+686,475,Anjali,Delhi,Home,Chair,1,37434,15,5615.1,31818.9,Debit Card,2025-02-27
+687,298,Divya,Pune,Electronics,Mobile,5,49390,10,24695.0,222255.0,Cash on Delivery,2025-09-22
+688,41,Anjali,Delhi,Electronics,Mobile,4,41531,0,0.0,166124.0,Debit Card,2025-11-10
+689,28,Sneha,Delhi,Electronics,Smartwatch,4,33797,15,20278.2,114909.8,Debit Card,2025-08-04
+690,181,Vijay,Bengaluru,Fashion,Shirt,5,49314,10,24657.0,221913.0,Debit Card,2025-02-01
+691,323,Divya,Delhi,Fashion,Shirt,3,48524,20,29114.4,116457.6,UPI,2025-05-27
+692,249,Rahul,Hyderabad,Sports,Cricket Bat,3,16718,5,2507.7,47646.3,Debit Card,2025-05-21
+693,440,Vijay,Chennai,Electronics,Mobile,5,48628,5,12157.0,230983.0,Cash on Delivery,2025-07-09
+694,414,Arjun,Bengaluru,Fashion,Jacket,2,34762,0,0.0,69524.0,Debit Card,2025-02-13
+695,496,Arjun,Delhi,Fashion,Jacket,4,25311,5,5062.2,96181.8,Cash on Delivery,2025-11-23
+696,86,Kiran,Delhi,Home,Chair,3,49711,0,0.0,149133.0,UPI,2025-03-27
+697,238,Priya,Mumbai,Home,Bedsheet,5,15513,15,11634.75,65930.25,Cash on Delivery,2025-08-31
+698,135,Arjun,Delhi,Beauty,Perfume,3,29613,15,13325.85,75513.15,Debit Card,2025-09-29
+699,350,Bala,Chennai,Sports,Gym Gloves,4,40208,10,16083.2,144748.8,Debit Card,2025-05-19
+700,137,Rahul,Bengaluru,Sports,Yoga Mat,4,44455,5,8891.0,168929.0,Credit Card,2025-09-24
+701,173,Arjun,Bengaluru,Sports,Cricket Bat,1,4653,0,0.0,4653.0,Cash on Delivery,2025-02-20
+702,269,Rahul,Pune,Beauty,Cream,2,47730,10,9546.0,85914.0,Debit Card,2025-04-09
+703,18,Bala,Delhi,Electronics,Laptop,5,43231,5,10807.75,205347.25,UPI,2025-12-29
+704,491,Rahul,Chennai,Sports,Football,4,43217,20,34573.6,138294.4,Credit Card,2025-02-26
+705,357,Arjun,Bengaluru,Home,Bedsheet,1,42063,15,6309.45,35753.55,Debit Card,2025-08-07
+706,355,Sneha,Bengaluru,Fashion,Shirt,3,4288,15,1929.6,10934.4,Cash on Delivery,2025-06-20
+707,31,Vijay,Bengaluru,Fashion,Jacket,1,32425,5,1621.25,30803.75,Cash on Delivery,2025-04-02
+708,331,Divya,Chennai,Fashion,Jacket,2,40436,0,0.0,80872.0,Cash on Delivery,2025-05-13
+709,53,Bala,Chennai,Electronics,Headphones,4,1429,15,857.4,4858.6,Credit Card,2025-12-01
+710,328,Bala,Chennai,Beauty,Cream,2,46078,10,9215.6,82940.4,Cash on Delivery,2025-10-22
+711,2,Anjali,Pune,Beauty,Shampoo,4,26670,0,0.0,106680.0,Credit Card,2025-01-02
+712,197,Divya,Chennai,Sports,Gym Gloves,3,44884,10,13465.2,121186.8,Cash on Delivery,2025-01-29
+713,324,Rahul,Bengaluru,Sports,Gym Gloves,1,30322,10,3032.2,27289.8,Credit Card,2025-04-01
+714,284,Bala,Mumbai,Fashion,Shoes,4,7197,10,2878.8,25909.2,Cash on Delivery,2025-02-13
+715,454,Divya,Pune,Fashion,Jeans,1,12854,0,0.0,12854.0,Credit Card,2025-09-08
+716,200,Rahul,Delhi,Home,Bedsheet,5,29645,0,0.0,148225.0,UPI,2025-06-23
+717,29,Sneha,Pune,Electronics,Smartwatch,1,14072,20,2814.4,11257.6,Cash on Delivery,2025-12-14
+718,446,Anjali,Hyderabad,Sports,Football,1,2616,5,130.8,2485.2,Cash on Delivery,2025-12-01
+719,10,Divya,Delhi,Electronics,Mobile,2,1141,5,114.1,2167.9,UPI,2025-06-07
+720,421,Rahul,Mumbai,Sports,Football,5,4391,0,0.0,21955.0,UPI,2025-09-12
+721,305,Meena,Hyderabad,Electronics,Mobile,4,22308,15,13384.8,75847.2,Debit Card,2025-03-03
+722,500,Meena,Delhi,Fashion,Shoes,2,3187,20,1274.8,5099.2,Credit Card,2025-06-21
+723,33,Rahul,Bengaluru,Fashion,Jacket,2,45832,10,9166.4,82497.6,Credit Card,2025-08-13
+724,125,Meena,Chennai,Fashion,Shirt,5,24850,5,6212.5,118037.5,UPI,2025-09-07
+725,42,Bala,Chennai,Fashion,Shirt,5,18794,15,14095.5,79874.5,Cash on Delivery,2025-12-21
+726,65,Kiran,Hyderabad,Home,Bedsheet,4,15879,5,3175.8,60340.2,UPI,2025-11-02
+727,93,Divya,Delhi,Electronics,Headphones,3,27645,0,0.0,82935.0,Credit Card,2025-04-09
+728,61,Anjali,Chennai,Sports,Gym Gloves,5,33462,5,8365.5,158944.5,Cash on Delivery,2025-11-17
+729,338,Kiran,Bengaluru,Electronics,Mobile,1,9979,15,1496.85,8482.15,Cash on Delivery,2025-04-01
+730,82,Bala,Chennai,Home,Lamp,2,28686,10,5737.2,51634.8,Debit Card,2025-11-12
+731,413,Divya,Chennai,Electronics,Laptop,5,11726,5,2931.5,55698.5,UPI,2025-09-06
+732,264,Rahul,Chennai,Fashion,Jacket,5,38195,10,19097.5,171877.5,Cash on Delivery,2025-04-12
+733,383,Sneha,Hyderabad,Electronics,Headphones,2,6626,5,662.6,12589.4,Cash on Delivery,2025-04-13
+734,193,Kiran,Chennai,Beauty,Shampoo,1,28764,5,1438.2,27325.8,Credit Card,2025-11-09
+735,233,Arjun,Mumbai,Home,Table,4,47374,5,9474.8,180021.2,Debit Card,2025-05-19
+736,104,Sneha,Hyderabad,Electronics,Laptop,3,9145,0,0.0,27435.0,Cash on Delivery,2025-08-23
+737,215,Arjun,Bengaluru,Fashion,Shoes,5,10475,20,10475.0,41900.0,Credit Card,2025-10-23
+738,497,Anjali,Hyderabad,Electronics,Smartwatch,5,32261,5,8065.25,153239.75,Cash on Delivery,2025-08-25
+739,143,Bala,Pune,Beauty,Face Wash,2,21649,15,6494.7,36803.3,Credit Card,2025-10-30
+740,485,Arjun,Delhi,Electronics,Smartwatch,1,2825,15,423.75,2401.25,UPI,2025-08-06
+741,272,Priya,Mumbai,Electronics,Smartwatch,4,15962,0,0.0,63848.0,UPI,2025-12-21
+742,375,Priya,Hyderabad,Fashion,Shoes,3,15867,0,0.0,47601.0,UPI,2025-09-03
+743,343,Vijay,Hyderabad,Beauty,Perfume,4,30593,5,6118.6,116253.4,Cash on Delivery,2025-04-05
+744,405,Sneha,Pune,Beauty,Perfume,1,25423,10,2542.3,22880.7,UPI,2025-06-01
+745,219,Vijay,Pune,Sports,Football,1,40862,10,4086.2,36775.8,UPI,2025-09-21
+746,485,Sneha,Chennai,Electronics,Smartwatch,3,30697,20,18418.2,73672.8,UPI,2025-07-07
+747,188,Arjun,Pune,Sports,Cricket Bat,5,46687,5,11671.75,221763.25,Credit Card,2025-06-21
+748,123,Anjali,Chennai,Beauty,Face Wash,2,21201,10,4240.2,38161.8,Debit Card,2025-09-15
+749,349,Priya,Bengaluru,Electronics,Laptop,3,22824,15,10270.8,58201.2,Cash on Delivery,2025-09-14
+750,270,Rahul,Mumbai,Sports,Gym Gloves,4,40894,10,16357.6,147218.4,UPI,2025-04-07
+751,457,Divya,Chennai,Electronics,Smartwatch,2,19098,0,0.0,38196.0,UPI,2025-03-26
+752,142,Rahul,Pune,Fashion,Jacket,2,13586,20,5434.4,21737.6,UPI,2025-05-31
+753,214,Anjali,Hyderabad,Beauty,Cream,4,29288,0,0.0,117152.0,Debit Card,2025-04-07
+754,33,Bala,Hyderabad,Sports,Gym Gloves,4,38125,10,15250.0,137250.0,Debit Card,2025-09-06
+755,304,Anjali,Delhi,Beauty,Shampoo,3,37375,5,5606.25,106518.75,Debit Card,2025-03-29
+756,405,Vijay,Hyderabad,Beauty,Cream,3,3301,5,495.15,9407.85,Debit Card,2025-05-26
+757,234,Arjun,Delhi,Fashion,Shoes,2,11692,5,1169.2,22214.8,Credit Card,2025-05-02
+758,60,Bala,Bengaluru,Sports,Football,4,17266,10,6906.4,62157.6,Credit Card,2025-04-16
+759,288,Bala,Pune,Home,Lamp,2,24639,15,7391.7,41886.3,Credit Card,2025-10-01
+760,155,Rahul,Chennai,Beauty,Shampoo,2,30218,10,6043.6,54392.4,Credit Card,2025-01-03
+761,497,Anjali,Delhi,Home,Lamp,4,19194,20,15355.2,61420.8,Credit Card,2025-10-17
+762,374,Divya,Bengaluru,Electronics,Smartwatch,1,9337,20,1867.4,7469.6,UPI,2025-06-07
+763,13,Priya,Delhi,Fashion,Jacket,3,6260,10,1878.0,16902.0,UPI,2025-11-08
+764,329,Kiran,Delhi,Sports,Football,3,13026,0,0.0,39078.0,UPI,2025-10-03
+765,435,Divya,Pune,Electronics,Smartwatch,2,32343,10,6468.6,58217.4,UPI,2025-12-08
+766,185,Priya,Hyderabad,Beauty,Cream,4,24633,0,0.0,98532.0,Debit Card,2025-06-26
+767,180,Vijay,Mumbai,Sports,Cricket Bat,2,47900,15,14370.0,81430.0,Cash on Delivery,2025-08-15
+768,148,Arjun,Pune,Beauty,Shampoo,2,38681,20,15472.4,61889.6,UPI,2025-03-15
+769,107,Vijay,Mumbai,Sports,Gym Gloves,1,38910,15,5836.5,33073.5,UPI,2025-01-04
+770,210,Vijay,Mumbai,Fashion,Jacket,5,49695,5,12423.75,236051.25,Credit Card,2025-04-06
+771,427,Priya,Bengaluru,Sports,Yoga Mat,1,19991,20,3998.2,15992.8,Debit Card,2025-09-10
+772,287,Divya,Hyderabad,Electronics,Laptop,2,17414,10,3482.8,31345.2,Cash on Delivery,2025-03-05
+773,335,Vijay,Mumbai,Fashion,Jacket,2,2064,0,0.0,4128.0,Debit Card,2025-09-10
+774,497,Rahul,Delhi,Home,Bedsheet,5,28778,10,14389.0,129501.0,Cash on Delivery,2025-12-22
+775,419,Rahul,Bengaluru,Sports,Cricket Bat,3,10872,20,6523.2,26092.8,UPI,2025-03-16
+776,164,Divya,Pune,Fashion,Shoes,2,3666,10,733.2,6598.8,Debit Card,2025-08-03
+777,326,Sneha,Chennai,Home,Lamp,5,42073,0,0.0,210365.0,Credit Card,2025-11-18
+778,94,Rahul,Delhi,Fashion,Shoes,3,45090,10,13527.0,121743.0,Debit Card,2025-12-17
+779,358,Sneha,Chennai,Sports,Gym Gloves,2,1045,5,104.5,1985.5,Debit Card,2025-07-10
+780,399,Divya,Mumbai,Home,Table,1,14478,5,723.9,13754.1,Credit Card,2025-04-07
+781,408,Anjali,Delhi,Sports,Cricket Bat,4,30378,0,0.0,121512.0,UPI,2025-03-09
+782,473,Bala,Mumbai,Home,Lamp,3,9310,15,4189.5,23740.5,Debit Card,2025-03-30
+783,364,Vijay,Chennai,Electronics,Mobile,2,45697,5,4569.7,86824.3,Credit Card,2025-06-07
+784,65,Kiran,Hyderabad,Electronics,Smartwatch,1,5294,0,0.0,5294.0,Cash on Delivery,2025-08-09
+785,22,Kiran,Chennai,Electronics,Laptop,4,7993,10,3197.2,28774.8,UPI,2025-02-03
+786,155,Bala,Chennai,Electronics,Mobile,5,13308,5,3327.0,63213.0,Debit Card,2025-01-15
+787,47,Arjun,Pune,Home,Lamp,3,10722,20,6433.2,25732.8,Credit Card,2025-09-16
+788,292,Rahul,Chennai,Sports,Cricket Bat,5,14421,5,3605.25,68499.75,Debit Card,2025-03-29
+789,462,Anjali,Chennai,Electronics,Mobile,5,46583,15,34937.25,197977.75,Debit Card,2025-12-24
+790,302,Arjun,Mumbai,Electronics,Mobile,3,25078,15,11285.1,63948.9,Credit Card,2025-09-21
+791,117,Priya,Chennai,Home,Chair,4,7429,20,5943.2,23772.8,Credit Card,2025-09-11
+792,391,Sneha,Pune,Home,Chair,1,21703,15,3255.45,18447.55,UPI,2025-07-17
+793,146,Divya,Delhi,Home,Bedsheet,2,36501,15,10950.3,62051.7,Debit Card,2025-08-08
+794,97,Rahul,Mumbai,Home,Table,1,44381,15,6657.15,37723.85,UPI,2025-07-22
+795,225,Anjali,Pune,Electronics,Laptop,2,26074,15,7822.2,44325.8,UPI,2025-03-28
+796,34,Sneha,Hyderabad,Home,Table,5,26695,0,0.0,133475.0,Credit Card,2025-08-06
+797,372,Divya,Bengaluru,Sports,Gym Gloves,4,23537,15,14122.2,80025.8,Cash on Delivery,2025-09-06
+798,262,Vijay,Hyderabad,Beauty,Perfume,1,16629,15,2494.35,14134.65,Cash on Delivery,2025-04-29
+799,322,Arjun,Chennai,Electronics,Laptop,1,32845,0,0.0,32845.0,Credit Card,2025-07-15
+800,310,Sneha,Hyderabad,Home,Chair,1,43524,20,8704.8,34819.2,Cash on Delivery,2025-08-27
+801,104,Vijay,Pune,Beauty,Shampoo,5,17348,20,17348.0,69392.0,Debit Card,2025-10-04
+802,280,Bala,Chennai,Beauty,Perfume,4,29698,10,11879.2,106912.8,Cash on Delivery,2025-08-15
+803,236,Bala,Chennai,Fashion,Shoes,2,32409,15,9722.7,55095.3,Credit Card,2025-06-09
+804,367,Priya,Mumbai,Electronics,Smartwatch,5,45116,20,45116.0,180464.0,Cash on Delivery,2025-09-01
+805,288,Arjun,Delhi,Electronics,Smartwatch,3,32620,20,19572.0,78288.0,Cash on Delivery,2025-11-12
+806,347,Sneha,Bengaluru,Home,Chair,1,38896,0,0.0,38896.0,Credit Card,2025-07-07
+807,179,Meena,Chennai,Home,Bedsheet,1,28259,10,2825.9,25433.1,Debit Card,2025-07-30
+808,180,Bala,Pune,Fashion,Jeans,2,42672,10,8534.4,76809.6,UPI,2025-12-19
+809,34,Vijay,Chennai,Home,Table,1,35485,10,3548.5,31936.5,UPI,2025-08-24
+810,337,Priya,Delhi,Sports,Yoga Mat,3,1537,15,691.65,3919.35,UPI,2025-06-12
+811,194,Meena,Mumbai,Home,Chair,4,6757,5,1351.4,25676.6,Debit Card,2025-09-12
+812,258,Sneha,Hyderabad,Sports,Gym Gloves,3,28773,5,4315.95,82003.05,Cash on Delivery,2025-11-22
+813,434,Rahul,Delhi,Fashion,Shoes,3,3315,10,994.5,8950.5,Cash on Delivery,2025-04-26
+814,320,Rahul,Pune,Sports,Cricket Bat,5,22275,10,11137.5,100237.5,UPI,2025-10-18
+815,411,Anjali,Mumbai,Beauty,Face Wash,3,5224,10,1567.2,14104.8,Debit Card,2025-08-10
+816,340,Anjali,Bengaluru,Fashion,Jacket,4,16666,20,13332.8,53331.2,Cash on Delivery,2025-12-10
+817,391,Anjali,Hyderabad,Electronics,Mobile,5,32915,5,8228.75,156346.25,Cash on Delivery,2025-05-18
+818,480,Anjali,Delhi,Beauty,Perfume,5,13349,10,6674.5,60070.5,Cash on Delivery,2025-03-17
+819,124,Arjun,Pune,Home,Bedsheet,4,21083,0,0.0,84332.0,Credit Card,2025-07-31
+820,137,Vijay,Pune,Fashion,Shoes,5,15675,15,11756.25,66618.75,Credit Card,2025-02-28
+821,77,Kiran,Chennai,Fashion,Shoes,4,32010,20,25608.0,102432.0,Cash on Delivery,2025-08-05
+822,332,Bala,Hyderabad,Fashion,Shoes,2,2109,10,421.8,3796.2,Debit Card,2025-12-04
+823,282,Arjun,Pune,Electronics,Smartwatch,1,3825,0,0.0,3825.0,Debit Card,2025-11-05
+824,153,Rahul,Mumbai,Home,Chair,4,47663,5,9532.6,181119.4,Credit Card,2025-02-27
+825,293,Anjali,Chennai,Sports,Gym Gloves,4,6114,5,1222.8,23233.2,UPI,2025-06-10
+826,169,Meena,Pune,Beauty,Face Wash,4,14487,5,2897.4,55050.6,UPI,2025-03-31
+827,110,Vijay,Mumbai,Beauty,Cream,5,3865,15,2898.75,16426.25,Debit Card,2025-12-25
+828,486,Rahul,Bengaluru,Sports,Yoga Mat,4,44943,5,8988.6,170783.4,Debit Card,2025-03-16
+829,186,Divya,Pune,Home,Lamp,1,42496,20,8499.2,33996.8,UPI,2025-12-06
+830,410,Bala,Pune,Fashion,Shoes,5,25411,10,12705.5,114349.5,Debit Card,2025-12-17
+831,63,Anjali,Hyderabad,Beauty,Shampoo,1,25954,10,2595.4,23358.6,Debit Card,2025-02-16
+832,480,Kiran,Bengaluru,Fashion,Jeans,4,41576,10,16630.4,149673.6,Cash on Delivery,2025-01-18
+833,141,Rahul,Mumbai,Beauty,Shampoo,3,47214,15,21246.3,120395.7,UPI,2025-03-24
+834,358,Vijay,Delhi,Electronics,Headphones,4,39660,20,31728.0,126912.0,Debit Card,2025-08-21
+835,356,Bala,Chennai,Fashion,Jacket,2,401,15,120.3,681.7,Credit Card,2025-11-18
+836,157,Sneha,Delhi,Electronics,Laptop,2,16558,20,6623.2,26492.8,Credit Card,2025-11-01
+837,352,Priya,Bengaluru,Beauty,Shampoo,2,17283,5,1728.3,32837.7,Debit Card,2025-05-25
+838,102,Rahul,Mumbai,Home,Table,4,24928,20,19942.4,79769.6,Credit Card,2025-01-11
+839,486,Bala,Delhi,Sports,Football,1,30505,5,1525.25,28979.75,Debit Card,2025-12-26
+840,437,Arjun,Chennai,Beauty,Shampoo,5,17249,5,4312.25,81932.75,UPI,2025-07-08
+841,88,Meena,Chennai,Electronics,Smartwatch,4,44345,15,26607.0,150773.0,UPI,2025-04-25
+842,366,Kiran,Hyderabad,Home,Lamp,4,25239,5,5047.8,95908.2,Cash on Delivery,2025-04-16
+843,308,Kiran,Bengaluru,Fashion,Jacket,2,26973,5,2697.3,51248.7,UPI,2025-05-29
+844,500,Vijay,Hyderabad,Sports,Yoga Mat,2,24424,20,9769.6,39078.4,Cash on Delivery,2025-02-13
+845,6,Divya,Hyderabad,Home,Bedsheet,2,46949,15,14084.7,79813.3,Cash on Delivery,2025-11-02
+846,132,Rahul,Chennai,Sports,Cricket Bat,1,22014,5,1100.7,20913.3,Cash on Delivery,2025-07-01
+847,311,Meena,Pune,Electronics,Laptop,3,33265,20,19959.0,79836.0,Cash on Delivery,2025-06-04
+848,203,Sneha,Hyderabad,Sports,Cricket Bat,5,11955,10,5977.5,53797.5,Credit Card,2025-09-15
+849,253,Sneha,Mumbai,Fashion,Shirt,3,46747,20,28048.2,112192.8,Cash on Delivery,2025-03-14
+850,134,Rahul,Bengaluru,Electronics,Mobile,4,18615,10,7446.0,67014.0,Cash on Delivery,2025-05-25
+851,463,Vijay,Delhi,Home,Lamp,4,11012,10,4404.8,39643.2,Cash on Delivery,2025-03-19
+852,285,Divya,Chennai,Fashion,Jeans,1,15264,5,763.2,14500.8,UPI,2025-08-29
+853,134,Arjun,Pune,Beauty,Shampoo,1,32634,0,0.0,32634.0,Cash on Delivery,2025-07-02
+854,364,Anjali,Mumbai,Beauty,Shampoo,1,47370,5,2368.5,45001.5,UPI,2025-06-28
+855,48,Kiran,Bengaluru,Fashion,Jeans,5,18077,20,18077.0,72308.0,Credit Card,2025-10-26
+856,498,Bala,Delhi,Sports,Football,4,5235,5,1047.0,19893.0,Cash on Delivery,2025-12-13
+857,49,Sneha,Chennai,Home,Chair,4,24681,20,19744.8,78979.2,UPI,2025-06-15
+858,79,Bala,Chennai,Beauty,Shampoo,4,41379,10,16551.6,148964.4,UPI,2025-06-18
+859,497,Bala,Pune,Sports,Yoga Mat,3,48142,20,28885.2,115540.8,Credit Card,2025-04-19
+860,442,Bala,Pune,Home,Lamp,1,48945,0,0.0,48945.0,Cash on Delivery,2025-02-17
+861,205,Vijay,Hyderabad,Fashion,Jacket,1,1544,5,77.2,1466.8,Credit Card,2025-07-18
+862,400,Priya,Bengaluru,Fashion,Shirt,3,32368,15,14565.6,82538.4,Debit Card,2025-12-17
+863,309,Arjun,Bengaluru,Electronics,Headphones,5,13298,15,9973.5,56516.5,Cash on Delivery,2025-07-18
+864,244,Vijay,Delhi,Sports,Yoga Mat,1,49777,15,7466.55,42310.45,Debit Card,2025-11-11
+865,96,Priya,Pune,Beauty,Perfume,1,33842,10,3384.2,30457.8,Cash on Delivery,2025-12-13
+866,115,Arjun,Mumbai,Sports,Cricket Bat,3,30885,15,13898.25,78756.75,UPI,2025-09-02
+867,154,Arjun,Hyderabad,Home,Table,5,28231,10,14115.5,127039.5,UPI,2025-10-10
+868,40,Bala,Delhi,Electronics,Smartwatch,4,6392,15,3835.2,21732.8,Debit Card,2025-07-01
+869,131,Meena,Chennai,Sports,Cricket Bat,1,48730,15,7309.5,41420.5,Credit Card,2025-04-04
+870,432,Priya,Chennai,Electronics,Smartwatch,3,20774,20,12464.4,49857.6,Cash on Delivery,2025-12-10
+871,231,Meena,Bengaluru,Home,Table,2,12329,0,0.0,24658.0,Debit Card,2025-12-11
+872,55,Priya,Delhi,Electronics,Laptop,4,7846,0,0.0,31384.0,Credit Card,2025-12-02
+873,245,Divya,Pune,Beauty,Shampoo,3,40733,20,24439.8,97759.2,Debit Card,2025-12-20
+874,345,Priya,Bengaluru,Electronics,Mobile,2,1109,5,110.9,2107.1,UPI,2025-01-09
+875,357,Kiran,Chennai,Fashion,Jacket,2,42781,5,4278.1,81283.9,Cash on Delivery,2025-11-17
+876,440,Anjali,Hyderabad,Electronics,Headphones,4,9910,15,5946.0,33694.0,Cash on Delivery,2025-01-12
+877,60,Arjun,Hyderabad,Beauty,Shampoo,4,1486,15,891.6,5052.4,Credit Card,2025-04-14
+878,151,Meena,Mumbai,Electronics,Headphones,1,6928,15,1039.2,5888.8,Cash on Delivery,2025-09-11
+879,378,Meena,Delhi,Sports,Gym Gloves,1,32148,15,4822.2,27325.8,Cash on Delivery,2025-09-20
+880,303,Meena,Pune,Beauty,Face Wash,1,34823,0,0.0,34823.0,Cash on Delivery,2025-10-23
+881,162,Anjali,Chennai,Home,Bedsheet,4,7863,15,4717.8,26734.2,Debit Card,2025-08-18
+882,358,Priya,Chennai,Fashion,Shoes,2,30952,10,6190.4,55713.6,Cash on Delivery,2025-04-29
+883,260,Kiran,Delhi,Home,Bedsheet,2,19427,15,5828.1,33025.9,Cash on Delivery,2025-12-11
+884,335,Sneha,Mumbai,Fashion,Jeans,3,45465,0,0.0,136395.0,Cash on Delivery,2025-03-08
+885,89,Kiran,Hyderabad,Sports,Yoga Mat,1,27461,15,4119.15,23341.85,Debit Card,2025-05-01
+886,108,Anjali,Chennai,Electronics,Headphones,3,23599,5,3539.85,67257.15,Credit Card,2025-09-15
+887,17,Rahul,Bengaluru,Beauty,Perfume,5,15056,0,0.0,75280.0,Credit Card,2025-09-07
+888,133,Sneha,Bengaluru,Electronics,Headphones,2,45428,20,18171.2,72684.8,UPI,2025-12-28
+889,26,Divya,Mumbai,Electronics,Laptop,5,40154,0,0.0,200770.0,UPI,2025-09-17
+890,54,Arjun,Pune,Electronics,Mobile,3,10491,10,3147.3,28325.7,Cash on Delivery,2025-09-17
+891,256,Rahul,Hyderabad,Home,Lamp,2,8259,5,825.9,15692.1,Cash on Delivery,2025-08-01
+892,394,Bala,Hyderabad,Beauty,Cream,3,33297,5,4994.55,94896.45,UPI,2025-05-17
+893,191,Priya,Bengaluru,Fashion,Jeans,5,27837,5,6959.25,132225.75,Credit Card,2025-08-08
+894,212,Priya,Mumbai,Sports,Gym Gloves,1,29204,5,1460.2,27743.8,UPI,2025-09-22
+895,484,Rahul,Chennai,Home,Lamp,4,10969,15,6581.4,37294.6,UPI,2025-07-21
+896,389,Bala,Pune,Fashion,Shirt,5,19580,15,14685.0,83215.0,Cash on Delivery,2025-12-15
+897,359,Anjali,Bengaluru,Home,Lamp,1,18535,20,3707.0,14828.0,Credit Card,2025-12-25
+898,207,Divya,Pune,Fashion,Jacket,3,42716,15,19222.2,108925.8,Credit Card,2025-06-04
+899,44,Bala,Delhi,Home,Bedsheet,2,34309,20,13723.6,54894.4,Debit Card,2025-04-20
+900,48,Anjali,Delhi,Home,Lamp,2,1734,0,0.0,3468.0,Debit Card,2025-05-04
+901,427,Vijay,Pune,Beauty,Perfume,1,24643,10,2464.3,22178.7,Debit Card,2025-03-05
+902,25,Rahul,Mumbai,Home,Chair,4,22415,5,4483.0,85177.0,Credit Card,2025-06-29
+903,154,Vijay,Pune,Sports,Football,4,34256,5,6851.2,130172.8,UPI,2025-06-17
+904,265,Meena,Hyderabad,Home,Bedsheet,1,9804,15,1470.6,8333.4,Cash on Delivery,2025-02-11
+905,48,Bala,Mumbai,Fashion,Jacket,2,29439,0,0.0,58878.0,Debit Card,2025-12-13
+906,270,Priya,Delhi,Sports,Yoga Mat,3,38492,15,17321.4,98154.6,Cash on Delivery,2025-08-14
+907,353,Divya,Pune,Beauty,Face Wash,2,33347,5,3334.7,63359.3,Cash on Delivery,2025-12-31
+908,235,Arjun,Pune,Sports,Cricket Bat,2,30047,15,9014.1,51079.9,UPI,2025-03-22
+909,484,Anjali,Bengaluru,Electronics,Smartwatch,1,8121,10,812.1,7308.9,Debit Card,2025-01-21
+910,268,Arjun,Chennai,Home,Lamp,3,20074,10,6022.2,54199.8,Cash on Delivery,2025-01-15
+911,406,Arjun,Hyderabad,Sports,Yoga Mat,1,20199,10,2019.9,18179.1,Credit Card,2025-04-04
+912,420,Divya,Chennai,Electronics,Headphones,1,3128,15,469.2,2658.8,Cash on Delivery,2025-10-21
+913,159,Meena,Mumbai,Home,Bedsheet,4,47388,20,37910.4,151641.6,Credit Card,2025-03-12
+914,259,Divya,Mumbai,Beauty,Face Wash,3,6053,20,3631.8,14527.2,Cash on Delivery,2025-07-18
+915,120,Priya,Bengaluru,Sports,Cricket Bat,4,48428,10,19371.2,174340.8,UPI,2025-03-26
+916,363,Bala,Delhi,Home,Chair,5,5780,5,1445.0,27455.0,UPI,2025-10-19
+917,268,Kiran,Mumbai,Sports,Cricket Bat,1,43339,20,8667.8,34671.2,Credit Card,2025-01-10
+918,141,Kiran,Hyderabad,Sports,Yoga Mat,1,35166,20,7033.2,28132.8,Debit Card,2025-07-25
+919,302,Bala,Mumbai,Electronics,Headphones,4,12029,15,7217.4,40898.6,UPI,2025-09-28
+920,163,Priya,Bengaluru,Electronics,Laptop,1,35706,5,1785.3,33920.7,Debit Card,2025-03-15
+921,94,Vijay,Chennai,Fashion,Shoes,4,44673,5,8934.6,169757.4,UPI,2025-11-11
+922,493,Sneha,Hyderabad,Electronics,Laptop,3,25755,0,0.0,77265.0,Debit Card,2025-03-14
+923,212,Sneha,Bengaluru,Beauty,Perfume,1,13474,5,673.7,12800.3,Credit Card,2025-09-10
+924,261,Anjali,Mumbai,Electronics,Headphones,1,21062,15,3159.3,17902.7,Cash on Delivery,2025-02-03
+925,248,Bala,Mumbai,Fashion,Shirt,3,36511,20,21906.6,87626.4,UPI,2025-05-07
+926,391,Anjali,Pune,Fashion,Shoes,5,26856,15,20142.0,114138.0,UPI,2025-11-22
+927,257,Kiran,Hyderabad,Home,Table,2,35427,15,10628.1,60225.9,Cash on Delivery,2025-01-22
+928,1,Divya,Delhi,Home,Table,1,4143,15,621.45,3521.55,Debit Card,2025-11-03
+929,129,Priya,Bengaluru,Fashion,Shoes,1,10778,20,2155.6,8622.4,UPI,2025-06-03
+930,46,Priya,Pune,Electronics,Mobile,5,18514,15,13885.5,78684.5,Credit Card,2025-11-09
+931,259,Sneha,Pune,Home,Lamp,4,18092,5,3618.4,68749.6,Debit Card,2025-06-24
+932,108,Divya,Delhi,Home,Chair,2,42565,0,0.0,85130.0,Cash on Delivery,2025-01-03
+933,462,Bala,Pune,Fashion,Jacket,5,45845,15,34383.75,194841.25,Cash on Delivery,2025-10-03
+934,42,Rahul,Delhi,Electronics,Smartwatch,1,23333,15,3499.95,19833.05,Debit Card,2025-07-18
+935,91,Bala,Chennai,Beauty,Cream,2,29335,0,0.0,58670.0,Credit Card,2025-01-11
+936,389,Vijay,Pune,Home,Table,1,40402,10,4040.2,36361.8,Credit Card,2025-04-30
+937,253,Sneha,Chennai,Home,Bedsheet,5,13902,0,0.0,69510.0,Credit Card,2025-11-23
+938,203,Rahul,Bengaluru,Sports,Yoga Mat,2,36361,5,3636.1,69085.9,Credit Card,2025-02-03
+939,302,Arjun,Pune,Electronics,Mobile,3,37549,5,5632.35,107014.65,Debit Card,2025-04-09
+940,435,Bala,Pune,Sports,Gym Gloves,5,29948,0,0.0,149740.0,Cash on Delivery,2025-11-25
+941,345,Bala,Bengaluru,Beauty,Shampoo,3,8176,20,4905.6,19622.4,Cash on Delivery,2025-09-11
+942,186,Anjali,Chennai,Fashion,Shirt,3,27729,20,16637.4,66549.6,Cash on Delivery,2025-06-11
+943,3,Priya,Hyderabad,Home,Chair,5,1862,5,465.5,8844.5,Cash on Delivery,2025-02-08
+944,470,Kiran,Hyderabad,Fashion,Shoes,3,4318,0,0.0,12954.0,UPI,2025-09-03
+945,222,Bala,Delhi,Home,Lamp,2,7267,15,2180.1,12353.9,Credit Card,2025-06-24
+946,427,Bala,Bengaluru,Sports,Football,1,39519,20,7903.8,31615.2,Cash on Delivery,2025-02-18
+947,321,Divya,Delhi,Electronics,Laptop,1,2385,15,357.75,2027.25,Debit Card,2025-12-22
+948,34,Arjun,Chennai,Beauty,Perfume,3,40225,15,18101.25,102573.75,UPI,2025-02-22
+949,347,Bala,Delhi,Electronics,Headphones,4,26524,0,0.0,106096.0,Cash on Delivery,2025-04-30
+950,443,Meena,Pune,Sports,Cricket Bat,4,25360,15,15216.0,86224.0,Cash on Delivery,2025-11-14
+951,318,Rahul,Bengaluru,Electronics,Smartwatch,5,21708,20,21708.0,86832.0,Credit Card,2025-02-25
+952,53,Bala,Delhi,Electronics,Mobile,5,8456,20,8456.0,33824.0,Debit Card,2025-07-01
+953,216,Divya,Pune,Sports,Yoga Mat,2,16135,5,1613.5,30656.5,UPI,2025-01-31
+954,66,Vijay,Delhi,Beauty,Cream,3,38451,20,23070.6,92282.4,Credit Card,2025-03-17
+955,241,Vijay,Delhi,Home,Lamp,3,729,20,437.4,1749.6,Credit Card,2025-01-30
+956,122,Anjali,Delhi,Electronics,Smartwatch,3,13006,5,1950.9,37067.1,Credit Card,2025-02-05
+957,175,Kiran,Pune,Beauty,Shampoo,5,45578,10,22789.0,205101.0,Debit Card,2025-11-12
+958,154,Priya,Bengaluru,Fashion,Shirt,4,2965,15,1779.0,10081.0,Credit Card,2025-01-02
+959,328,Kiran,Pune,Fashion,Jacket,5,14168,5,3542.0,67298.0,Cash on Delivery,2025-06-19
+960,414,Priya,Hyderabad,Beauty,Face Wash,1,23977,0,0.0,23977.0,UPI,2025-07-03
+961,16,Anjali,Chennai,Fashion,Shoes,4,12940,20,10352.0,41408.0,Debit Card,2025-01-23
+962,500,Bala,Hyderabad,Fashion,Shoes,2,14548,10,2909.6,26186.4,Credit Card,2025-06-23
+963,434,Anjali,Hyderabad,Fashion,Jeans,1,11739,10,1173.9,10565.1,UPI,2025-01-11
+964,426,Arjun,Mumbai,Electronics,Headphones,2,20193,15,6057.9,34328.1,Credit Card,2025-07-09
+965,415,Sneha,Pune,Fashion,Jacket,1,7965,5,398.25,7566.75,Credit Card,2025-04-08
+966,99,Anjali,Mumbai,Home,Lamp,5,28350,5,7087.5,134662.5,UPI,2025-11-12
+967,301,Kiran,Delhi,Home,Table,3,16398,0,0.0,49194.0,Debit Card,2025-03-06
+968,436,Anjali,Delhi,Beauty,Face Wash,1,31045,20,6209.0,24836.0,UPI,2025-03-27
+969,261,Priya,Pune,Sports,Gym Gloves,4,34206,15,20523.6,116300.4,Credit Card,2025-06-14
+970,365,Sneha,Delhi,Beauty,Shampoo,4,17785,20,14228.0,56912.0,Cash on Delivery,2025-11-23
+971,472,Meena,Pune,Electronics,Mobile,2,13503,15,4050.9,22955.1,Credit Card,2025-07-22
+972,112,Vijay,Mumbai,Beauty,Face Wash,3,16880,20,10128.0,40512.0,UPI,2025-03-10
+973,385,Rahul,Bengaluru,Beauty,Cream,2,38470,0,0.0,76940.0,Cash on Delivery,2025-09-20
+974,319,Sneha,Mumbai,Beauty,Shampoo,4,27001,10,10800.4,97203.6,Cash on Delivery,2025-06-12
+975,140,Priya,Chennai,Fashion,Jacket,2,17607,0,0.0,35214.0,Debit Card,2025-02-12
+976,151,Anjali,Delhi,Sports,Cricket Bat,3,15125,0,0.0,45375.0,UPI,2025-02-06
+977,185,Bala,Delhi,Fashion,Shoes,2,44443,10,8888.6,79997.4,Debit Card,2025-06-04
+978,382,Vijay,Hyderabad,Sports,Football,5,17313,0,0.0,86565.0,Debit Card,2025-05-25
+979,422,Sneha,Mumbai,Beauty,Perfume,4,43066,20,34452.8,137811.2,Credit Card,2025-07-23
+980,117,Kiran,Pune,Fashion,Jacket,2,34005,20,13602.0,54408.0,Cash on Delivery,2025-08-25
+981,175,Rahul,Bengaluru,Fashion,Jacket,4,13935,15,8361.0,47379.0,Cash on Delivery,2025-10-13
+982,16,Sneha,Hyderabad,Sports,Football,3,48552,0,0.0,145656.0,Cash on Delivery,2025-12-04
+983,428,Sneha,Bengaluru,Fashion,Jacket,4,45142,15,27085.2,153482.8,Debit Card,2025-06-16
+984,301,Bala,Delhi,Electronics,Mobile,2,21843,20,8737.2,34948.8,Cash on Delivery,2025-07-15
+985,105,Priya,Chennai,Sports,Yoga Mat,2,31315,0,0.0,62630.0,Debit Card,2025-10-19
+986,493,Divya,Pune,Home,Chair,2,7036,20,2814.4,11257.6,Credit Card,2025-01-17
+987,424,Meena,Mumbai,Electronics,Mobile,2,4754,15,1426.2,8081.8,Debit Card,2025-04-16
+988,120,Vijay,Pune,Sports,Cricket Bat,4,3965,10,1586.0,14274.0,UPI,2025-03-29
+989,168,Priya,Mumbai,Fashion,Shirt,2,35356,15,10606.8,60105.2,Cash on Delivery,2025-02-05
+990,200,Kiran,Hyderabad,Fashion,Shoes,4,46709,15,28025.4,158810.6,Credit Card,2025-11-06
+991,295,Vijay,Delhi,Fashion,Jacket,3,13418,0,0.0,40254.0,Credit Card,2025-08-17
+992,33,Priya,Delhi,Fashion,Shoes,5,32375,15,24281.25,137593.75,Cash on Delivery,2025-10-22
+993,21,Rahul,Bengaluru,Beauty,Cream,3,25830,20,15498.0,61992.0,Credit Card,2025-08-01
+994,128,Arjun,Delhi,Beauty,Shampoo,4,43393,5,8678.6,164893.4,UPI,2025-07-21
+995,358,Bala,Hyderabad,Fashion,Shoes,5,19329,0,0.0,96645.0,Credit Card,2025-09-10
+996,211,Anjali,Chennai,Home,Chair,1,33256,10,3325.6,29930.4,Cash on Delivery,2025-08-19
+997,85,Vijay,Hyderabad,Sports,Cricket Bat,4,1950,0,0.0,7800.0,Cash on Delivery,2025-07-15
+998,176,Priya,Hyderabad,Beauty,Perfume,1,16623,0,0.0,16623.0,Credit Card,2025-06-17
+999,344,Divya,Mumbai,Beauty,Perfume,1,36141,5,1807.05,34333.95,Cash on Delivery,2025-03-13
+1000,242,Vijay,Hyderabad,Fashion,Shirt,5,6787,5,1696.75,32238.25,Debit Card,2025-03-05
+1001,274,Priya,Hyderabad,Electronics,Laptop,3,10259,15,4616.55,26160.45,Debit Card,2025-04-02
+1002,111,Bala,Pune,Sports,Football,4,45861,0,0.0,183444.0,UPI,2025-07-19
+1003,354,Vijay,Mumbai,Electronics,Laptop,1,24932,5,1246.6,23685.4,Credit Card,2025-07-11
+1004,466,Kiran,Hyderabad,Electronics,Laptop,4,2031,0,0.0,8124.0,Debit Card,2025-04-09
+1005,349,Rahul,Hyderabad,Electronics,Mobile,2,3084,15,925.2,5242.8,UPI,2025-06-17
+1006,166,Anjali,Pune,Fashion,Jeans,5,26090,15,19567.5,110882.5,UPI,2025-04-29
+1007,110,Rahul,Bengaluru,Home,Table,1,26554,10,2655.4,23898.6,UPI,2025-07-19
+1008,109,Divya,Hyderabad,Electronics,Headphones,5,24381,0,0.0,121905.0,UPI,2025-04-22
+1009,211,Vijay,Delhi,Beauty,Perfume,5,37503,5,9375.75,178139.25,Debit Card,2025-02-18
+1010,308,Sneha,Pune,Beauty,Face Wash,3,11690,10,3507.0,31563.0,Cash on Delivery,2025-02-04
+1011,172,Bala,Delhi,Sports,Yoga Mat,4,33690,5,6738.0,128022.0,UPI,2025-04-30
+1012,11,Meena,Chennai,Home,Table,4,49826,5,9965.2,189338.8,UPI,2025-01-31
+1013,71,Sneha,Mumbai,Home,Table,2,24825,5,2482.5,47167.5,UPI,2025-05-02
+1014,473,Meena,Mumbai,Home,Table,3,21010,0,0.0,63030.0,Cash on Delivery,2025-11-28
+1015,417,Vijay,Chennai,Fashion,Shoes,3,16076,5,2411.4,45816.6,UPI,2025-12-07
+1016,128,Kiran,Delhi,Beauty,Cream,2,29190,0,0.0,58380.0,UPI,2025-09-09
+1017,36,Kiran,Chennai,Fashion,Jeans,2,6213,5,621.3,11804.7,Credit Card,2025-05-01
+1018,260,Rahul,Mumbai,Beauty,Cream,2,47495,5,4749.5,90240.5,Credit Card,2025-08-06
+1019,91,Meena,Hyderabad,Home,Lamp,5,29577,5,7394.25,140490.75,Debit Card,2025-09-04
+1020,41,Sneha,Mumbai,Beauty,Face Wash,4,29126,15,17475.6,99028.4,Cash on Delivery,2025-03-21
+1021,420,Divya,Chennai,Beauty,Shampoo,1,49932,10,4993.2,44938.8,Credit Card,2025-10-11
+1022,373,Arjun,Bengaluru,Beauty,Shampoo,3,29927,10,8978.1,80802.9,Cash on Delivery,2025-10-15
+1023,311,Divya,Chennai,Home,Table,4,13026,5,2605.2,49498.8,Credit Card,2025-01-03
+1024,7,Anjali,Pune,Home,Bedsheet,4,27451,15,16470.6,93333.4,Debit Card,2025-07-16
+1025,251,Vijay,Pune,Sports,Cricket Bat,4,2744,0,0.0,10976.0,Cash on Delivery,2025-10-17
+1026,84,Kiran,Mumbai,Home,Lamp,5,46673,15,35004.75,198360.25,Debit Card,2025-12-23
+1027,30,Priya,Mumbai,Fashion,Jeans,4,2461,10,984.4,8859.6,UPI,2025-12-24
+1028,341,Arjun,Bengaluru,Sports,Yoga Mat,2,16865,5,1686.5,32043.5,Credit Card,2025-01-07
+1029,60,Rahul,Pune,Beauty,Shampoo,5,5465,20,5465.0,21860.0,Credit Card,2025-08-05
+1030,85,Priya,Bengaluru,Home,Bedsheet,5,20383,15,15287.25,86627.75,UPI,2025-02-25
+1031,326,Meena,Bengaluru,Fashion,Shoes,2,49239,15,14771.7,83706.3,Debit Card,2025-01-04
+1032,87,Divya,Chennai,Electronics,Laptop,4,34603,15,20761.8,117650.2,Debit Card,2025-08-09
+1033,88,Arjun,Bengaluru,Fashion,Jeans,2,32081,5,3208.1,60953.9,UPI,2025-08-19
+1034,291,Kiran,Hyderabad,Fashion,Shirt,2,49952,5,4995.2,94908.8,Debit Card,2025-07-29
+1035,226,Meena,Chennai,Fashion,Shirt,3,5816,15,2617.2,14830.8,UPI,2025-05-22
+1036,33,Sneha,Chennai,Sports,Football,4,31997,0,0.0,127988.0,UPI,2025-02-01
+1037,137,Bala,Pune,Sports,Cricket Bat,1,14032,20,2806.4,11225.6,UPI,2025-07-12
+1038,309,Anjali,Bengaluru,Beauty,Shampoo,3,39808,15,17913.6,101510.4,Debit Card,2025-07-09
+1039,350,Sneha,Bengaluru,Fashion,Shoes,4,25001,20,20000.8,80003.2,UPI,2025-07-02
+1040,448,Sneha,Chennai,Electronics,Smartwatch,4,47728,5,9545.6,181366.4,UPI,2025-11-05
+1041,63,Anjali,Bengaluru,Fashion,Shoes,4,40724,15,24434.4,138461.6,Cash on Delivery,2025-12-05
+1042,97,Bala,Pune,Home,Chair,3,3198,10,959.4,8634.6,Cash on Delivery,2025-04-30
+1043,311,Divya,Mumbai,Sports,Cricket Bat,3,28243,15,12709.35,72019.65,UPI,2025-07-17
+1044,151,Meena,Hyderabad,Fashion,Shirt,2,32832,0,0.0,65664.0,Debit Card,2025-12-11
+1045,281,Divya,Hyderabad,Beauty,Perfume,4,43626,20,34900.8,139603.2,Credit Card,2025-05-05
+1046,109,Arjun,Pune,Electronics,Laptop,4,47108,0,0.0,188432.0,Credit Card,2025-06-17
+1047,463,Priya,Bengaluru,Fashion,Shoes,4,44148,0,0.0,176592.0,Credit Card,2025-10-01
+1048,325,Divya,Chennai,Home,Table,5,39566,0,0.0,197830.0,Debit Card,2025-07-13
+1049,467,Priya,Pune,Sports,Yoga Mat,2,14850,10,2970.0,26730.0,UPI,2025-05-29
+1050,45,Rahul,Chennai,Home,Table,1,37741,10,3774.1,33966.9,Credit Card,2025-06-10
+1051,489,Priya,Delhi,Electronics,Headphones,1,38870,20,7774.0,31096.0,Credit Card,2025-07-18
+1052,217,Sneha,Bengaluru,Fashion,Jeans,1,26107,0,0.0,26107.0,Cash on Delivery,2025-06-11
+1053,75,Vijay,Hyderabad,Beauty,Shampoo,2,39617,10,7923.4,71310.6,Credit Card,2025-12-07
+1054,435,Bala,Delhi,Home,Lamp,5,45328,0,0.0,226640.0,Debit Card,2025-12-28
+1055,294,Divya,Pune,Fashion,Jacket,3,46346,15,20855.7,118182.3,UPI,2025-06-20
+1056,79,Kiran,Pune,Fashion,Shirt,2,32149,15,9644.7,54653.3,Debit Card,2025-12-04
+1057,468,Arjun,Chennai,Sports,Yoga Mat,3,27884,15,12547.8,71104.2,Debit Card,2025-07-20
+1058,201,Rahul,Delhi,Home,Lamp,2,46147,20,18458.8,73835.2,Cash on Delivery,2025-02-19
+1059,68,Sneha,Delhi,Electronics,Headphones,4,43102,5,8620.4,163787.6,Credit Card,2025-08-15
+1060,357,Divya,Bengaluru,Fashion,Jeans,2,49245,5,4924.5,93565.5,UPI,2025-07-05
+1061,372,Meena,Chennai,Fashion,Jacket,4,44728,5,8945.6,169966.4,UPI,2025-02-19
+1062,183,Divya,Hyderabad,Electronics,Laptop,5,42804,10,21402.0,192618.0,Cash on Delivery,2025-03-18
+1063,322,Priya,Hyderabad,Electronics,Laptop,2,26194,15,7858.2,44529.8,Debit Card,2025-12-19
+1064,306,Arjun,Pune,Beauty,Perfume,4,42818,15,25690.8,145581.2,Debit Card,2025-11-20
+1065,335,Divya,Bengaluru,Electronics,Laptop,1,5615,0,0.0,5615.0,Cash on Delivery,2025-11-25
+1066,343,Anjali,Hyderabad,Electronics,Smartwatch,3,45664,0,0.0,136992.0,Credit Card,2025-07-16
+1067,248,Priya,Bengaluru,Sports,Football,1,21514,0,0.0,21514.0,Credit Card,2025-07-27
+1068,417,Bala,Mumbai,Sports,Yoga Mat,1,34206,20,6841.2,27364.8,UPI,2025-04-17
+1069,495,Rahul,Hyderabad,Sports,Football,1,36554,15,5483.1,31070.9,Debit Card,2025-03-04
+1070,21,Arjun,Delhi,Fashion,Jeans,1,37063,10,3706.3,33356.7,UPI,2025-02-13
+1071,64,Anjali,Bengaluru,Home,Table,4,43333,0,0.0,173332.0,Credit Card,2025-06-03
+1072,24,Anjali,Bengaluru,Sports,Yoga Mat,2,38018,15,11405.4,64630.6,Debit Card,2025-09-25
+1073,467,Sneha,Delhi,Sports,Football,1,43625,0,0.0,43625.0,Credit Card,2025-01-19
+1074,97,Arjun,Bengaluru,Fashion,Jeans,5,36380,5,9095.0,172805.0,Debit Card,2025-05-23
+1075,66,Meena,Mumbai,Electronics,Headphones,3,25220,5,3783.0,71877.0,Cash on Delivery,2025-08-22
+1076,43,Vijay,Pune,Beauty,Face Wash,5,13553,0,0.0,67765.0,Debit Card,2025-11-21
+1077,357,Kiran,Pune,Home,Table,4,10259,10,4103.6,36932.4,Cash on Delivery,2025-07-14
+1078,14,Meena,Hyderabad,Electronics,Headphones,1,35030,0,0.0,35030.0,Cash on Delivery,2025-02-03
+1079,169,Rahul,Bengaluru,Home,Lamp,2,14995,10,2999.0,26991.0,UPI,2025-02-20
+1080,194,Kiran,Mumbai,Electronics,Laptop,2,34703,10,6940.6,62465.4,Cash on Delivery,2025-02-18
+1081,271,Sneha,Pune,Sports,Gym Gloves,5,17963,20,17963.0,71852.0,UPI,2025-01-25
+1082,88,Sneha,Mumbai,Fashion,Shoes,5,36354,20,36354.0,145416.0,Cash on Delivery,2025-09-02
+1083,304,Arjun,Bengaluru,Electronics,Mobile,2,9550,15,2865.0,16235.0,Debit Card,2025-01-28
+1084,471,Sneha,Pune,Fashion,Jacket,4,12199,15,7319.4,41476.6,Debit Card,2025-08-28
+1085,258,Vijay,Bengaluru,Beauty,Face Wash,3,41856,0,0.0,125568.0,Debit Card,2025-07-28
+1086,395,Sneha,Chennai,Electronics,Laptop,2,6336,5,633.6,12038.4,UPI,2025-02-13
+1087,381,Vijay,Delhi,Beauty,Perfume,4,44570,20,35656.0,142624.0,Credit Card,2025-09-03
+1088,255,Anjali,Pune,Sports,Cricket Bat,4,1110,20,888.0,3552.0,Credit Card,2025-01-04
+1089,366,Priya,Pune,Sports,Gym Gloves,2,48629,20,19451.6,77806.4,UPI,2025-11-07
+1090,230,Arjun,Pune,Sports,Football,2,5123,10,1024.6,9221.4,Credit Card,2025-09-21
+1091,181,Bala,Mumbai,Beauty,Shampoo,2,24663,0,0.0,49326.0,Debit Card,2025-12-14
+1092,128,Anjali,Chennai,Home,Lamp,4,19437,10,7774.8,69973.2,Credit Card,2025-01-02
+1093,378,Meena,Mumbai,Fashion,Shoes,5,2521,15,1890.75,10714.25,Cash on Delivery,2025-01-30
+1094,183,Bala,Delhi,Beauty,Cream,3,23392,0,0.0,70176.0,UPI,2025-06-29
+1095,456,Arjun,Mumbai,Home,Chair,1,28433,15,4264.95,24168.05,Credit Card,2025-02-13
+1096,271,Anjali,Hyderabad,Beauty,Perfume,4,652,5,130.4,2477.6,Debit Card,2025-04-26
+1097,241,Priya,Bengaluru,Home,Lamp,4,12139,20,9711.2,38844.8,Debit Card,2025-02-25
+1098,225,Divya,Hyderabad,Fashion,Shoes,4,580,10,232.0,2088.0,Credit Card,2025-02-26
+1099,98,Vijay,Chennai,Fashion,Jacket,4,48953,10,19581.2,176230.8,UPI,2025-03-24
+1100,342,Kiran,Mumbai,Home,Chair,4,32251,20,25800.8,103203.2,Cash on Delivery,2025-12-16
+1101,366,Arjun,Bengaluru,Beauty,Shampoo,2,7391,0,0.0,14782.0,UPI,2025-03-06
+1102,80,Sneha,Delhi,Electronics,Mobile,1,44653,10,4465.3,40187.7,Cash on Delivery,2025-11-02
+1103,378,Bala,Mumbai,Beauty,Cream,3,32045,0,0.0,96135.0,Cash on Delivery,2025-05-07
+1104,317,Arjun,Pune,Sports,Football,2,18624,0,0.0,37248.0,Debit Card,2025-12-25
+1105,127,Priya,Hyderabad,Beauty,Perfume,5,40249,5,10062.25,191182.75,Credit Card,2025-10-30
+1106,323,Arjun,Hyderabad,Electronics,Mobile,4,2714,10,1085.6,9770.4,Credit Card,2025-03-16
+1107,219,Bala,Delhi,Fashion,Shirt,1,25126,15,3768.9,21357.1,Debit Card,2025-12-25
+1108,325,Kiran,Hyderabad,Home,Bedsheet,4,4220,20,3376.0,13504.0,Cash on Delivery,2025-11-26
+1109,27,Vijay,Chennai,Home,Lamp,3,23204,15,10441.8,59170.2,Credit Card,2025-06-13
+1110,459,Bala,Hyderabad,Electronics,Laptop,1,43481,10,4348.1,39132.9,Credit Card,2025-05-27
+1111,242,Vijay,Delhi,Electronics,Smartwatch,2,16732,15,5019.6,28444.4,Debit Card,2025-06-21
+1112,156,Rahul,Chennai,Electronics,Mobile,3,23830,10,7149.0,64341.0,Debit Card,2025-05-02
+1113,333,Vijay,Hyderabad,Sports,Yoga Mat,1,7170,5,358.5,6811.5,UPI,2025-01-22
+1114,301,Kiran,Hyderabad,Beauty,Perfume,1,36020,20,7204.0,28816.0,Debit Card,2025-06-04
+1115,372,Divya,Hyderabad,Sports,Football,1,8577,5,428.85,8148.15,Cash on Delivery,2025-10-09
+1116,365,Vijay,Delhi,Home,Lamp,4,41478,0,0.0,165912.0,Cash on Delivery,2025-02-04
+1117,248,Priya,Delhi,Sports,Cricket Bat,2,39466,10,7893.2,71038.8,Credit Card,2025-05-29
+1118,24,Meena,Chennai,Fashion,Jacket,4,45072,20,36057.6,144230.4,UPI,2025-03-26
+1119,225,Anjali,Mumbai,Sports,Yoga Mat,4,39994,10,15997.6,143978.4,Credit Card,2025-04-05
+1120,2,Arjun,Delhi,Fashion,Shirt,5,30047,20,30047.0,120188.0,Debit Card,2025-06-05
+1121,437,Kiran,Bengaluru,Home,Chair,2,14875,0,0.0,29750.0,Credit Card,2025-05-30
+1122,21,Arjun,Bengaluru,Fashion,Shoes,1,42301,5,2115.05,40185.95,Credit Card,2025-10-01
+1123,60,Bala,Pune,Home,Lamp,3,5655,20,3393.0,13572.0,Debit Card,2025-03-10
+1124,210,Meena,Bengaluru,Home,Chair,1,23496,5,1174.8,22321.2,Debit Card,2025-04-01
+1125,132,Bala,Delhi,Sports,Cricket Bat,4,43049,10,17219.6,154976.4,Credit Card,2025-08-15
+1126,113,Sneha,Bengaluru,Fashion,Jacket,2,29432,5,2943.2,55920.8,Cash on Delivery,2025-07-08
+1127,76,Divya,Chennai,Beauty,Face Wash,4,12325,5,2465.0,46835.0,Credit Card,2025-10-19
+1128,252,Arjun,Pune,Home,Chair,3,10877,5,1631.55,30999.45,Cash on Delivery,2025-12-18
+1129,312,Kiran,Chennai,Fashion,Shirt,4,16272,15,9763.2,55324.8,Cash on Delivery,2025-02-21
+1130,371,Anjali,Hyderabad,Electronics,Laptop,4,25365,0,0.0,101460.0,UPI,2025-01-07
+1131,391,Bala,Hyderabad,Fashion,Shirt,3,9547,20,5728.2,22912.8,UPI,2025-01-05
+1132,491,Rahul,Delhi,Home,Chair,2,9324,15,2797.2,15850.8,Cash on Delivery,2025-03-25
+1133,158,Sneha,Mumbai,Fashion,Jeans,1,35820,10,3582.0,32238.0,UPI,2025-01-11
+1134,423,Bala,Chennai,Sports,Gym Gloves,1,33724,15,5058.6,28665.4,Credit Card,2025-01-01
+1135,468,Kiran,Chennai,Fashion,Jacket,4,9858,10,3943.2,35488.8,Debit Card,2025-04-26
+1136,472,Priya,Pune,Electronics,Smartwatch,2,7417,5,741.7,14092.3,UPI,2025-05-25
+1137,183,Rahul,Delhi,Home,Chair,3,5757,0,0.0,17271.0,Credit Card,2025-04-02
+1138,220,Anjali,Bengaluru,Sports,Football,4,10044,10,4017.6,36158.4,Debit Card,2025-06-28
+1139,449,Rahul,Bengaluru,Beauty,Cream,3,46816,0,0.0,140448.0,UPI,2025-03-18
+1140,399,Arjun,Bengaluru,Fashion,Jacket,4,47473,15,28483.8,161408.2,UPI,2025-02-27
+1141,296,Priya,Pune,Home,Table,1,21371,5,1068.55,20302.45,Credit Card,2025-07-17
+1142,181,Sneha,Mumbai,Beauty,Shampoo,4,39635,10,15854.0,142686.0,Credit Card,2025-12-01
+1143,472,Kiran,Mumbai,Beauty,Shampoo,5,35181,15,26385.75,149519.25,Credit Card,2025-07-16
+1144,43,Meena,Pune,Beauty,Face Wash,1,15613,10,1561.3,14051.7,UPI,2025-04-15
+1145,436,Bala,Bengaluru,Sports,Yoga Mat,2,7419,0,0.0,14838.0,Debit Card,2025-07-04
+1146,435,Arjun,Bengaluru,Beauty,Face Wash,5,27795,5,6948.75,132026.25,Credit Card,2025-04-25
+1147,29,Arjun,Chennai,Fashion,Jacket,1,45821,15,6873.15,38947.85,Debit Card,2025-01-28
+1148,360,Rahul,Pune,Sports,Cricket Bat,4,39123,5,7824.6,148667.4,UPI,2025-03-17
+1149,188,Arjun,Chennai,Fashion,Shirt,1,37501,15,5625.15,31875.85,Credit Card,2025-04-04
+1150,241,Arjun,Pune,Sports,Gym Gloves,4,27169,10,10867.6,97808.4,Cash on Delivery,2025-11-27
+1151,356,Bala,Bengaluru,Electronics,Mobile,1,42303,0,0.0,42303.0,Credit Card,2025-09-15
+1152,83,Bala,Mumbai,Beauty,Shampoo,5,46822,10,23411.0,210699.0,Debit Card,2025-12-30
+1153,117,Priya,Hyderabad,Home,Chair,5,24943,5,6235.75,118479.25,Credit Card,2025-07-25
+1154,317,Bala,Hyderabad,Beauty,Face Wash,5,39854,0,0.0,199270.0,Cash on Delivery,2025-09-02
+1155,161,Priya,Mumbai,Fashion,Shirt,3,42578,15,19160.1,108573.9,Credit Card,2025-05-19
+1156,56,Rahul,Chennai,Home,Lamp,1,15897,10,1589.7,14307.3,Credit Card,2025-10-05
+1157,55,Rahul,Hyderabad,Sports,Cricket Bat,3,12503,20,7501.8,30007.2,Credit Card,2025-11-23
+1158,476,Bala,Hyderabad,Home,Chair,5,37214,0,0.0,186070.0,Cash on Delivery,2025-01-24
+1159,25,Sneha,Chennai,Home,Chair,3,49462,10,14838.6,133547.4,Cash on Delivery,2025-09-14
+1160,100,Sneha,Mumbai,Home,Table,1,21913,15,3286.95,18626.05,UPI,2025-09-15
+1161,414,Arjun,Chennai,Sports,Yoga Mat,4,38627,0,0.0,154508.0,Debit Card,2025-03-24
+1162,78,Divya,Chennai,Electronics,Mobile,2,44860,5,4486.0,85234.0,Credit Card,2025-09-14
+1163,265,Meena,Pune,Sports,Gym Gloves,4,8798,10,3519.2,31672.8,Debit Card,2025-07-04
+1164,320,Priya,Chennai,Beauty,Face Wash,2,40202,20,16080.8,64323.2,UPI,2025-03-20
+1165,291,Divya,Chennai,Electronics,Mobile,3,36057,0,0.0,108171.0,Cash on Delivery,2025-02-18
+1166,233,Sneha,Hyderabad,Home,Table,1,18557,20,3711.4,14845.6,Debit Card,2025-06-30
+1167,46,Rahul,Hyderabad,Beauty,Cream,4,16978,15,10186.8,57725.2,Credit Card,2025-03-05
+1168,498,Meena,Mumbai,Electronics,Headphones,3,26475,15,11913.75,67511.25,Credit Card,2025-08-14
+1169,188,Anjali,Delhi,Home,Lamp,1,44908,15,6736.2,38171.8,Cash on Delivery,2025-05-15
+1170,450,Bala,Delhi,Electronics,Mobile,5,720,5,180.0,3420.0,UPI,2025-05-29
+1171,193,Arjun,Delhi,Beauty,Perfume,2,25642,15,7692.6,43591.4,UPI,2025-06-28
+1172,239,Divya,Pune,Sports,Yoga Mat,1,5824,5,291.2,5532.8,UPI,2025-07-23
+1173,394,Priya,Hyderabad,Beauty,Cream,1,20993,10,2099.3,18893.7,Cash on Delivery,2025-04-19
+1174,360,Divya,Chennai,Home,Bedsheet,1,35922,5,1796.1,34125.9,Cash on Delivery,2025-03-16
+1175,328,Kiran,Bengaluru,Sports,Cricket Bat,5,25122,0,0.0,125610.0,Debit Card,2025-08-09
+1176,243,Kiran,Chennai,Fashion,Shirt,4,17884,10,7153.6,64382.4,Credit Card,2025-02-12
+1177,73,Rahul,Bengaluru,Beauty,Perfume,3,46875,15,21093.75,119531.25,Cash on Delivery,2025-09-26
+1178,110,Vijay,Hyderabad,Electronics,Laptop,4,22614,10,9045.6,81410.4,Credit Card,2025-04-12
+1179,179,Priya,Mumbai,Beauty,Face Wash,4,23445,20,18756.0,75024.0,Cash on Delivery,2025-01-06
+1180,288,Meena,Hyderabad,Electronics,Mobile,3,43720,10,13116.0,118044.0,UPI,2025-03-19
+1181,460,Divya,Hyderabad,Beauty,Cream,1,44367,15,6655.05,37711.95,Debit Card,2025-09-24
+1182,370,Bala,Mumbai,Fashion,Jacket,5,6586,0,0.0,32930.0,Credit Card,2025-04-07
+1183,216,Anjali,Hyderabad,Sports,Yoga Mat,2,23012,5,2301.2,43722.8,Credit Card,2025-12-14
+1184,296,Bala,Bengaluru,Home,Chair,3,20317,20,12190.2,48760.8,UPI,2025-12-25
+1185,256,Divya,Mumbai,Beauty,Cream,3,35751,15,16087.95,91165.05,Debit Card,2025-02-28
+1186,475,Arjun,Mumbai,Beauty,Cream,2,36425,20,14570.0,58280.0,Credit Card,2025-10-05
+1187,224,Priya,Bengaluru,Beauty,Cream,5,6702,0,0.0,33510.0,UPI,2025-02-15
+1188,333,Bala,Delhi,Beauty,Perfume,4,49348,20,39478.4,157913.6,UPI,2025-11-21
+1189,228,Anjali,Delhi,Electronics,Headphones,4,14085,5,2817.0,53523.0,Cash on Delivery,2025-10-10
+1190,196,Rahul,Hyderabad,Beauty,Perfume,3,30605,15,13772.25,78042.75,Cash on Delivery,2025-01-04
+1191,482,Sneha,Hyderabad,Sports,Gym Gloves,3,43367,10,13010.1,117090.9,Debit Card,2025-08-01
+1192,345,Kiran,Chennai,Beauty,Perfume,1,1920,5,96.0,1824.0,Debit Card,2025-09-23
+1193,420,Meena,Bengaluru,Home,Table,5,28381,5,7095.25,134809.75,Cash on Delivery,2025-04-09
+1194,316,Priya,Chennai,Sports,Yoga Mat,2,41898,15,12569.4,71226.6,Credit Card,2025-07-26
+1195,463,Sneha,Delhi,Fashion,Jacket,2,6725,5,672.5,12777.5,UPI,2025-11-20
+1196,296,Priya,Pune,Home,Table,3,13553,0,0.0,40659.0,UPI,2025-01-14
+1197,224,Bala,Pune,Sports,Football,1,40707,20,8141.4,32565.6,UPI,2025-10-20
+1198,196,Bala,Pune,Fashion,Jacket,3,12426,5,1863.9,35414.1,Credit Card,2025-06-02
+1199,100,Anjali,Hyderabad,Beauty,Cream,1,18220,0,0.0,18220.0,Credit Card,2025-11-18
+1200,12,Meena,Chennai,Electronics,Smartwatch,5,8240,0,0.0,41200.0,Credit Card,2025-05-25
+1201,135,Arjun,Chennai,Electronics,Smartwatch,3,13829,15,6223.05,35263.95,UPI,2025-09-09
+1202,408,Bala,Mumbai,Electronics,Smartwatch,1,13981,15,2097.15,11883.85,Cash on Delivery,2025-06-10
+1203,325,Divya,Hyderabad,Fashion,Shoes,1,11909,20,2381.8,9527.2,UPI,2025-03-02
+1204,500,Sneha,Bengaluru,Beauty,Perfume,2,34393,10,6878.6,61907.4,UPI,2025-04-09
+1205,311,Bala,Delhi,Electronics,Mobile,2,24113,0,0.0,48226.0,Credit Card,2025-01-16
+1206,168,Arjun,Hyderabad,Electronics,Mobile,3,18135,15,8160.75,46244.25,Credit Card,2025-02-17
+1207,179,Anjali,Pune,Home,Bedsheet,4,28777,20,23021.6,92086.4,Cash on Delivery,2025-04-09
+1208,129,Arjun,Hyderabad,Home,Bedsheet,1,38449,20,7689.8,30759.2,Debit Card,2025-03-26
+1209,407,Kiran,Pune,Beauty,Shampoo,4,27970,20,22376.0,89504.0,Debit Card,2025-06-13
+1210,319,Rahul,Delhi,Beauty,Shampoo,2,37368,10,7473.6,67262.4,Debit Card,2025-11-20
+1211,420,Rahul,Mumbai,Fashion,Shirt,5,16784,20,16784.0,67136.0,Cash on Delivery,2025-05-31
+1212,310,Anjali,Bengaluru,Beauty,Perfume,1,11990,10,1199.0,10791.0,Cash on Delivery,2025-04-06
+1213,184,Kiran,Chennai,Fashion,Shoes,3,9705,10,2911.5,26203.5,UPI,2025-01-05
+1214,164,Bala,Pune,Home,Table,4,37389,10,14955.6,134600.4,Credit Card,2025-10-15
+1215,34,Priya,Bengaluru,Sports,Football,5,14451,0,0.0,72255.0,Debit Card,2025-11-08
+1216,485,Rahul,Delhi,Beauty,Shampoo,3,21179,5,3176.85,60360.15,Credit Card,2025-01-26
+1217,411,Divya,Mumbai,Electronics,Headphones,4,8015,0,0.0,32060.0,Cash on Delivery,2025-03-29
+1218,308,Sneha,Delhi,Beauty,Face Wash,5,1593,10,796.5,7168.5,UPI,2025-11-26
+1219,402,Meena,Chennai,Beauty,Cream,2,26598,0,0.0,53196.0,UPI,2025-06-22
+1220,331,Bala,Chennai,Beauty,Perfume,4,47599,10,19039.6,171356.4,Debit Card,2025-06-12
+1221,386,Sneha,Mumbai,Electronics,Headphones,4,40329,0,0.0,161316.0,Cash on Delivery,2025-06-02
+1222,357,Divya,Mumbai,Electronics,Headphones,5,6933,0,0.0,34665.0,Credit Card,2025-01-25
+1223,423,Bala,Hyderabad,Electronics,Headphones,4,15033,5,3006.6,57125.4,UPI,2025-04-08
+1224,371,Sneha,Delhi,Electronics,Laptop,3,3023,0,0.0,9069.0,UPI,2025-06-05
+1225,39,Vijay,Bengaluru,Sports,Yoga Mat,3,45987,5,6898.05,131062.95,Credit Card,2025-10-26
+1226,236,Rahul,Hyderabad,Home,Table,5,27285,15,20463.75,115961.25,UPI,2025-09-25
+1227,271,Kiran,Delhi,Beauty,Shampoo,3,21296,15,9583.2,54304.8,Credit Card,2025-02-17
+1228,136,Vijay,Pune,Electronics,Headphones,5,16084,5,4021.0,76399.0,UPI,2025-02-08
+1229,498,Divya,Chennai,Fashion,Shirt,2,30880,15,9264.0,52496.0,Credit Card,2025-09-07
+1230,54,Sneha,Hyderabad,Sports,Gym Gloves,3,46633,15,20984.85,118914.15,Credit Card,2025-09-16
+1231,55,Arjun,Hyderabad,Home,Bedsheet,4,40863,20,32690.4,130761.6,Credit Card,2025-07-24
+1232,97,Rahul,Bengaluru,Beauty,Face Wash,3,38030,0,0.0,114090.0,Credit Card,2025-08-25
+1233,449,Rahul,Pune,Electronics,Mobile,1,30402,5,1520.1,28881.9,Debit Card,2025-01-15
+1234,244,Anjali,Mumbai,Home,Lamp,1,36264,0,0.0,36264.0,Debit Card,2025-08-09
+1235,109,Arjun,Mumbai,Sports,Yoga Mat,5,22071,0,0.0,110355.0,Cash on Delivery,2025-05-20
+1236,190,Rahul,Chennai,Beauty,Shampoo,2,19467,5,1946.7,36987.3,Cash on Delivery,2025-04-01
+1237,305,Vijay,Delhi,Sports,Yoga Mat,5,28614,0,0.0,143070.0,UPI,2025-11-27
+1238,128,Rahul,Hyderabad,Electronics,Laptop,1,37898,10,3789.8,34108.2,Credit Card,2025-02-03
+1239,273,Rahul,Bengaluru,Fashion,Jacket,4,25948,0,0.0,103792.0,Credit Card,2025-12-21
+1240,138,Divya,Hyderabad,Fashion,Jeans,3,41939,10,12581.7,113235.3,Debit Card,2025-01-02
+1241,49,Arjun,Delhi,Sports,Yoga Mat,3,45284,5,6792.6,129059.4,Credit Card,2025-06-11
+1242,349,Rahul,Hyderabad,Fashion,Shoes,4,9495,0,0.0,37980.0,Cash on Delivery,2025-08-08
+1243,172,Bala,Hyderabad,Home,Chair,2,44712,0,0.0,89424.0,Debit Card,2025-08-31
+1244,299,Bala,Mumbai,Fashion,Jacket,1,3160,0,0.0,3160.0,Debit Card,2025-04-27
+1245,269,Anjali,Hyderabad,Fashion,Shirt,1,20162,10,2016.2,18145.8,Cash on Delivery,2025-09-09
+1246,377,Sneha,Delhi,Home,Bedsheet,3,24074,15,10833.3,61388.7,UPI,2025-06-30
+1247,155,Sneha,Delhi,Sports,Yoga Mat,1,17890,20,3578.0,14312.0,UPI,2025-03-17
+1248,211,Kiran,Pune,Fashion,Shoes,4,2225,5,445.0,8455.0,Cash on Delivery,2025-07-04
+1249,106,Rahul,Hyderabad,Beauty,Perfume,3,41283,20,24769.8,99079.2,Cash on Delivery,2025-09-27
+1250,90,Vijay,Pune,Home,Lamp,4,38810,15,23286.0,131954.0,Debit Card,2025-06-08
+1251,98,Bala,Delhi,Sports,Gym Gloves,5,8258,15,6193.5,35096.5,Cash on Delivery,2025-10-18
+1252,496,Sneha,Bengaluru,Electronics,Laptop,4,45126,5,9025.2,171478.8,Cash on Delivery,2025-12-15
+1253,77,Anjali,Bengaluru,Sports,Football,3,32104,10,9631.2,86680.8,UPI,2025-05-31
+1254,8,Divya,Chennai,Fashion,Shoes,5,8289,0,0.0,41445.0,Cash on Delivery,2025-06-06
+1255,3,Priya,Bengaluru,Electronics,Laptop,3,9225,10,2767.5,24907.5,Debit Card,2025-09-15
+1256,341,Anjali,Hyderabad,Electronics,Headphones,2,48241,5,4824.1,91657.9,Cash on Delivery,2025-10-27
+1257,471,Rahul,Bengaluru,Fashion,Shirt,4,23441,5,4688.2,89075.8,Cash on Delivery,2025-08-05
+1258,205,Rahul,Bengaluru,Home,Lamp,2,37156,15,11146.8,63165.2,Debit Card,2025-10-24
+1259,72,Kiran,Bengaluru,Fashion,Jacket,5,13275,10,6637.5,59737.5,Debit Card,2025-02-13
+1260,153,Meena,Pune,Beauty,Face Wash,4,28832,0,0.0,115328.0,Credit Card,2025-09-27
+1261,227,Sneha,Delhi,Home,Bedsheet,3,28227,15,12702.15,71978.85,Cash on Delivery,2025-07-30
+1262,237,Bala,Delhi,Electronics,Smartwatch,1,49735,5,2486.75,47248.25,Debit Card,2025-05-05
+1263,298,Anjali,Bengaluru,Fashion,Shoes,1,49701,15,7455.15,42245.85,Credit Card,2025-07-26
+1264,344,Bala,Mumbai,Sports,Yoga Mat,1,5748,0,0.0,5748.0,Debit Card,2025-11-29
+1265,55,Sneha,Delhi,Electronics,Headphones,5,31753,10,15876.5,142888.5,UPI,2025-03-04
+1266,380,Meena,Pune,Sports,Cricket Bat,2,34033,5,3403.3,64662.7,Cash on Delivery,2025-03-11
+1267,115,Arjun,Bengaluru,Home,Chair,4,41072,5,8214.4,156073.6,UPI,2025-02-04
+1268,1,Arjun,Delhi,Electronics,Laptop,2,13588,0,0.0,27176.0,Cash on Delivery,2025-01-13
+1269,427,Anjali,Mumbai,Beauty,Perfume,1,19855,15,2978.25,16876.75,Cash on Delivery,2025-04-05
+1270,420,Kiran,Delhi,Home,Bedsheet,5,8273,15,6204.75,35160.25,Credit Card,2025-11-22
+1271,12,Arjun,Hyderabad,Fashion,Jeans,5,48805,20,48805.0,195220.0,Credit Card,2025-09-01
+1272,246,Vijay,Bengaluru,Electronics,Smartwatch,3,43958,10,13187.4,118686.6,Cash on Delivery,2025-07-17
+1273,358,Rahul,Mumbai,Beauty,Shampoo,2,2033,10,406.6,3659.4,Cash on Delivery,2025-03-03
+1274,289,Priya,Chennai,Sports,Gym Gloves,1,42477,20,8495.4,33981.6,Cash on Delivery,2025-01-22
+1275,465,Sneha,Hyderabad,Beauty,Shampoo,3,797,5,119.55,2271.45,Debit Card,2025-09-14
+1276,439,Anjali,Hyderabad,Home,Bedsheet,5,4313,5,1078.25,20486.75,Credit Card,2025-06-30
+1277,336,Meena,Bengaluru,Beauty,Face Wash,3,43351,10,13005.3,117047.7,Cash on Delivery,2025-02-04
+1278,470,Divya,Mumbai,Beauty,Face Wash,5,46632,20,46632.0,186528.0,Debit Card,2025-03-08
+1279,358,Sneha,Delhi,Sports,Gym Gloves,5,40666,15,30499.5,172830.5,UPI,2025-01-24
+1280,16,Arjun,Hyderabad,Electronics,Laptop,4,44720,15,26832.0,152048.0,Debit Card,2025-04-29
+1281,396,Kiran,Chennai,Fashion,Jacket,4,4418,0,0.0,17672.0,Debit Card,2025-02-28
+1282,20,Rahul,Mumbai,Home,Chair,2,21247,0,0.0,42494.0,Cash on Delivery,2025-07-13
+1283,69,Meena,Delhi,Fashion,Jeans,3,32384,15,14572.8,82579.2,Debit Card,2025-04-26
+1284,104,Arjun,Mumbai,Sports,Football,1,38349,0,0.0,38349.0,UPI,2025-04-15
+1285,18,Arjun,Chennai,Home,Bedsheet,5,36020,0,0.0,180100.0,Debit Card,2025-04-05
+1286,350,Anjali,Mumbai,Fashion,Jeans,5,31246,20,31246.0,124984.0,Debit Card,2025-07-02
+1287,317,Anjali,Hyderabad,Electronics,Smartwatch,4,41190,15,24714.0,140046.0,UPI,2025-10-19
+1288,41,Arjun,Delhi,Home,Chair,1,32883,5,1644.15,31238.85,UPI,2025-11-04
+1289,277,Sneha,Chennai,Fashion,Shoes,3,25786,10,7735.8,69622.2,UPI,2025-03-22
+1290,496,Vijay,Chennai,Sports,Football,5,40258,20,40258.0,161032.0,Debit Card,2025-07-24
+1291,317,Bala,Delhi,Electronics,Smartwatch,3,43010,0,0.0,129030.0,UPI,2025-06-23
+1292,216,Vijay,Hyderabad,Home,Chair,2,13584,20,5433.6,21734.4,Debit Card,2025-12-06
+1293,468,Bala,Hyderabad,Beauty,Perfume,5,40177,0,0.0,200885.0,Debit Card,2025-02-06
+1294,487,Priya,Delhi,Sports,Cricket Bat,5,31576,5,7894.0,149986.0,Debit Card,2025-01-22
+1295,54,Bala,Mumbai,Sports,Football,3,28479,15,12815.55,72621.45,Debit Card,2025-04-27
+1296,11,Bala,Chennai,Fashion,Jacket,1,36408,15,5461.2,30946.8,UPI,2025-07-18
+1297,393,Priya,Pune,Fashion,Jacket,4,36214,5,7242.8,137613.2,UPI,2025-08-13
+1298,61,Meena,Bengaluru,Home,Table,3,28808,0,0.0,86424.0,Credit Card,2025-04-29
+1299,48,Meena,Chennai,Fashion,Jacket,5,37427,0,0.0,187135.0,UPI,2025-05-08
+1300,417,Bala,Chennai,Electronics,Mobile,4,12035,10,4814.0,43326.0,UPI,2025-06-10
+1301,180,Meena,Pune,Fashion,Shoes,2,39922,15,11976.6,67867.4,Cash on Delivery,2025-12-03
+1302,63,Rahul,Chennai,Home,Table,4,46419,10,18567.6,167108.4,Credit Card,2025-08-16
+1303,366,Vijay,Bengaluru,Sports,Gym Gloves,2,34727,10,6945.4,62508.6,Debit Card,2025-12-24
+1304,278,Anjali,Chennai,Electronics,Headphones,4,46435,20,37148.0,148592.0,Cash on Delivery,2025-05-24
+1305,41,Kiran,Hyderabad,Sports,Football,3,48821,20,29292.6,117170.4,Credit Card,2025-03-04
+1306,191,Arjun,Chennai,Fashion,Jacket,4,7686,0,0.0,30744.0,Cash on Delivery,2025-01-18
+1307,139,Vijay,Delhi,Beauty,Cream,1,4113,10,411.3,3701.7,Cash on Delivery,2025-09-11
+1308,10,Priya,Mumbai,Beauty,Perfume,2,13682,15,4104.6,23259.4,Credit Card,2025-12-04
+1309,221,Anjali,Chennai,Home,Chair,5,22993,0,0.0,114965.0,Debit Card,2025-05-15
+1310,415,Meena,Hyderabad,Electronics,Headphones,5,28647,15,21485.25,121749.75,UPI,2025-02-25
+1311,284,Priya,Pune,Home,Bedsheet,4,37726,20,30180.8,120723.2,Debit Card,2025-03-25
+1312,492,Priya,Mumbai,Fashion,Jeans,1,18595,10,1859.5,16735.5,UPI,2025-05-08
+1313,395,Anjali,Bengaluru,Home,Bedsheet,1,40540,10,4054.0,36486.0,Debit Card,2025-05-18
+1314,338,Vijay,Pune,Sports,Cricket Bat,1,20312,20,4062.4,16249.6,Debit Card,2025-05-16
+1315,434,Arjun,Mumbai,Beauty,Perfume,4,781,15,468.6,2655.4,UPI,2025-07-03
+1316,246,Anjali,Hyderabad,Beauty,Perfume,5,5413,10,2706.5,24358.5,Debit Card,2025-02-02
+1317,226,Arjun,Bengaluru,Home,Lamp,4,8537,5,1707.4,32440.6,Credit Card,2025-03-17
+1318,447,Meena,Pune,Electronics,Mobile,1,43099,0,0.0,43099.0,Credit Card,2025-12-17
+1319,260,Divya,Delhi,Home,Chair,5,47212,5,11803.0,224257.0,UPI,2025-05-13
+1320,500,Vijay,Chennai,Home,Chair,5,15581,10,7790.5,70114.5,UPI,2025-02-09
+1321,260,Divya,Chennai,Sports,Cricket Bat,2,13572,10,2714.4,24429.6,Debit Card,2025-12-15
+1322,213,Rahul,Pune,Beauty,Cream,2,1818,10,363.6,3272.4,Debit Card,2025-06-21
+1323,500,Priya,Pune,Home,Bedsheet,3,40957,0,0.0,122871.0,Credit Card,2025-07-08
+1324,23,Vijay,Hyderabad,Sports,Cricket Bat,1,40113,5,2005.65,38107.35,Debit Card,2025-09-19
+1325,367,Anjali,Delhi,Home,Table,4,38386,0,0.0,153544.0,Credit Card,2025-07-15
+1326,391,Rahul,Chennai,Fashion,Jacket,5,48240,0,0.0,241200.0,UPI,2025-11-07
+1327,242,Anjali,Delhi,Beauty,Cream,3,12981,20,7788.6,31154.4,Debit Card,2025-05-05
+1328,169,Kiran,Bengaluru,Fashion,Jacket,3,49233,0,0.0,147699.0,Credit Card,2025-08-16
+1329,376,Priya,Bengaluru,Electronics,Headphones,5,33337,0,0.0,166685.0,Debit Card,2025-12-01
+1330,248,Meena,Hyderabad,Beauty,Shampoo,2,37512,5,3751.2,71272.8,Credit Card,2025-07-28
+1331,346,Meena,Pune,Fashion,Shoes,3,22585,10,6775.5,60979.5,UPI,2025-02-11
+1332,210,Priya,Delhi,Fashion,Jacket,2,11990,15,3597.0,20383.0,UPI,2025-03-27
+1333,62,Priya,Bengaluru,Sports,Yoga Mat,1,8483,0,0.0,8483.0,Cash on Delivery,2025-01-13
+1334,354,Arjun,Chennai,Fashion,Jacket,4,23423,5,4684.6,89007.4,Cash on Delivery,2025-12-23
+1335,286,Kiran,Pune,Home,Chair,3,22262,20,13357.2,53428.8,UPI,2025-01-24
+1336,38,Sneha,Mumbai,Beauty,Shampoo,4,19158,15,11494.8,65137.2,Credit Card,2025-04-04
+1337,371,Meena,Delhi,Electronics,Mobile,1,39099,20,7819.8,31279.2,Debit Card,2025-12-12
+1338,333,Divya,Mumbai,Home,Bedsheet,2,33536,20,13414.4,53657.6,Debit Card,2025-02-19
+1339,119,Vijay,Mumbai,Home,Chair,5,34126,20,34126.0,136504.0,Cash on Delivery,2025-05-27
+1340,166,Priya,Bengaluru,Fashion,Jeans,1,48344,5,2417.2,45926.8,Cash on Delivery,2025-09-23
+1341,143,Meena,Delhi,Home,Chair,3,18864,5,2829.6,53762.4,UPI,2025-05-28
+1342,141,Divya,Mumbai,Fashion,Jeans,3,17201,20,10320.6,41282.4,UPI,2025-04-29
+1343,342,Vijay,Hyderabad,Electronics,Mobile,5,33538,5,8384.5,159305.5,UPI,2025-11-03
+1344,463,Bala,Delhi,Sports,Football,1,32205,0,0.0,32205.0,Debit Card,2025-04-15
+1345,145,Meena,Mumbai,Beauty,Face Wash,4,19529,0,0.0,78116.0,UPI,2025-08-16
+1346,456,Priya,Mumbai,Home,Chair,2,18448,0,0.0,36896.0,Debit Card,2025-02-10
+1347,382,Kiran,Pune,Electronics,Headphones,2,33430,10,6686.0,60174.0,Debit Card,2025-08-21
+1348,323,Anjali,Pune,Electronics,Headphones,1,28601,0,0.0,28601.0,Debit Card,2025-04-08
+1349,431,Anjali,Pune,Electronics,Laptop,2,9170,20,3668.0,14672.0,Cash on Delivery,2025-04-23
+1350,345,Kiran,Bengaluru,Beauty,Face Wash,4,12462,15,7477.2,42370.8,Debit Card,2025-03-09
+1351,102,Rahul,Delhi,Fashion,Shirt,4,4608,15,2764.8,15667.2,Credit Card,2025-12-30
+1352,92,Bala,Mumbai,Home,Bedsheet,5,15582,10,7791.0,70119.0,Cash on Delivery,2025-09-29
+1353,337,Arjun,Bengaluru,Fashion,Shoes,4,32327,15,19396.2,109911.8,Debit Card,2025-10-06
+1354,247,Vijay,Chennai,Fashion,Shirt,3,27698,15,12464.1,70629.9,Debit Card,2025-05-07
+1355,340,Priya,Chennai,Fashion,Jacket,3,43493,0,0.0,130479.0,Debit Card,2025-12-23
+1356,204,Arjun,Mumbai,Beauty,Shampoo,2,2098,10,419.6,3776.4,Debit Card,2025-09-17
+1357,111,Priya,Chennai,Sports,Gym Gloves,3,44436,10,13330.8,119977.2,Cash on Delivery,2025-07-20
+1358,415,Divya,Mumbai,Beauty,Cream,1,17784,15,2667.6,15116.4,Credit Card,2025-06-23
+1359,326,Bala,Bengaluru,Beauty,Shampoo,2,37719,5,3771.9,71666.1,Credit Card,2025-11-17
+1360,57,Meena,Delhi,Home,Table,5,35574,0,0.0,177870.0,UPI,2025-07-14
+1361,47,Sneha,Bengaluru,Sports,Cricket Bat,1,34190,5,1709.5,32480.5,Debit Card,2025-10-02
+1362,102,Arjun,Delhi,Beauty,Face Wash,3,10777,10,3233.1,29097.9,Debit Card,2025-07-31
+1363,111,Anjali,Pune,Fashion,Shirt,1,1512,20,302.4,1209.6,UPI,2025-09-14
+1364,204,Divya,Chennai,Fashion,Shoes,3,1788,5,268.2,5095.8,Credit Card,2025-01-18
+1365,140,Rahul,Mumbai,Beauty,Face Wash,3,5765,0,0.0,17295.0,UPI,2025-09-16
+1366,370,Priya,Chennai,Electronics,Mobile,1,48426,20,9685.2,38740.8,Cash on Delivery,2025-04-10
+1367,426,Meena,Bengaluru,Home,Bedsheet,5,48924,0,0.0,244620.0,Debit Card,2025-05-21
+1368,235,Kiran,Chennai,Home,Bedsheet,4,19286,15,11571.6,65572.4,UPI,2025-04-24
+1369,496,Priya,Delhi,Home,Bedsheet,3,46263,20,27757.8,111031.2,Credit Card,2025-07-15
+1370,9,Divya,Pune,Beauty,Cream,5,47030,0,0.0,235150.0,Cash on Delivery,2025-04-25
+1371,296,Bala,Mumbai,Fashion,Jacket,3,31447,20,18868.2,75472.8,UPI,2025-11-26
+1372,160,Sneha,Hyderabad,Electronics,Laptop,5,11292,5,2823.0,53637.0,Cash on Delivery,2025-10-31
+1373,128,Rahul,Hyderabad,Beauty,Shampoo,5,47584,20,47584.0,190336.0,Credit Card,2025-01-31
+1374,393,Divya,Bengaluru,Beauty,Cream,3,10070,0,0.0,30210.0,Debit Card,2025-12-19
+1375,290,Meena,Mumbai,Electronics,Headphones,2,49682,20,19872.8,79491.2,Cash on Delivery,2025-10-07
+1376,256,Sneha,Pune,Fashion,Shoes,4,46656,15,27993.6,158630.4,UPI,2025-02-23
+1377,218,Rahul,Mumbai,Fashion,Shirt,2,34274,0,0.0,68548.0,Credit Card,2025-04-12
+1378,225,Rahul,Chennai,Beauty,Shampoo,2,41236,20,16494.4,65977.6,Cash on Delivery,2025-03-13
+1379,384,Anjali,Mumbai,Beauty,Perfume,3,7905,15,3557.25,20157.75,Debit Card,2025-12-13
+1380,139,Anjali,Bengaluru,Sports,Gym Gloves,5,42812,5,10703.0,203357.0,Credit Card,2025-05-29
+1381,268,Kiran,Delhi,Home,Lamp,4,30535,5,6107.0,116033.0,Debit Card,2025-03-11
+1382,85,Anjali,Pune,Beauty,Perfume,3,27482,5,4122.3,78323.7,Credit Card,2025-08-29
+1383,35,Bala,Bengaluru,Fashion,Jeans,1,35440,15,5316.0,30124.0,Debit Card,2025-02-18
+1384,32,Meena,Mumbai,Sports,Football,1,23167,20,4633.4,18533.6,Credit Card,2025-06-26
+1385,322,Bala,Hyderabad,Home,Lamp,4,38503,10,15401.2,138610.8,Debit Card,2025-11-16
+1386,393,Priya,Bengaluru,Sports,Football,1,39039,5,1951.95,37087.05,UPI,2025-04-21
+1387,144,Arjun,Bengaluru,Sports,Cricket Bat,2,34430,20,13772.0,55088.0,Cash on Delivery,2025-06-19
+1388,295,Meena,Delhi,Home,Bedsheet,2,11216,0,0.0,22432.0,Credit Card,2025-04-21
+1389,47,Meena,Hyderabad,Fashion,Jeans,4,216,10,86.4,777.6,UPI,2025-01-27
+1390,71,Anjali,Mumbai,Beauty,Shampoo,3,20028,20,12016.8,48067.2,UPI,2025-05-04
+1391,287,Priya,Mumbai,Beauty,Shampoo,3,20631,20,12378.6,49514.4,Debit Card,2025-09-29
+1392,41,Meena,Hyderabad,Fashion,Shoes,2,28855,20,11542.0,46168.0,Cash on Delivery,2025-09-08
+1393,356,Vijay,Pune,Electronics,Smartwatch,3,11866,0,0.0,35598.0,Debit Card,2025-08-27
+1394,395,Sneha,Pune,Beauty,Face Wash,5,36886,5,9221.5,175208.5,Cash on Delivery,2025-07-11
+1395,92,Bala,Hyderabad,Beauty,Cream,5,12972,0,0.0,64860.0,Debit Card,2025-06-18
+1396,49,Sneha,Bengaluru,Sports,Cricket Bat,5,18093,0,0.0,90465.0,Debit Card,2025-11-25
+1397,246,Priya,Chennai,Home,Lamp,1,37698,0,0.0,37698.0,Cash on Delivery,2025-11-08
+1398,324,Divya,Mumbai,Fashion,Jacket,5,7008,0,0.0,35040.0,Debit Card,2025-01-15
+1399,314,Arjun,Pune,Fashion,Jeans,1,27697,0,0.0,27697.0,UPI,2025-08-16
+1400,327,Bala,Bengaluru,Electronics,Headphones,2,43132,20,17252.8,69011.2,UPI,2025-06-20
+1401,429,Sneha,Pune,Fashion,Shoes,5,1128,15,846.0,4794.0,Cash on Delivery,2025-12-08
+1402,343,Bala,Chennai,Fashion,Jeans,3,5702,5,855.3,16250.7,Cash on Delivery,2025-01-23
+1403,142,Meena,Hyderabad,Sports,Yoga Mat,2,41835,0,0.0,83670.0,Debit Card,2025-05-21
+1404,288,Sneha,Chennai,Home,Bedsheet,5,45832,0,0.0,229160.0,Cash on Delivery,2025-02-15
+1405,60,Rahul,Hyderabad,Electronics,Mobile,3,38941,0,0.0,116823.0,Credit Card,2025-01-06
+1406,112,Sneha,Mumbai,Electronics,Mobile,3,44822,5,6723.3,127742.7,Credit Card,2025-06-08
+1407,28,Priya,Pune,Home,Table,3,9402,20,5641.2,22564.8,Debit Card,2025-07-31
+1408,116,Kiran,Bengaluru,Fashion,Jeans,3,17197,15,7738.65,43852.35,Debit Card,2025-02-17
+1409,251,Sneha,Delhi,Home,Lamp,5,29669,5,7417.25,140927.75,UPI,2025-10-27
+1410,198,Arjun,Delhi,Sports,Football,4,22935,10,9174.0,82566.0,Credit Card,2025-06-25
+1411,359,Anjali,Delhi,Home,Chair,5,14009,10,7004.5,63040.5,Credit Card,2025-08-28
+1412,134,Bala,Chennai,Sports,Football,4,9362,15,5617.2,31830.8,Debit Card,2025-07-10
+1413,289,Priya,Pune,Sports,Cricket Bat,3,46159,0,0.0,138477.0,Debit Card,2025-01-05
+1414,82,Priya,Mumbai,Home,Lamp,1,12462,10,1246.2,11215.8,Debit Card,2025-03-25
+1415,240,Anjali,Hyderabad,Electronics,Smartwatch,5,30113,20,30113.0,120452.0,Cash on Delivery,2025-07-24
+1416,243,Kiran,Bengaluru,Home,Lamp,4,44669,15,26801.4,151874.6,Debit Card,2025-01-21
+1417,498,Kiran,Delhi,Electronics,Smartwatch,4,17852,20,14281.6,57126.4,Cash on Delivery,2025-10-31
+1418,15,Arjun,Delhi,Fashion,Shoes,5,45919,20,45919.0,183676.0,Credit Card,2025-10-18
+1419,385,Arjun,Hyderabad,Home,Chair,1,20468,5,1023.4,19444.6,Debit Card,2025-08-23
+1420,203,Arjun,Mumbai,Electronics,Mobile,2,11476,10,2295.2,20656.8,Debit Card,2025-02-11
+1421,95,Kiran,Hyderabad,Beauty,Perfume,2,10301,20,4120.4,16481.6,Debit Card,2025-01-03
+1422,245,Arjun,Bengaluru,Electronics,Smartwatch,5,45209,15,33906.75,192138.25,Credit Card,2025-08-30
+1423,343,Priya,Mumbai,Fashion,Shirt,4,8621,10,3448.4,31035.6,Credit Card,2025-07-24
+1424,396,Sneha,Bengaluru,Beauty,Shampoo,5,4896,10,2448.0,22032.0,Cash on Delivery,2025-12-09
+1425,380,Meena,Chennai,Fashion,Jeans,2,24391,10,4878.2,43903.8,Debit Card,2025-09-14
+1426,422,Bala,Delhi,Sports,Yoga Mat,1,42508,5,2125.4,40382.6,Credit Card,2025-09-13
+1427,97,Bala,Hyderabad,Home,Bedsheet,1,22455,15,3368.25,19086.75,Credit Card,2025-08-06
+1428,78,Vijay,Bengaluru,Beauty,Shampoo,1,17306,15,2595.9,14710.1,Credit Card,2025-03-25
+1429,204,Anjali,Chennai,Beauty,Perfume,3,45161,0,0.0,135483.0,Cash on Delivery,2025-01-07
+1430,83,Sneha,Hyderabad,Sports,Yoga Mat,4,959,15,575.4,3260.6,Cash on Delivery,2025-08-05
+1431,395,Bala,Bengaluru,Beauty,Cream,1,39759,15,5963.85,33795.15,Debit Card,2025-08-31
+1432,365,Sneha,Delhi,Home,Chair,2,27991,20,11196.4,44785.6,Cash on Delivery,2025-12-12
+1433,41,Arjun,Chennai,Home,Lamp,2,33944,20,13577.6,54310.4,Cash on Delivery,2025-08-11
+1434,25,Divya,Bengaluru,Electronics,Laptop,4,30362,10,12144.8,109303.2,UPI,2025-11-03
+1435,352,Sneha,Bengaluru,Beauty,Cream,3,1742,20,1045.2,4180.8,Debit Card,2025-04-02
+1436,151,Sneha,Mumbai,Electronics,Smartwatch,3,19708,0,0.0,59124.0,UPI,2025-07-02
+1437,375,Bala,Delhi,Beauty,Face Wash,2,5708,20,2283.2,9132.8,UPI,2025-03-06
+1438,373,Arjun,Pune,Beauty,Shampoo,3,22835,15,10275.75,58229.25,Credit Card,2025-09-26
+1439,292,Divya,Chennai,Electronics,Headphones,3,2709,5,406.35,7720.65,UPI,2025-07-15
+1440,263,Rahul,Bengaluru,Home,Bedsheet,4,1666,5,333.2,6330.8,Debit Card,2025-12-01
+1441,381,Rahul,Mumbai,Electronics,Mobile,5,17303,10,8651.5,77863.5,Credit Card,2025-12-22
+1442,410,Bala,Bengaluru,Sports,Yoga Mat,2,28835,10,5767.0,51903.0,Credit Card,2025-05-22
+1443,257,Bala,Delhi,Beauty,Face Wash,3,18070,0,0.0,54210.0,Cash on Delivery,2025-04-17
+1444,10,Priya,Pune,Fashion,Shoes,3,30506,20,18303.6,73214.4,Debit Card,2025-02-19
+1445,114,Kiran,Chennai,Home,Table,1,40267,10,4026.7,36240.3,Cash on Delivery,2025-10-29
+1446,216,Meena,Bengaluru,Sports,Yoga Mat,4,36746,0,0.0,146984.0,Debit Card,2025-06-24
+1447,164,Sneha,Mumbai,Fashion,Jacket,4,14004,20,11203.2,44812.8,Credit Card,2025-12-11
+1448,200,Vijay,Mumbai,Electronics,Laptop,4,36987,10,14794.8,133153.2,UPI,2025-04-17
+1449,383,Anjali,Bengaluru,Home,Lamp,3,29789,15,13405.05,75961.95,UPI,2025-03-21
+1450,320,Meena,Hyderabad,Sports,Gym Gloves,5,28480,15,21360.0,121040.0,UPI,2025-05-26
+1451,285,Divya,Hyderabad,Beauty,Face Wash,4,39988,0,0.0,159952.0,UPI,2025-07-22
+1452,112,Kiran,Chennai,Sports,Gym Gloves,2,10627,15,3188.1,18065.9,Cash on Delivery,2025-06-30
+1453,385,Kiran,Mumbai,Sports,Gym Gloves,3,24001,0,0.0,72003.0,Debit Card,2025-09-15
+1454,275,Anjali,Mumbai,Fashion,Jacket,4,49799,15,29879.4,169316.6,Debit Card,2025-08-19
+1455,81,Arjun,Mumbai,Home,Chair,5,22092,15,16569.0,93891.0,Credit Card,2025-12-16
+1456,465,Rahul,Mumbai,Sports,Yoga Mat,4,27089,5,5417.8,102938.2,UPI,2025-11-13
+1457,115,Arjun,Delhi,Sports,Cricket Bat,5,37593,15,28194.75,159770.25,UPI,2025-06-16
+1458,313,Kiran,Hyderabad,Sports,Yoga Mat,1,24467,0,0.0,24467.0,Cash on Delivery,2025-10-10
+1459,262,Kiran,Hyderabad,Beauty,Cream,2,11682,15,3504.6,19859.4,Credit Card,2025-06-15
+1460,68,Vijay,Chennai,Electronics,Mobile,5,30423,15,22817.25,129297.75,Credit Card,2025-12-17
+1461,309,Divya,Hyderabad,Fashion,Jacket,5,42233,0,0.0,211165.0,Debit Card,2025-03-23
+1462,126,Divya,Pune,Electronics,Laptop,1,44897,15,6734.55,38162.45,Cash on Delivery,2025-07-17
+1463,37,Priya,Bengaluru,Sports,Cricket Bat,5,42607,20,42607.0,170428.0,UPI,2025-08-13
+1464,247,Bala,Bengaluru,Beauty,Perfume,3,26377,20,15826.2,63304.8,Cash on Delivery,2025-08-08
+1465,404,Rahul,Chennai,Fashion,Shoes,5,49586,0,0.0,247930.0,Credit Card,2025-07-07
+1466,212,Sneha,Hyderabad,Fashion,Jacket,2,17534,0,0.0,35068.0,Debit Card,2025-11-25
+1467,356,Rahul,Mumbai,Beauty,Face Wash,3,22642,10,6792.6,61133.4,Cash on Delivery,2025-06-19
+1468,404,Divya,Pune,Home,Lamp,5,2542,5,635.5,12074.5,Credit Card,2025-09-25
+1469,148,Bala,Hyderabad,Home,Lamp,3,20297,5,3044.55,57846.45,Debit Card,2025-09-01
+1470,366,Divya,Pune,Home,Table,2,9802,20,3920.8,15683.2,Debit Card,2025-07-16
+1471,132,Kiran,Chennai,Fashion,Shoes,2,38488,0,0.0,76976.0,Debit Card,2025-07-06
+1472,370,Anjali,Pune,Sports,Yoga Mat,4,40731,5,8146.2,154777.8,Debit Card,2025-11-26
+1473,80,Meena,Delhi,Home,Lamp,4,32001,5,6400.2,121603.8,Cash on Delivery,2025-03-31
+1474,248,Priya,Chennai,Electronics,Headphones,2,20470,5,2047.0,38893.0,Credit Card,2025-03-18
+1475,143,Meena,Pune,Electronics,Mobile,3,32888,15,14799.6,83864.4,UPI,2025-09-26
+1476,460,Kiran,Pune,Fashion,Shoes,1,26315,0,0.0,26315.0,Debit Card,2025-09-17
+1477,35,Vijay,Delhi,Sports,Cricket Bat,1,29470,20,5894.0,23576.0,Credit Card,2025-05-06
+1478,132,Arjun,Pune,Fashion,Jeans,4,11828,0,0.0,47312.0,Debit Card,2025-10-10
+1479,143,Rahul,Pune,Fashion,Shirt,2,34446,10,6889.2,62002.8,UPI,2025-04-17
+1480,117,Kiran,Delhi,Sports,Yoga Mat,4,6640,20,5312.0,21248.0,UPI,2025-06-13
+1481,405,Rahul,Hyderabad,Beauty,Perfume,4,5664,15,3398.4,19257.6,Credit Card,2025-02-21
+1482,278,Meena,Hyderabad,Sports,Yoga Mat,3,37511,0,0.0,112533.0,Cash on Delivery,2025-02-27
+1483,369,Divya,Pune,Fashion,Jacket,1,16698,15,2504.7,14193.3,Debit Card,2025-09-10
+1484,324,Arjun,Bengaluru,Sports,Yoga Mat,5,18796,10,9398.0,84582.0,Debit Card,2025-09-30
+1485,128,Sneha,Bengaluru,Sports,Gym Gloves,4,7505,5,1501.0,28519.0,Cash on Delivery,2025-01-04
+1486,164,Anjali,Mumbai,Beauty,Face Wash,2,4496,15,1348.8,7643.2,Debit Card,2025-02-18
+1487,474,Divya,Bengaluru,Sports,Football,2,7324,5,732.4,13915.6,Credit Card,2025-06-07
+1488,257,Vijay,Bengaluru,Sports,Yoga Mat,1,45075,10,4507.5,40567.5,Credit Card,2025-10-20
+1489,345,Arjun,Bengaluru,Fashion,Jeans,4,11457,5,2291.4,43536.6,Credit Card,2025-06-16
+1490,490,Anjali,Mumbai,Sports,Yoga Mat,3,15189,10,4556.7,41010.3,Cash on Delivery,2025-06-05
+1491,190,Arjun,Bengaluru,Home,Lamp,3,29672,10,8901.6,80114.4,Cash on Delivery,2025-10-16
+1492,202,Priya,Chennai,Beauty,Perfume,4,23374,5,4674.8,88821.2,Cash on Delivery,2025-05-21
+1493,10,Kiran,Hyderabad,Home,Lamp,3,1751,10,525.3,4727.7,Cash on Delivery,2025-07-15
+1494,167,Anjali,Delhi,Fashion,Jeans,5,33160,15,24870.0,140930.0,Debit Card,2025-02-24
+1495,39,Kiran,Hyderabad,Home,Bedsheet,5,30993,0,0.0,154965.0,Cash on Delivery,2025-12-19
+1496,492,Divya,Hyderabad,Home,Bedsheet,1,6847,0,0.0,6847.0,Debit Card,2025-05-22
+1497,276,Sneha,Mumbai,Home,Chair,4,9000,0,0.0,36000.0,Debit Card,2025-07-31
+1498,423,Arjun,Hyderabad,Sports,Gym Gloves,5,13306,20,13306.0,53224.0,UPI,2025-08-13
+1499,126,Sneha,Delhi,Sports,Gym Gloves,5,35001,10,17500.5,157504.5,UPI,2025-03-13
+1500,396,Rahul,Pune,Home,Lamp,4,49173,5,9834.6,186857.4,Credit Card,2025-06-14
+1501,240,Kiran,Mumbai,Home,Lamp,2,44611,10,8922.2,80299.8,Debit Card,2025-11-06
+1502,383,Bala,Hyderabad,Electronics,Smartwatch,4,26172,15,15703.2,88984.8,UPI,2025-09-28
+1503,31,Anjali,Bengaluru,Electronics,Smartwatch,1,33244,10,3324.4,29919.6,Cash on Delivery,2025-05-25
+1504,295,Sneha,Pune,Electronics,Laptop,5,6238,20,6238.0,24952.0,UPI,2025-09-30
+1505,82,Anjali,Chennai,Sports,Yoga Mat,5,42809,5,10702.25,203342.75,UPI,2025-12-17
+1506,221,Vijay,Mumbai,Beauty,Face Wash,3,4985,5,747.75,14207.25,Debit Card,2025-08-21
+1507,271,Priya,Chennai,Beauty,Cream,1,41074,15,6161.1,34912.9,UPI,2025-01-05
+1508,116,Sneha,Mumbai,Fashion,Shoes,2,38497,10,7699.4,69294.6,Cash on Delivery,2025-12-01
+1509,341,Kiran,Delhi,Home,Table,2,9917,5,991.7,18842.3,Debit Card,2025-04-03
+1510,52,Bala,Delhi,Sports,Cricket Bat,2,35594,10,7118.8,64069.2,UPI,2025-06-17
+1511,446,Sneha,Hyderabad,Fashion,Jeans,3,10901,15,4905.45,27797.55,Debit Card,2025-04-30
+1512,480,Kiran,Bengaluru,Electronics,Mobile,4,8268,15,4960.8,28111.2,UPI,2025-08-16
+1513,445,Kiran,Mumbai,Electronics,Smartwatch,4,26360,5,5272.0,100168.0,Credit Card,2025-07-14
+1514,303,Rahul,Chennai,Fashion,Shirt,2,49784,5,4978.4,94589.6,UPI,2025-09-08
+1515,380,Meena,Bengaluru,Home,Bedsheet,2,13984,0,0.0,27968.0,Debit Card,2025-09-02
+1516,131,Anjali,Chennai,Beauty,Perfume,1,25105,15,3765.75,21339.25,Cash on Delivery,2025-02-21
+1517,182,Sneha,Bengaluru,Electronics,Smartwatch,3,15231,0,0.0,45693.0,Cash on Delivery,2025-08-30
+1518,9,Vijay,Pune,Home,Chair,2,16518,5,1651.8,31384.2,UPI,2025-03-07
+1519,266,Arjun,Hyderabad,Beauty,Perfume,1,39272,5,1963.6,37308.4,Debit Card,2025-07-10
+1520,317,Priya,Hyderabad,Beauty,Face Wash,2,34186,5,3418.6,64953.4,Credit Card,2025-07-06
+1521,451,Rahul,Hyderabad,Electronics,Smartwatch,2,20258,15,6077.4,34438.6,Debit Card,2025-05-16
+1522,319,Sneha,Chennai,Electronics,Headphones,1,31034,0,0.0,31034.0,Credit Card,2025-07-28
+1523,24,Anjali,Mumbai,Sports,Football,2,6761,0,0.0,13522.0,Debit Card,2025-04-25
+1524,48,Priya,Chennai,Electronics,Smartwatch,4,27402,20,21921.6,87686.4,Cash on Delivery,2025-03-10
+1525,439,Meena,Pune,Electronics,Headphones,4,30968,10,12387.2,111484.8,Credit Card,2025-06-15
+1526,337,Anjali,Bengaluru,Sports,Cricket Bat,4,32496,20,25996.8,103987.2,Credit Card,2025-03-06
+1527,113,Anjali,Hyderabad,Fashion,Jeans,1,48905,0,0.0,48905.0,Cash on Delivery,2025-05-25
+1528,455,Meena,Chennai,Fashion,Jeans,3,12299,10,3689.7,33207.3,Debit Card,2025-12-30
+1529,499,Divya,Pune,Sports,Gym Gloves,2,21692,15,6507.6,36876.4,Debit Card,2025-12-05
+1530,75,Meena,Pune,Electronics,Smartwatch,1,13169,5,658.45,12510.55,UPI,2025-03-15
+1531,325,Bala,Hyderabad,Fashion,Jacket,3,967,20,580.2,2320.8,Cash on Delivery,2025-09-05
+1532,440,Sneha,Hyderabad,Sports,Yoga Mat,4,14279,15,8567.4,48548.6,Debit Card,2025-10-07
+1533,226,Rahul,Pune,Home,Lamp,3,12410,10,3723.0,33507.0,Debit Card,2025-09-07
+1534,396,Anjali,Mumbai,Electronics,Headphones,5,17427,0,0.0,87135.0,Debit Card,2025-08-07
+1535,329,Bala,Delhi,Fashion,Shirt,2,30178,0,0.0,60356.0,UPI,2025-10-09
+1536,365,Vijay,Hyderabad,Home,Lamp,4,28784,20,23027.2,92108.8,UPI,2025-09-16
+1537,94,Priya,Delhi,Fashion,Jeans,2,1295,5,129.5,2460.5,Debit Card,2025-09-27
+1538,308,Arjun,Delhi,Sports,Cricket Bat,5,23967,20,23967.0,95868.0,Credit Card,2025-12-22
+1539,485,Anjali,Hyderabad,Home,Table,1,44790,5,2239.5,42550.5,Credit Card,2025-03-19
+1540,277,Meena,Mumbai,Fashion,Shoes,1,26471,10,2647.1,23823.9,Cash on Delivery,2025-09-25
+1541,498,Priya,Mumbai,Beauty,Cream,2,47487,10,9497.4,85476.6,UPI,2025-02-08
+1542,129,Anjali,Pune,Home,Table,5,39127,0,0.0,195635.0,UPI,2025-07-30
+1543,72,Arjun,Mumbai,Fashion,Jeans,4,10649,15,6389.4,36206.6,Cash on Delivery,2025-10-30
+1544,100,Kiran,Bengaluru,Electronics,Mobile,3,9403,15,4231.35,23977.65,UPI,2025-10-27
+1545,484,Arjun,Hyderabad,Beauty,Face Wash,3,21661,0,0.0,64983.0,UPI,2025-09-24
+1546,160,Anjali,Chennai,Sports,Yoga Mat,2,43481,15,13044.3,73917.7,Debit Card,2025-03-05
+1547,278,Meena,Mumbai,Fashion,Shirt,3,18032,0,0.0,54096.0,Cash on Delivery,2025-05-11
+1548,58,Divya,Mumbai,Sports,Football,4,49906,10,19962.4,179661.6,Credit Card,2025-09-25
+1549,53,Rahul,Pune,Sports,Gym Gloves,2,43775,15,13132.5,74417.5,Cash on Delivery,2025-08-04
+1550,30,Rahul,Bengaluru,Home,Lamp,5,21750,15,16312.5,92437.5,Debit Card,2025-07-02
+1551,43,Bala,Chennai,Beauty,Face Wash,5,32638,5,8159.5,155030.5,Cash on Delivery,2025-12-07
+1552,137,Rahul,Pune,Beauty,Shampoo,5,34211,15,25658.25,145396.75,UPI,2025-11-05
+1553,56,Meena,Pune,Electronics,Laptop,1,15837,10,1583.7,14253.3,Cash on Delivery,2025-07-21
+1554,368,Bala,Bengaluru,Beauty,Shampoo,5,34459,0,0.0,172295.0,Cash on Delivery,2025-11-18
+1555,382,Priya,Pune,Electronics,Mobile,5,12044,0,0.0,60220.0,Debit Card,2025-02-20
+1556,150,Priya,Chennai,Beauty,Cream,3,44961,10,13488.3,121394.7,Debit Card,2025-05-08
+1557,142,Divya,Chennai,Home,Bedsheet,3,10724,5,1608.6,30563.4,Debit Card,2025-07-25
+1558,386,Sneha,Hyderabad,Beauty,Perfume,3,23255,20,13953.0,55812.0,Credit Card,2025-06-12
+1559,425,Vijay,Chennai,Electronics,Smartwatch,3,40950,15,18427.5,104422.5,Credit Card,2025-07-15
+1560,104,Vijay,Pune,Beauty,Cream,3,28889,10,8666.7,78000.3,Credit Card,2025-03-28
+1561,166,Bala,Chennai,Fashion,Shoes,5,46090,20,46090.0,184360.0,Debit Card,2025-10-14
+1562,276,Arjun,Mumbai,Sports,Cricket Bat,2,6318,0,0.0,12636.0,Cash on Delivery,2025-05-15
+1563,75,Sneha,Delhi,Home,Bedsheet,2,25447,0,0.0,50894.0,Debit Card,2025-11-11
+1564,292,Rahul,Bengaluru,Fashion,Jacket,1,16315,20,3263.0,13052.0,Credit Card,2025-12-08
+1565,141,Bala,Mumbai,Fashion,Jeans,2,15000,15,4500.0,25500.0,Credit Card,2025-03-16
+1566,7,Vijay,Hyderabad,Electronics,Smartwatch,4,27366,20,21892.8,87571.2,Credit Card,2025-07-31
+1567,96,Anjali,Delhi,Beauty,Shampoo,3,46517,10,13955.1,125595.9,Debit Card,2025-08-09
+1568,190,Sneha,Hyderabad,Home,Lamp,1,45629,5,2281.45,43347.55,Debit Card,2025-12-26
+1569,127,Anjali,Delhi,Fashion,Shirt,5,46622,15,34966.5,198143.5,Debit Card,2025-02-23
+1570,414,Meena,Hyderabad,Home,Table,4,17837,20,14269.6,57078.4,UPI,2025-08-24
+1571,317,Divya,Mumbai,Sports,Yoga Mat,1,11429,0,0.0,11429.0,Cash on Delivery,2025-10-14
+1572,333,Bala,Bengaluru,Beauty,Face Wash,1,44896,10,4489.6,40406.4,UPI,2025-05-22
+1573,292,Vijay,Pune,Electronics,Smartwatch,4,46351,5,9270.2,176133.8,Cash on Delivery,2025-04-21
+1574,339,Divya,Bengaluru,Sports,Gym Gloves,3,15441,20,9264.6,37058.4,Cash on Delivery,2025-03-15
+1575,393,Anjali,Pune,Sports,Gym Gloves,1,40150,0,0.0,40150.0,Debit Card,2025-10-28
+1576,62,Rahul,Delhi,Electronics,Smartwatch,2,48208,5,4820.8,91595.2,Credit Card,2025-11-04
+1577,397,Arjun,Hyderabad,Electronics,Smartwatch,1,21944,0,0.0,21944.0,UPI,2025-07-26
+1578,294,Priya,Mumbai,Beauty,Shampoo,2,22698,5,2269.8,43126.2,UPI,2025-06-09
+1579,182,Arjun,Pune,Beauty,Cream,4,6146,5,1229.2,23354.8,Debit Card,2025-07-25
+1580,103,Kiran,Bengaluru,Electronics,Headphones,4,49470,0,0.0,197880.0,Debit Card,2025-01-11
+1581,451,Meena,Chennai,Sports,Cricket Bat,3,6458,5,968.7,18405.3,UPI,2025-09-28
+1582,7,Bala,Bengaluru,Beauty,Cream,1,37429,20,7485.8,29943.2,Debit Card,2025-02-05
+1583,490,Arjun,Hyderabad,Sports,Yoga Mat,2,35275,5,3527.5,67022.5,Debit Card,2025-02-19
+1584,447,Arjun,Delhi,Home,Table,4,46492,5,9298.4,176669.6,Credit Card,2025-08-16
+1585,16,Meena,Chennai,Sports,Cricket Bat,3,19299,0,0.0,57897.0,Debit Card,2025-12-16
+1586,93,Meena,Delhi,Fashion,Shirt,4,12858,20,10286.4,41145.6,Credit Card,2025-11-10
+1587,472,Sneha,Mumbai,Sports,Yoga Mat,4,7827,20,6261.6,25046.4,UPI,2025-06-23
+1588,127,Sneha,Hyderabad,Fashion,Jacket,2,26695,0,0.0,53390.0,Debit Card,2025-01-31
+1589,470,Divya,Pune,Sports,Cricket Bat,5,6160,10,3080.0,27720.0,Cash on Delivery,2025-10-07
+1590,330,Kiran,Bengaluru,Home,Table,4,13178,10,5271.2,47440.8,Cash on Delivery,2025-07-26
+1591,223,Priya,Chennai,Beauty,Perfume,4,7036,10,2814.4,25329.6,Cash on Delivery,2025-11-09
+1592,200,Vijay,Mumbai,Home,Chair,5,2928,5,732.0,13908.0,UPI,2025-06-07
+1593,457,Meena,Pune,Sports,Football,3,48647,0,0.0,145941.0,UPI,2025-01-25
+1594,495,Vijay,Mumbai,Fashion,Shoes,5,3636,15,2727.0,15453.0,Credit Card,2025-09-18
+1595,190,Bala,Hyderabad,Electronics,Smartwatch,2,14720,10,2944.0,26496.0,UPI,2025-04-15
+1596,254,Kiran,Delhi,Sports,Cricket Bat,1,25201,5,1260.05,23940.95,UPI,2025-05-29
+1597,3,Kiran,Pune,Home,Table,4,15166,10,6066.4,54597.6,Cash on Delivery,2025-01-23
+1598,80,Arjun,Delhi,Fashion,Shoes,4,44790,20,35832.0,143328.0,Debit Card,2025-04-15
+1599,482,Vijay,Mumbai,Electronics,Smartwatch,4,24915,10,9966.0,89694.0,Credit Card,2025-09-07
+1600,130,Meena,Chennai,Beauty,Perfume,4,8646,5,1729.2,32854.8,UPI,2025-11-23
+1601,59,Rahul,Hyderabad,Beauty,Perfume,2,35388,10,7077.6,63698.4,Credit Card,2025-05-12
+1602,490,Priya,Bengaluru,Sports,Gym Gloves,3,37562,10,11268.6,101417.4,UPI,2025-03-03
+1603,203,Kiran,Chennai,Sports,Yoga Mat,2,8530,20,3412.0,13648.0,UPI,2025-08-29
+1604,246,Rahul,Chennai,Fashion,Shirt,4,12289,0,0.0,49156.0,UPI,2025-05-04
+1605,224,Meena,Bengaluru,Beauty,Face Wash,4,39325,0,0.0,157300.0,Credit Card,2025-04-18
+1606,372,Sneha,Chennai,Sports,Cricket Bat,2,22570,10,4514.0,40626.0,Credit Card,2025-06-29
+1607,237,Kiran,Pune,Electronics,Smartwatch,4,10233,10,4093.2,36838.8,UPI,2025-04-26
+1608,95,Kiran,Bengaluru,Beauty,Perfume,4,4747,5,949.4,18038.6,Debit Card,2025-10-13
+1609,83,Arjun,Delhi,Home,Chair,1,45076,0,0.0,45076.0,Cash on Delivery,2025-09-23
+1610,274,Bala,Delhi,Fashion,Shoes,3,2718,5,407.7,7746.3,UPI,2025-12-17
+1611,120,Bala,Mumbai,Electronics,Laptop,4,37355,0,0.0,149420.0,Credit Card,2025-11-18
+1612,19,Meena,Delhi,Electronics,Laptop,4,37653,15,22591.8,128020.2,Debit Card,2025-12-18
+1613,316,Priya,Mumbai,Fashion,Jacket,5,16586,10,8293.0,74637.0,Cash on Delivery,2025-09-03
+1614,471,Arjun,Mumbai,Sports,Gym Gloves,2,9663,10,1932.6,17393.4,Credit Card,2025-07-18
+1615,132,Arjun,Bengaluru,Electronics,Smartwatch,3,9636,0,0.0,28908.0,Cash on Delivery,2025-07-30
+1616,364,Anjali,Hyderabad,Beauty,Face Wash,3,13838,15,6227.1,35286.9,Cash on Delivery,2025-08-02
+1617,236,Divya,Mumbai,Beauty,Shampoo,3,22338,10,6701.4,60312.6,Cash on Delivery,2025-03-10
+1618,371,Anjali,Hyderabad,Fashion,Jeans,2,37449,5,3744.9,71153.1,Debit Card,2025-08-26
+1619,281,Priya,Bengaluru,Home,Table,4,9462,15,5677.2,32170.8,UPI,2025-10-05
+1620,334,Divya,Bengaluru,Sports,Yoga Mat,1,13268,5,663.4,12604.6,Debit Card,2025-10-10
+1621,456,Arjun,Pune,Beauty,Shampoo,2,29231,0,0.0,58462.0,Credit Card,2025-07-17
+1622,291,Arjun,Bengaluru,Sports,Football,4,37887,5,7577.4,143970.6,Credit Card,2025-07-30
+1623,163,Divya,Hyderabad,Fashion,Jacket,3,40200,20,24120.0,96480.0,UPI,2025-12-13
+1624,50,Rahul,Chennai,Electronics,Laptop,1,21925,0,0.0,21925.0,Debit Card,2025-07-02
+1625,104,Arjun,Hyderabad,Home,Chair,3,41044,10,12313.2,110818.8,Cash on Delivery,2025-09-01
+1626,174,Arjun,Bengaluru,Home,Chair,5,10673,5,2668.25,50696.75,Credit Card,2025-08-01
+1627,61,Anjali,Delhi,Beauty,Face Wash,5,36396,15,27297.0,154683.0,Debit Card,2025-12-20
+1628,435,Kiran,Chennai,Fashion,Jacket,1,49723,0,0.0,49723.0,Credit Card,2025-07-15
+1629,243,Priya,Mumbai,Fashion,Shirt,5,45296,10,22648.0,203832.0,Cash on Delivery,2025-10-27
+1630,293,Arjun,Mumbai,Electronics,Smartwatch,5,22733,10,11366.5,102298.5,UPI,2025-07-09
+1631,36,Arjun,Hyderabad,Sports,Gym Gloves,4,9996,0,0.0,39984.0,Credit Card,2025-11-21
+1632,165,Vijay,Pune,Electronics,Headphones,5,32623,0,0.0,163115.0,Cash on Delivery,2025-03-28
+1633,187,Vijay,Hyderabad,Sports,Gym Gloves,5,1736,15,1302.0,7378.0,Debit Card,2025-03-27
+1634,27,Kiran,Pune,Home,Lamp,4,28573,10,11429.2,102862.8,UPI,2025-05-20
+1635,384,Divya,Pune,Electronics,Headphones,5,2256,5,564.0,10716.0,UPI,2025-10-21
+1636,10,Vijay,Mumbai,Fashion,Jacket,4,25653,0,0.0,102612.0,Debit Card,2025-12-23
+1637,193,Sneha,Bengaluru,Sports,Yoga Mat,4,46552,10,18620.8,167587.2,Credit Card,2025-06-27
+1638,369,Vijay,Delhi,Fashion,Jacket,3,17676,0,0.0,53028.0,Cash on Delivery,2025-12-10
+1639,44,Sneha,Delhi,Electronics,Laptop,2,7215,5,721.5,13708.5,UPI,2025-04-01
+1640,192,Rahul,Hyderabad,Sports,Football,1,5142,0,0.0,5142.0,UPI,2025-06-24
+1641,446,Meena,Chennai,Fashion,Jacket,3,43777,0,0.0,131331.0,UPI,2025-01-29
+1642,361,Arjun,Hyderabad,Electronics,Mobile,1,47271,0,0.0,47271.0,UPI,2025-08-10
+1643,406,Kiran,Hyderabad,Electronics,Laptop,4,21198,20,16958.4,67833.6,Credit Card,2025-09-01
+1644,419,Kiran,Pune,Beauty,Face Wash,4,19078,20,15262.4,61049.6,UPI,2025-08-15
+1645,95,Anjali,Chennai,Electronics,Mobile,2,17453,5,1745.3,33160.7,Credit Card,2025-12-25
+1646,64,Rahul,Hyderabad,Fashion,Shoes,2,10844,15,3253.2,18434.8,Debit Card,2025-11-04
+1647,212,Anjali,Pune,Home,Table,4,16646,10,6658.4,59925.6,Credit Card,2025-09-29
+1648,4,Vijay,Bengaluru,Fashion,Shirt,1,4314,15,647.1,3666.9,Debit Card,2025-01-31
+1649,318,Priya,Chennai,Beauty,Perfume,1,21066,20,4213.2,16852.8,Debit Card,2025-12-24
+1650,349,Meena,Pune,Electronics,Headphones,3,29742,10,8922.6,80303.4,Cash on Delivery,2025-07-09
+1651,256,Vijay,Mumbai,Home,Table,2,38684,5,3868.4,73499.6,UPI,2025-12-20
+1652,181,Priya,Mumbai,Beauty,Cream,4,30584,15,18350.4,103985.6,Cash on Delivery,2025-03-20
+1653,73,Priya,Mumbai,Electronics,Mobile,3,25199,5,3779.85,71817.15,Cash on Delivery,2025-07-07
+1654,8,Priya,Pune,Fashion,Jeans,5,12252,5,3063.0,58197.0,UPI,2025-01-09
+1655,201,Divya,Hyderabad,Home,Lamp,2,1620,15,486.0,2754.0,Cash on Delivery,2025-03-23
+1656,156,Anjali,Bengaluru,Fashion,Jeans,4,39968,15,23980.8,135891.2,Cash on Delivery,2025-08-11
+1657,486,Arjun,Mumbai,Electronics,Headphones,1,4584,10,458.4,4125.6,Cash on Delivery,2025-11-08
+1658,149,Arjun,Hyderabad,Sports,Yoga Mat,2,27485,15,8245.5,46724.5,UPI,2025-06-07
+1659,324,Arjun,Bengaluru,Home,Bedsheet,5,8185,20,8185.0,32740.0,Credit Card,2025-09-29
+1660,145,Sneha,Pune,Home,Table,3,37249,15,16762.05,94984.95,UPI,2025-01-10
+1661,229,Sneha,Mumbai,Fashion,Jeans,3,45307,5,6796.05,129124.95,Debit Card,2025-11-21
+1662,469,Divya,Bengaluru,Sports,Gym Gloves,5,21896,5,5474.0,104006.0,Credit Card,2025-06-14
+1663,401,Meena,Hyderabad,Sports,Football,2,32220,20,12888.0,51552.0,Cash on Delivery,2025-01-10
+1664,161,Anjali,Chennai,Beauty,Face Wash,5,21279,0,0.0,106395.0,Cash on Delivery,2025-08-25
+1665,309,Vijay,Chennai,Beauty,Shampoo,2,18301,5,1830.1,34771.9,Debit Card,2025-01-31
+1666,243,Kiran,Hyderabad,Electronics,Headphones,3,40875,15,18393.75,104231.25,Credit Card,2025-05-20
+1667,490,Sneha,Mumbai,Home,Table,2,39363,20,15745.2,62980.8,UPI,2025-06-01
+1668,376,Bala,Pune,Fashion,Shoes,2,24842,15,7452.6,42231.4,UPI,2025-06-02
+1669,134,Kiran,Hyderabad,Home,Chair,1,42905,15,6435.75,36469.25,UPI,2025-07-08
+1670,239,Arjun,Mumbai,Beauty,Face Wash,5,29307,10,14653.5,131881.5,UPI,2025-05-21
+1671,234,Vijay,Hyderabad,Sports,Yoga Mat,3,10875,20,6525.0,26100.0,Credit Card,2025-06-15
+1672,490,Bala,Chennai,Electronics,Headphones,5,31467,10,15733.5,141601.5,Credit Card,2025-06-11
+1673,426,Priya,Delhi,Electronics,Smartwatch,3,26121,5,3918.15,74444.85,Debit Card,2025-11-10
+1674,429,Bala,Pune,Home,Lamp,5,49777,20,49777.0,199108.0,UPI,2025-09-19
+1675,29,Arjun,Mumbai,Electronics,Laptop,2,10133,0,0.0,20266.0,Credit Card,2025-05-01
+1676,48,Sneha,Bengaluru,Home,Chair,4,22716,0,0.0,90864.0,Cash on Delivery,2025-07-25
+1677,280,Bala,Delhi,Beauty,Shampoo,2,36120,0,0.0,72240.0,Credit Card,2025-08-18
+1678,82,Rahul,Bengaluru,Fashion,Jeans,1,42454,20,8490.8,33963.2,UPI,2025-01-27
+1679,330,Kiran,Mumbai,Electronics,Laptop,2,49910,5,4991.0,94829.0,Credit Card,2025-03-12
+1680,257,Sneha,Bengaluru,Beauty,Shampoo,1,33639,10,3363.9,30275.1,Cash on Delivery,2025-01-13
+1681,343,Priya,Delhi,Electronics,Laptop,2,38844,0,0.0,77688.0,Credit Card,2025-04-28
+1682,299,Divya,Chennai,Home,Chair,5,24324,20,24324.0,97296.0,Credit Card,2025-07-23
+1683,109,Arjun,Delhi,Electronics,Headphones,3,36655,10,10996.5,98968.5,Cash on Delivery,2025-03-23
+1684,428,Kiran,Delhi,Home,Lamp,2,21634,10,4326.8,38941.2,Cash on Delivery,2025-03-03
+1685,334,Vijay,Mumbai,Electronics,Smartwatch,5,42890,20,42890.0,171560.0,Cash on Delivery,2025-04-15
+1686,95,Rahul,Chennai,Beauty,Perfume,2,13316,20,5326.4,21305.6,Debit Card,2025-12-20
+1687,346,Kiran,Delhi,Home,Lamp,4,3763,5,752.6,14299.4,Debit Card,2025-04-22
+1688,262,Bala,Bengaluru,Electronics,Mobile,2,22084,5,2208.4,41959.6,Cash on Delivery,2025-07-18
+1689,369,Sneha,Mumbai,Beauty,Face Wash,4,31668,20,25334.4,101337.6,Debit Card,2025-12-08
+1690,439,Kiran,Chennai,Sports,Cricket Bat,1,2244,20,448.8,1795.2,UPI,2025-01-06
+1691,485,Vijay,Chennai,Home,Bedsheet,4,47959,20,38367.2,153468.8,Credit Card,2025-02-19
+1692,28,Sneha,Hyderabad,Fashion,Jacket,3,5187,10,1556.1,14004.9,Cash on Delivery,2025-12-01
+1693,12,Vijay,Chennai,Electronics,Headphones,2,17417,15,5225.1,29608.9,Credit Card,2025-03-03
+1694,471,Bala,Mumbai,Fashion,Shirt,1,5842,5,292.1,5549.9,Cash on Delivery,2025-10-24
+1695,356,Anjali,Bengaluru,Home,Chair,5,31639,0,0.0,158195.0,Credit Card,2025-04-21
+1696,34,Priya,Pune,Beauty,Perfume,1,32799,15,4919.85,27879.15,Cash on Delivery,2025-07-31
+1697,90,Bala,Delhi,Electronics,Laptop,3,46724,10,14017.2,126154.8,Cash on Delivery,2025-04-14
+1698,411,Vijay,Chennai,Home,Table,2,45398,15,13619.4,77176.6,UPI,2025-11-29
+1699,23,Meena,Mumbai,Sports,Yoga Mat,2,47095,0,0.0,94190.0,Debit Card,2025-07-06
+1700,46,Meena,Bengaluru,Beauty,Shampoo,5,10941,10,5470.5,49234.5,Debit Card,2025-10-10
+1701,277,Arjun,Bengaluru,Home,Bedsheet,2,38224,15,11467.2,64980.8,Debit Card,2025-08-28
+1702,178,Vijay,Hyderabad,Beauty,Shampoo,3,28492,0,0.0,85476.0,Debit Card,2025-03-12
+1703,171,Sneha,Pune,Beauty,Shampoo,5,44786,5,11196.5,212733.5,UPI,2025-06-25
+1704,260,Arjun,Delhi,Home,Table,5,9343,5,2335.75,44379.25,Cash on Delivery,2025-02-11
+1705,422,Priya,Chennai,Sports,Cricket Bat,5,7003,20,7003.0,28012.0,UPI,2025-05-11
+1706,479,Anjali,Pune,Fashion,Jeans,3,32258,0,0.0,96774.0,Debit Card,2025-07-11
+1707,281,Priya,Delhi,Beauty,Face Wash,5,23211,15,17408.25,98646.75,UPI,2025-04-26
+1708,328,Divya,Hyderabad,Fashion,Shirt,5,7264,15,5448.0,30872.0,Credit Card,2025-02-06
+1709,356,Vijay,Hyderabad,Beauty,Cream,2,35718,0,0.0,71436.0,Credit Card,2025-01-13
+1710,9,Bala,Bengaluru,Electronics,Mobile,2,44796,0,0.0,89592.0,UPI,2025-05-10
+1711,232,Rahul,Mumbai,Home,Bedsheet,1,45932,20,9186.4,36745.6,Debit Card,2025-06-25
+1712,199,Sneha,Hyderabad,Home,Bedsheet,5,38845,15,29133.75,165091.25,UPI,2025-12-14
+1713,252,Bala,Mumbai,Home,Lamp,1,16962,15,2544.3,14417.7,Cash on Delivery,2025-10-03
+1714,395,Rahul,Mumbai,Sports,Gym Gloves,4,1990,15,1194.0,6766.0,UPI,2025-09-07
+1715,389,Rahul,Mumbai,Home,Chair,1,16281,0,0.0,16281.0,Cash on Delivery,2025-07-14
+1716,384,Sneha,Hyderabad,Sports,Yoga Mat,1,21359,10,2135.9,19223.1,Cash on Delivery,2025-04-21
+1717,315,Priya,Chennai,Electronics,Mobile,5,44452,0,0.0,222260.0,Cash on Delivery,2025-02-05
+1718,258,Arjun,Mumbai,Home,Bedsheet,5,43041,0,0.0,215205.0,Debit Card,2025-10-27
+1719,61,Anjali,Mumbai,Fashion,Jacket,3,10865,0,0.0,32595.0,Debit Card,2025-11-04
+1720,170,Priya,Chennai,Fashion,Shirt,2,31797,15,9539.1,54054.9,Credit Card,2025-01-03
+1721,199,Arjun,Mumbai,Electronics,Headphones,2,14842,10,2968.4,26715.6,Cash on Delivery,2025-04-28
+1722,366,Divya,Pune,Electronics,Laptop,2,9322,5,932.2,17711.8,UPI,2025-08-13
+1723,255,Sneha,Pune,Beauty,Perfume,5,45669,10,22834.5,205510.5,UPI,2025-08-03
+1724,243,Bala,Bengaluru,Beauty,Shampoo,1,4471,0,0.0,4471.0,Debit Card,2025-12-07
+1725,184,Divya,Mumbai,Sports,Football,2,8130,0,0.0,16260.0,Credit Card,2025-02-14
+1726,293,Arjun,Pune,Fashion,Jacket,5,24665,20,24665.0,98660.0,Debit Card,2025-09-02
+1727,35,Arjun,Delhi,Beauty,Perfume,5,2805,5,701.25,13323.75,Credit Card,2025-03-17
+1728,154,Arjun,Pune,Beauty,Perfume,3,4131,20,2478.6,9914.4,UPI,2025-02-27
+1729,269,Vijay,Delhi,Sports,Cricket Bat,3,9182,10,2754.6,24791.4,Credit Card,2025-09-03
+1730,411,Kiran,Hyderabad,Beauty,Shampoo,4,14232,0,0.0,56928.0,Credit Card,2025-07-18
+1731,284,Anjali,Chennai,Fashion,Jeans,5,9729,0,0.0,48645.0,Cash on Delivery,2025-09-20
+1732,38,Meena,Hyderabad,Fashion,Jacket,3,14968,10,4490.4,40413.6,Cash on Delivery,2025-01-31
+1733,386,Priya,Chennai,Home,Bedsheet,1,12822,10,1282.2,11539.8,Cash on Delivery,2025-08-19
+1734,311,Kiran,Pune,Fashion,Jacket,5,33593,15,25194.75,142770.25,Credit Card,2025-05-04
+1735,307,Anjali,Bengaluru,Beauty,Perfume,4,39509,0,0.0,158036.0,Cash on Delivery,2025-02-03
+1736,288,Rahul,Pune,Fashion,Shirt,3,18378,15,8270.1,46863.9,Debit Card,2025-08-26
+1737,333,Sneha,Bengaluru,Sports,Gym Gloves,3,30996,20,18597.6,74390.4,Cash on Delivery,2025-07-17
+1738,388,Meena,Pune,Sports,Football,4,22290,0,0.0,89160.0,Cash on Delivery,2025-06-25
+1739,273,Anjali,Delhi,Electronics,Headphones,3,17976,10,5392.8,48535.2,Credit Card,2025-06-10
+1740,475,Sneha,Hyderabad,Sports,Football,3,20276,5,3041.4,57786.6,Debit Card,2025-09-23
+1741,347,Priya,Bengaluru,Home,Bedsheet,2,40377,5,4037.7,76716.3,Debit Card,2025-04-08
+1742,352,Sneha,Pune,Sports,Gym Gloves,2,30522,20,12208.8,48835.2,Credit Card,2025-03-02
+1743,371,Vijay,Pune,Fashion,Jeans,5,41713,10,20856.5,187708.5,Credit Card,2025-11-28
+1744,415,Divya,Bengaluru,Fashion,Jacket,4,47192,10,18876.8,169891.2,Cash on Delivery,2025-10-03
+1745,175,Arjun,Bengaluru,Sports,Cricket Bat,3,8354,15,3759.3,21302.7,Cash on Delivery,2025-01-02
+1746,35,Kiran,Bengaluru,Beauty,Shampoo,5,38445,10,19222.5,173002.5,Cash on Delivery,2025-04-12
+1747,137,Bala,Mumbai,Beauty,Perfume,4,28850,15,17310.0,98090.0,Debit Card,2025-03-03
+1748,72,Arjun,Chennai,Home,Chair,1,4805,10,480.5,4324.5,UPI,2025-10-08
+1749,275,Vijay,Hyderabad,Electronics,Smartwatch,2,2817,20,1126.8,4507.2,UPI,2025-01-06
+1750,58,Sneha,Delhi,Home,Lamp,4,15973,5,3194.6,60697.4,Credit Card,2025-11-13
+1751,310,Meena,Bengaluru,Sports,Gym Gloves,2,10142,0,0.0,20284.0,Debit Card,2025-04-23
+1752,88,Priya,Hyderabad,Sports,Cricket Bat,2,6175,20,2470.0,9880.0,Debit Card,2025-09-06
+1753,64,Rahul,Hyderabad,Beauty,Face Wash,2,30314,20,12125.6,48502.4,Credit Card,2025-03-30
+1754,470,Kiran,Bengaluru,Electronics,Laptop,2,44185,10,8837.0,79533.0,Cash on Delivery,2025-10-24
+1755,441,Meena,Mumbai,Beauty,Face Wash,2,6777,0,0.0,13554.0,Cash on Delivery,2025-12-31
+1756,228,Divya,Hyderabad,Beauty,Shampoo,1,35672,10,3567.2,32104.8,Credit Card,2025-12-11
+1757,252,Priya,Delhi,Home,Lamp,1,32904,20,6580.8,26323.2,Cash on Delivery,2025-08-15
+1758,311,Kiran,Bengaluru,Fashion,Shirt,5,46005,15,34503.75,195521.25,Credit Card,2025-07-26
+1759,107,Kiran,Bengaluru,Home,Bedsheet,3,16503,10,4950.9,44558.1,Credit Card,2025-07-14
+1760,308,Divya,Chennai,Sports,Football,1,29838,0,0.0,29838.0,Cash on Delivery,2025-10-20
+1761,177,Sneha,Mumbai,Electronics,Smartwatch,4,47659,15,28595.4,162040.6,Cash on Delivery,2025-02-15
+1762,224,Vijay,Bengaluru,Fashion,Shoes,3,17230,15,7753.5,43936.5,Credit Card,2025-03-28
+1763,113,Meena,Pune,Sports,Football,1,25198,10,2519.8,22678.2,UPI,2025-04-28
+1764,47,Arjun,Chennai,Sports,Cricket Bat,3,5394,20,3236.4,12945.6,Debit Card,2025-08-20
+1765,77,Vijay,Hyderabad,Beauty,Cream,2,15213,15,4563.9,25862.1,Debit Card,2025-03-27
+1766,267,Rahul,Hyderabad,Electronics,Laptop,5,43101,5,10775.25,204729.75,Debit Card,2025-10-08
+1767,241,Priya,Hyderabad,Fashion,Shirt,2,39694,0,0.0,79388.0,UPI,2025-02-21
+1768,138,Arjun,Delhi,Electronics,Smartwatch,5,24378,5,6094.5,115795.5,Credit Card,2025-10-01
+1769,478,Arjun,Hyderabad,Electronics,Headphones,2,18047,20,7218.8,28875.2,UPI,2025-09-14
+1770,259,Bala,Mumbai,Fashion,Jeans,1,30940,5,1547.0,29393.0,Credit Card,2025-05-04
+1771,442,Meena,Bengaluru,Sports,Gym Gloves,4,16308,15,9784.8,55447.2,Credit Card,2025-12-30
+1772,57,Kiran,Hyderabad,Sports,Cricket Bat,1,24934,5,1246.7,23687.3,UPI,2025-05-28
+1773,236,Anjali,Mumbai,Beauty,Shampoo,5,30780,20,30780.0,123120.0,Debit Card,2025-11-07
+1774,296,Priya,Bengaluru,Sports,Yoga Mat,2,33174,15,9952.2,56395.8,Credit Card,2025-01-19
+1775,106,Rahul,Delhi,Home,Lamp,1,39809,15,5971.35,33837.65,Cash on Delivery,2025-07-12
+1776,154,Sneha,Chennai,Home,Bedsheet,2,49372,0,0.0,98744.0,Credit Card,2025-08-11
+1777,397,Arjun,Mumbai,Sports,Football,3,26175,5,3926.25,74598.75,Credit Card,2025-01-09
+1778,462,Kiran,Mumbai,Home,Bedsheet,4,30762,15,18457.2,104590.8,Debit Card,2025-04-15
+1779,238,Arjun,Mumbai,Electronics,Mobile,2,42144,0,0.0,84288.0,Debit Card,2025-07-11
+1780,28,Sneha,Mumbai,Beauty,Shampoo,1,39406,10,3940.6,35465.4,Debit Card,2025-09-20
+1781,283,Divya,Chennai,Beauty,Perfume,3,21922,5,3288.3,62477.7,Debit Card,2025-09-17
+1782,85,Bala,Chennai,Fashion,Shoes,1,1817,20,363.4,1453.6,Credit Card,2025-11-19
+1783,267,Sneha,Chennai,Beauty,Shampoo,3,40368,15,18165.6,102938.4,Debit Card,2025-11-15
+1784,168,Vijay,Bengaluru,Electronics,Laptop,4,49908,15,29944.8,169687.2,Cash on Delivery,2025-09-21
+1785,19,Anjali,Pune,Sports,Cricket Bat,2,24967,10,4993.4,44940.6,Cash on Delivery,2025-11-22
+1786,137,Arjun,Hyderabad,Fashion,Shirt,5,25358,10,12679.0,114111.0,Cash on Delivery,2025-04-23
+1787,22,Bala,Bengaluru,Electronics,Mobile,2,27618,20,11047.2,44188.8,Credit Card,2025-08-02
+1788,410,Arjun,Mumbai,Sports,Gym Gloves,2,237,0,0.0,474.0,Credit Card,2025-01-20
+1789,136,Divya,Chennai,Fashion,Jacket,2,44280,15,13284.0,75276.0,UPI,2025-02-10
+1790,343,Divya,Bengaluru,Sports,Gym Gloves,4,17113,20,13690.4,54761.6,Debit Card,2025-11-20
+1791,341,Sneha,Delhi,Fashion,Shoes,5,16275,5,4068.75,77306.25,UPI,2025-08-11
+1792,248,Vijay,Bengaluru,Sports,Gym Gloves,4,47666,15,28599.6,162064.4,UPI,2025-10-30
+1793,154,Vijay,Chennai,Fashion,Jeans,2,16501,15,4950.3,28051.7,Credit Card,2025-02-20
+1794,358,Anjali,Delhi,Home,Bedsheet,4,27678,20,22142.4,88569.6,Debit Card,2025-06-03
+1795,42,Kiran,Hyderabad,Sports,Yoga Mat,1,20775,0,0.0,20775.0,Cash on Delivery,2025-07-27
+1796,418,Priya,Hyderabad,Beauty,Shampoo,1,22074,10,2207.4,19866.6,UPI,2025-06-07
+1797,121,Divya,Mumbai,Beauty,Face Wash,4,28387,5,5677.4,107870.6,Debit Card,2025-05-05
+1798,313,Arjun,Bengaluru,Fashion,Shoes,5,24897,0,0.0,124485.0,UPI,2025-02-12
+1799,43,Bala,Hyderabad,Sports,Yoga Mat,4,6249,5,1249.8,23746.2,UPI,2025-01-02
+1800,242,Arjun,Chennai,Fashion,Shoes,3,44681,10,13404.3,120638.7,UPI,2025-01-21
+1801,85,Vijay,Bengaluru,Electronics,Laptop,5,5596,0,0.0,27980.0,UPI,2025-04-09
+1802,405,Arjun,Mumbai,Beauty,Perfume,3,39087,10,11726.1,105534.9,UPI,2025-11-10
+1803,146,Arjun,Chennai,Beauty,Cream,2,42370,20,16948.0,67792.0,UPI,2025-09-12
+1804,311,Kiran,Pune,Home,Chair,4,22394,5,4478.8,85097.2,Cash on Delivery,2025-08-20
+1805,184,Anjali,Bengaluru,Home,Bedsheet,4,15609,10,6243.6,56192.4,Debit Card,2025-04-18
+1806,124,Divya,Hyderabad,Fashion,Shirt,1,4050,20,810.0,3240.0,UPI,2025-03-17
+1807,56,Divya,Hyderabad,Fashion,Shirt,3,22005,10,6601.5,59413.5,Credit Card,2025-09-04
+1808,223,Priya,Chennai,Sports,Gym Gloves,2,31213,0,0.0,62426.0,Debit Card,2025-03-22
+1809,201,Kiran,Bengaluru,Electronics,Laptop,1,16726,15,2508.9,14217.1,Credit Card,2025-09-12
+1810,238,Priya,Pune,Home,Bedsheet,2,21624,15,6487.2,36760.8,Debit Card,2025-10-18
+1811,445,Arjun,Chennai,Fashion,Shoes,4,6309,15,3785.4,21450.6,Debit Card,2025-03-17
+1812,22,Arjun,Hyderabad,Sports,Yoga Mat,3,13455,5,2018.25,38346.75,Cash on Delivery,2025-01-20
+1813,395,Bala,Pune,Home,Lamp,5,24646,10,12323.0,110907.0,UPI,2025-02-23
+1814,248,Anjali,Hyderabad,Fashion,Jeans,3,44787,20,26872.2,107488.8,Debit Card,2025-09-29
+1815,201,Anjali,Delhi,Sports,Football,4,48124,0,0.0,192496.0,Cash on Delivery,2025-10-30
+1816,281,Vijay,Delhi,Beauty,Perfume,3,21997,0,0.0,65991.0,Cash on Delivery,2025-10-29
+1817,322,Rahul,Mumbai,Beauty,Shampoo,5,37679,5,9419.75,178975.25,Debit Card,2025-10-30
+1818,115,Divya,Bengaluru,Home,Chair,2,44006,20,17602.4,70409.6,Debit Card,2025-07-22
+1819,136,Bala,Delhi,Fashion,Shirt,2,29642,5,2964.2,56319.8,Cash on Delivery,2025-01-02
+1820,221,Bala,Chennai,Home,Bedsheet,1,33082,10,3308.2,29773.8,UPI,2025-09-12
+1821,298,Kiran,Delhi,Sports,Gym Gloves,1,15590,15,2338.5,13251.5,Debit Card,2025-04-01
+1822,280,Kiran,Chennai,Beauty,Perfume,3,42591,5,6388.65,121384.35,Cash on Delivery,2025-01-11
+1823,51,Arjun,Pune,Home,Table,3,44227,10,13268.1,119412.9,Cash on Delivery,2025-03-24
+1824,464,Priya,Hyderabad,Fashion,Shoes,1,19125,10,1912.5,17212.5,UPI,2025-02-09
+1825,80,Rahul,Chennai,Fashion,Shirt,3,11929,0,0.0,35787.0,Cash on Delivery,2025-06-22
+1826,63,Anjali,Delhi,Beauty,Perfume,4,43977,20,35181.6,140726.4,Debit Card,2025-02-12
+1827,183,Rahul,Bengaluru,Fashion,Jacket,2,35937,10,7187.4,64686.6,UPI,2025-11-14
+1828,412,Rahul,Chennai,Fashion,Jeans,3,10708,20,6424.8,25699.2,Credit Card,2025-09-03
+1829,474,Sneha,Chennai,Home,Bedsheet,4,6987,20,5589.6,22358.4,Cash on Delivery,2025-04-19
+1830,86,Kiran,Delhi,Beauty,Perfume,2,43258,15,12977.4,73538.6,Cash on Delivery,2025-07-18
+1831,165,Sneha,Hyderabad,Electronics,Laptop,4,12526,0,0.0,50104.0,Debit Card,2025-01-09
+1832,341,Sneha,Pune,Home,Bedsheet,1,20854,15,3128.1,17725.9,UPI,2025-03-10
+1833,432,Rahul,Delhi,Sports,Cricket Bat,5,9097,15,6822.75,38662.25,Cash on Delivery,2025-10-11
+1834,283,Sneha,Chennai,Sports,Cricket Bat,3,16324,10,4897.2,44074.8,Cash on Delivery,2025-05-31
+1835,20,Rahul,Chennai,Home,Table,3,25076,5,3761.4,71466.6,Debit Card,2025-06-24
+1836,436,Priya,Chennai,Sports,Gym Gloves,1,32855,10,3285.5,29569.5,Debit Card,2025-07-28
+1837,12,Bala,Bengaluru,Home,Table,1,9206,20,1841.2,7364.8,UPI,2025-07-05
+1838,59,Rahul,Bengaluru,Home,Lamp,1,12168,20,2433.6,9734.4,Credit Card,2025-10-26
+1839,410,Rahul,Hyderabad,Electronics,Headphones,3,36258,20,21754.8,87019.2,UPI,2025-12-31
+1840,282,Meena,Pune,Sports,Gym Gloves,5,43316,10,21658.0,194922.0,UPI,2025-07-26
+1841,386,Bala,Bengaluru,Beauty,Perfume,3,17832,0,0.0,53496.0,Credit Card,2025-02-05
+1842,49,Meena,Chennai,Electronics,Smartwatch,1,30951,10,3095.1,27855.9,Cash on Delivery,2025-10-05
+1843,55,Vijay,Hyderabad,Sports,Football,1,22093,5,1104.65,20988.35,Credit Card,2025-11-29
+1844,471,Meena,Pune,Electronics,Laptop,4,14514,5,2902.8,55153.2,Credit Card,2025-12-16
+1845,261,Kiran,Mumbai,Electronics,Headphones,5,48031,5,12007.75,228147.25,Cash on Delivery,2025-10-08
+1846,122,Bala,Mumbai,Fashion,Jacket,2,34788,10,6957.6,62618.4,Debit Card,2025-03-11
+1847,208,Meena,Mumbai,Sports,Gym Gloves,3,16520,20,9912.0,39648.0,UPI,2025-12-28
+1848,216,Vijay,Pune,Sports,Yoga Mat,1,7711,15,1156.65,6554.35,Credit Card,2025-05-10
+1849,354,Arjun,Delhi,Fashion,Shirt,2,8880,0,0.0,17760.0,Credit Card,2025-05-08
+1850,382,Bala,Pune,Electronics,Smartwatch,2,14495,10,2899.0,26091.0,UPI,2025-10-22
+1851,2,Kiran,Pune,Electronics,Laptop,4,7209,10,2883.6,25952.4,Credit Card,2025-08-17
+1852,74,Arjun,Pune,Electronics,Headphones,3,27143,15,12214.35,69214.65,Debit Card,2025-08-16
+1853,340,Kiran,Pune,Fashion,Jeans,4,23345,5,4669.0,88711.0,Credit Card,2025-09-08
+1854,251,Vijay,Mumbai,Electronics,Headphones,1,28596,15,4289.4,24306.6,Credit Card,2025-02-01
+1855,401,Bala,Pune,Beauty,Cream,2,27292,0,0.0,54584.0,Debit Card,2025-03-14
+1856,146,Vijay,Hyderabad,Beauty,Perfume,4,34907,0,0.0,139628.0,Cash on Delivery,2025-06-28
+1857,156,Kiran,Mumbai,Fashion,Shoes,4,25798,10,10319.2,92872.8,Credit Card,2025-09-03
+1858,113,Divya,Hyderabad,Electronics,Mobile,4,25403,5,5080.6,96531.4,Credit Card,2025-02-26
+1859,138,Sneha,Delhi,Home,Chair,3,43341,20,26004.6,104018.4,Debit Card,2025-07-26
+1860,11,Rahul,Delhi,Electronics,Mobile,3,16721,5,2508.15,47654.85,Credit Card,2025-11-18
+1861,255,Anjali,Chennai,Fashion,Shirt,3,45396,20,27237.6,108950.4,Cash on Delivery,2025-10-18
+1862,175,Bala,Mumbai,Fashion,Jeans,1,48212,10,4821.2,43390.8,Cash on Delivery,2025-05-09
+1863,357,Vijay,Delhi,Fashion,Jacket,5,37241,20,37241.0,148964.0,Debit Card,2025-02-19
+1864,195,Divya,Delhi,Fashion,Jeans,3,3201,10,960.3,8642.7,Debit Card,2025-08-30
+1865,389,Kiran,Delhi,Home,Bedsheet,2,28434,20,11373.6,45494.4,UPI,2025-12-20
+1866,40,Rahul,Delhi,Fashion,Jeans,4,3075,5,615.0,11685.0,Cash on Delivery,2025-07-31
+1867,274,Rahul,Chennai,Sports,Yoga Mat,2,14665,5,1466.5,27863.5,Credit Card,2025-07-09
+1868,50,Bala,Bengaluru,Electronics,Smartwatch,1,18577,20,3715.4,14861.6,Cash on Delivery,2025-04-18
+1869,48,Sneha,Hyderabad,Sports,Cricket Bat,1,16604,20,3320.8,13283.2,Credit Card,2025-01-23
+1870,244,Vijay,Delhi,Fashion,Shirt,4,14379,15,8627.4,48888.6,Debit Card,2025-02-21
+1871,46,Anjali,Delhi,Fashion,Shoes,1,28190,10,2819.0,25371.0,Debit Card,2025-08-20
+1872,285,Arjun,Chennai,Electronics,Laptop,3,12818,5,1922.7,36531.3,Credit Card,2025-04-30
+1873,378,Bala,Pune,Fashion,Jeans,2,13152,5,1315.2,24988.8,Debit Card,2025-08-24
+1874,32,Divya,Hyderabad,Sports,Football,1,7925,5,396.25,7528.75,Debit Card,2025-11-18
+1875,388,Vijay,Pune,Beauty,Face Wash,1,10624,15,1593.6,9030.4,Cash on Delivery,2025-01-04
+1876,88,Sneha,Chennai,Sports,Football,4,7312,0,0.0,29248.0,Credit Card,2025-04-19
+1877,38,Arjun,Mumbai,Electronics,Smartwatch,2,46054,5,4605.4,87502.6,Debit Card,2025-09-24
+1878,366,Anjali,Pune,Sports,Gym Gloves,4,10515,20,8412.0,33648.0,Credit Card,2025-08-18
+1879,218,Arjun,Delhi,Beauty,Cream,3,17254,20,10352.4,41409.6,Credit Card,2025-01-11
+1880,101,Priya,Bengaluru,Beauty,Shampoo,1,38302,0,0.0,38302.0,Credit Card,2025-01-28
+1881,118,Anjali,Chennai,Sports,Yoga Mat,4,42775,20,34220.0,136880.0,Credit Card,2025-01-28
+1882,266,Arjun,Delhi,Fashion,Jeans,2,3526,20,1410.4,5641.6,UPI,2025-05-04
+1883,276,Anjali,Chennai,Home,Chair,3,17314,10,5194.2,46747.8,Credit Card,2025-04-02
+1884,23,Priya,Mumbai,Fashion,Jeans,2,45994,0,0.0,91988.0,Credit Card,2025-11-16
+1885,227,Rahul,Mumbai,Sports,Cricket Bat,3,30405,5,4560.75,86654.25,Debit Card,2025-06-22
+1886,16,Bala,Chennai,Electronics,Laptop,1,5681,10,568.1,5112.9,Credit Card,2025-11-23
+1887,300,Rahul,Chennai,Fashion,Jacket,1,28968,20,5793.6,23174.4,Debit Card,2025-01-30
+1888,404,Meena,Chennai,Fashion,Shoes,3,25041,0,0.0,75123.0,Debit Card,2025-05-30
+1889,134,Arjun,Chennai,Sports,Football,5,43987,20,43987.0,175948.0,Cash on Delivery,2025-05-28
+1890,252,Anjali,Chennai,Fashion,Jeans,3,33060,20,19836.0,79344.0,UPI,2025-06-10
+1891,195,Divya,Chennai,Sports,Yoga Mat,4,1920,0,0.0,7680.0,UPI,2025-01-02
+1892,339,Vijay,Hyderabad,Beauty,Cream,3,6012,10,1803.6,16232.4,Debit Card,2025-09-29
+1893,77,Priya,Mumbai,Sports,Cricket Bat,2,27264,5,2726.4,51801.6,Debit Card,2025-09-19
+1894,117,Sneha,Bengaluru,Electronics,Headphones,3,11356,20,6813.6,27254.4,Cash on Delivery,2025-01-22
+1895,283,Bala,Pune,Beauty,Perfume,4,13826,5,2765.2,52538.8,Cash on Delivery,2025-11-05
+1896,439,Meena,Delhi,Beauty,Cream,1,41120,20,8224.0,32896.0,Credit Card,2025-03-06
+1897,34,Bala,Bengaluru,Electronics,Laptop,4,16768,20,13414.4,53657.6,UPI,2025-10-12
+1898,469,Anjali,Pune,Electronics,Headphones,3,42390,5,6358.5,120811.5,Cash on Delivery,2025-09-13
+1899,451,Kiran,Delhi,Fashion,Jacket,2,34824,0,0.0,69648.0,Cash on Delivery,2025-05-18
+1900,125,Arjun,Pune,Electronics,Mobile,4,40771,10,16308.4,146775.6,Credit Card,2025-09-25
+1901,293,Vijay,Mumbai,Home,Table,1,16106,15,2415.9,13690.1,Credit Card,2025-07-08
+1902,370,Anjali,Mumbai,Fashion,Shirt,3,16705,0,0.0,50115.0,Cash on Delivery,2025-01-21
+1903,421,Priya,Bengaluru,Beauty,Face Wash,3,49371,10,14811.3,133301.7,Debit Card,2025-01-22
+1904,96,Priya,Hyderabad,Home,Lamp,5,44973,5,11243.25,213621.75,Debit Card,2025-04-09
+1905,492,Bala,Pune,Electronics,Smartwatch,4,20367,15,12220.2,69247.8,Debit Card,2025-05-29
+1906,263,Meena,Delhi,Sports,Cricket Bat,2,48092,0,0.0,96184.0,Debit Card,2025-05-04
+1907,285,Anjali,Delhi,Fashion,Shoes,3,47746,5,7161.9,136076.1,Cash on Delivery,2025-11-09
+1908,426,Bala,Pune,Home,Chair,3,45211,0,0.0,135633.0,Debit Card,2025-05-03
+1909,105,Kiran,Hyderabad,Home,Table,5,17089,20,17089.0,68356.0,Debit Card,2025-12-29
+1910,63,Priya,Pune,Fashion,Jeans,1,6102,0,0.0,6102.0,Cash on Delivery,2025-09-27
+1911,239,Rahul,Delhi,Electronics,Mobile,2,39083,0,0.0,78166.0,Credit Card,2025-09-10
+1912,111,Arjun,Mumbai,Home,Table,1,26850,0,0.0,26850.0,UPI,2025-02-12
+1913,471,Meena,Delhi,Beauty,Cream,4,6446,15,3867.6,21916.4,Cash on Delivery,2025-10-10
+1914,369,Anjali,Chennai,Electronics,Mobile,2,1941,0,0.0,3882.0,UPI,2025-06-21
+1915,399,Priya,Chennai,Sports,Football,5,34532,0,0.0,172660.0,Credit Card,2025-12-19
+1916,194,Sneha,Mumbai,Beauty,Cream,3,39264,0,0.0,117792.0,Cash on Delivery,2025-01-02
+1917,452,Meena,Pune,Fashion,Jacket,3,40160,10,12048.0,108432.0,Credit Card,2025-01-30
+1918,40,Vijay,Delhi,Electronics,Laptop,5,42096,20,42096.0,168384.0,Debit Card,2025-02-25
+1919,277,Vijay,Hyderabad,Fashion,Jacket,5,31483,10,15741.5,141673.5,UPI,2025-10-28
+1920,72,Priya,Hyderabad,Fashion,Jeans,2,39952,20,15980.8,63923.2,Credit Card,2025-02-07
+1921,123,Divya,Bengaluru,Home,Lamp,4,5229,0,0.0,20916.0,Debit Card,2025-01-19
+1922,357,Vijay,Hyderabad,Sports,Yoga Mat,1,24240,0,0.0,24240.0,Debit Card,2025-05-02
+1923,253,Priya,Mumbai,Beauty,Perfume,5,45661,0,0.0,228305.0,UPI,2025-03-07
+1924,219,Bala,Chennai,Fashion,Shirt,5,13515,10,6757.5,60817.5,Cash on Delivery,2025-07-23
+1925,453,Meena,Chennai,Electronics,Smartwatch,2,45086,15,13525.8,76646.2,UPI,2025-06-14
+1926,482,Kiran,Chennai,Fashion,Jeans,3,22517,10,6755.1,60795.9,UPI,2025-08-09
+1927,261,Anjali,Hyderabad,Beauty,Perfume,4,41250,15,24750.0,140250.0,Cash on Delivery,2025-10-15
+1928,330,Arjun,Delhi,Fashion,Shoes,3,49329,0,0.0,147987.0,UPI,2025-05-04
+1929,156,Anjali,Chennai,Sports,Yoga Mat,2,22653,10,4530.6,40775.4,Credit Card,2025-09-02
+1930,442,Anjali,Pune,Sports,Football,4,3222,5,644.4,12243.6,Credit Card,2025-11-27
+1931,192,Meena,Pune,Electronics,Laptop,1,43914,10,4391.4,39522.6,Cash on Delivery,2025-12-20
+1932,356,Bala,Delhi,Electronics,Headphones,5,38266,0,0.0,191330.0,Debit Card,2025-05-27
+1933,294,Arjun,Chennai,Beauty,Cream,5,11052,15,8289.0,46971.0,Cash on Delivery,2025-11-16
+1934,294,Priya,Pune,Home,Bedsheet,1,34423,10,3442.3,30980.7,Credit Card,2025-10-02
+1935,402,Sneha,Delhi,Beauty,Face Wash,2,21850,20,8740.0,34960.0,UPI,2025-05-31
+1936,11,Anjali,Bengaluru,Sports,Football,2,12676,0,0.0,25352.0,Credit Card,2025-04-25
+1937,151,Arjun,Mumbai,Beauty,Perfume,4,40977,0,0.0,163908.0,Cash on Delivery,2025-03-21
+1938,204,Rahul,Mumbai,Beauty,Perfume,4,11597,5,2319.4,44068.6,Debit Card,2025-10-15
+1939,483,Kiran,Delhi,Sports,Football,3,44118,20,26470.8,105883.2,Debit Card,2025-11-29
+1940,125,Anjali,Hyderabad,Sports,Cricket Bat,3,401,10,120.3,1082.7,Cash on Delivery,2025-12-06
+1941,61,Arjun,Pune,Sports,Yoga Mat,3,2162,20,1297.2,5188.8,Credit Card,2025-07-27
+1942,303,Sneha,Delhi,Fashion,Jacket,3,6327,20,3796.2,15184.8,Cash on Delivery,2025-10-21
+1943,194,Sneha,Mumbai,Electronics,Mobile,1,37017,15,5552.55,31464.45,Cash on Delivery,2025-02-20
+1944,345,Arjun,Hyderabad,Sports,Gym Gloves,5,22275,0,0.0,111375.0,Debit Card,2025-04-09
+1945,398,Vijay,Mumbai,Sports,Football,2,38709,10,7741.8,69676.2,Debit Card,2025-11-17
+1946,461,Bala,Chennai,Fashion,Jacket,2,264,0,0.0,528.0,Cash on Delivery,2025-11-04
+1947,201,Priya,Chennai,Electronics,Laptop,4,33223,5,6644.6,126247.4,UPI,2025-02-11
+1948,343,Kiran,Delhi,Home,Chair,1,4539,15,680.85,3858.15,UPI,2025-11-10
+1949,332,Vijay,Chennai,Home,Chair,3,3760,15,1692.0,9588.0,Cash on Delivery,2025-04-01
+1950,442,Anjali,Hyderabad,Sports,Yoga Mat,4,41289,5,8257.8,156898.2,UPI,2025-07-08
+1951,113,Vijay,Bengaluru,Electronics,Smartwatch,4,29212,20,23369.6,93478.4,Debit Card,2025-07-20
+1952,84,Bala,Pune,Beauty,Face Wash,4,27177,5,5435.4,103272.6,Credit Card,2025-06-26
+1953,10,Anjali,Chennai,Beauty,Shampoo,4,3325,5,665.0,12635.0,UPI,2025-05-15
+1954,12,Priya,Delhi,Sports,Gym Gloves,1,12997,5,649.85,12347.15,Credit Card,2025-08-21
+1955,119,Rahul,Hyderabad,Home,Lamp,2,13478,10,2695.6,24260.4,Cash on Delivery,2025-02-25
+1956,240,Anjali,Chennai,Beauty,Perfume,2,10965,0,0.0,21930.0,UPI,2025-11-05
+1957,84,Bala,Mumbai,Electronics,Mobile,4,15795,20,12636.0,50544.0,Debit Card,2025-03-09
+1958,240,Divya,Delhi,Sports,Gym Gloves,4,8147,5,1629.4,30958.6,Credit Card,2025-08-18
+1959,39,Anjali,Bengaluru,Home,Lamp,5,3423,5,855.75,16259.25,Debit Card,2025-01-25
+1960,73,Priya,Bengaluru,Sports,Cricket Bat,1,28456,10,2845.6,25610.4,Debit Card,2025-01-28
+1961,122,Divya,Hyderabad,Home,Chair,4,31028,20,24822.4,99289.6,UPI,2025-03-14
+1962,464,Divya,Pune,Beauty,Face Wash,2,5126,0,0.0,10252.0,Credit Card,2025-11-24
+1963,48,Divya,Delhi,Sports,Football,1,41374,5,2068.7,39305.3,Debit Card,2025-09-23
+1964,477,Priya,Hyderabad,Sports,Gym Gloves,4,48121,20,38496.8,153987.2,Cash on Delivery,2025-04-30
+1965,389,Priya,Hyderabad,Sports,Football,1,33970,5,1698.5,32271.5,Debit Card,2025-07-29
+1966,15,Sneha,Hyderabad,Sports,Yoga Mat,1,32497,20,6499.4,25997.6,Cash on Delivery,2025-07-26
+1967,349,Rahul,Mumbai,Beauty,Perfume,4,32736,5,6547.2,124396.8,Cash on Delivery,2025-09-23
+1968,400,Arjun,Chennai,Home,Chair,4,35630,5,7126.0,135394.0,UPI,2025-12-04
+1969,431,Arjun,Hyderabad,Fashion,Shoes,3,44363,5,6654.45,126434.55,UPI,2025-07-21
+1970,348,Sneha,Chennai,Home,Bedsheet,1,45206,10,4520.6,40685.4,Cash on Delivery,2025-10-19
+1971,77,Rahul,Delhi,Fashion,Shirt,5,9292,10,4646.0,41814.0,Cash on Delivery,2025-08-22
+1972,387,Meena,Chennai,Sports,Gym Gloves,2,28377,20,11350.8,45403.2,Debit Card,2025-10-07
+1973,445,Bala,Hyderabad,Fashion,Shirt,3,2422,20,1453.2,5812.8,Credit Card,2025-12-06
+1974,431,Anjali,Mumbai,Sports,Gym Gloves,5,19327,5,4831.75,91803.25,Debit Card,2025-11-07
+1975,173,Meena,Delhi,Sports,Cricket Bat,1,18783,10,1878.3,16904.7,Cash on Delivery,2025-11-17
+1976,280,Anjali,Mumbai,Electronics,Smartwatch,1,23592,5,1179.6,22412.4,Credit Card,2025-10-06
+1977,206,Divya,Mumbai,Beauty,Face Wash,5,43239,5,10809.75,205385.25,UPI,2025-11-12
+1978,232,Vijay,Mumbai,Electronics,Laptop,4,32633,20,26106.4,104425.6,Cash on Delivery,2025-07-16
+1979,278,Arjun,Delhi,Sports,Yoga Mat,5,32786,5,8196.5,155733.5,Credit Card,2025-06-13
+1980,265,Meena,Hyderabad,Beauty,Perfume,5,21057,20,21057.0,84228.0,UPI,2025-07-24
+1981,330,Arjun,Pune,Fashion,Shoes,1,45780,10,4578.0,41202.0,UPI,2025-12-06
+1982,459,Sneha,Mumbai,Beauty,Cream,4,37502,0,0.0,150008.0,UPI,2025-12-11
+1983,64,Arjun,Bengaluru,Sports,Football,3,24745,10,7423.5,66811.5,Debit Card,2025-04-04
+1984,479,Anjali,Mumbai,Beauty,Shampoo,2,9398,10,1879.6,16916.4,Debit Card,2025-04-06
+1985,327,Kiran,Pune,Fashion,Shoes,4,14761,5,2952.2,56091.8,UPI,2025-06-24
+1986,208,Arjun,Bengaluru,Electronics,Headphones,2,35133,10,7026.6,63239.4,Cash on Delivery,2025-04-02
+1987,468,Sneha,Mumbai,Fashion,Jeans,4,38808,5,7761.6,147470.4,Credit Card,2025-06-25
+1988,272,Meena,Pune,Home,Chair,2,33261,0,0.0,66522.0,Cash on Delivery,2025-07-09
+1989,188,Bala,Pune,Beauty,Cream,4,36813,10,14725.2,132526.8,UPI,2025-11-09
+1990,165,Divya,Pune,Home,Lamp,2,698,5,69.8,1326.2,Debit Card,2025-11-18
+1991,320,Rahul,Pune,Sports,Cricket Bat,1,31737,20,6347.4,25389.6,Cash on Delivery,2025-03-26
+1992,25,Kiran,Delhi,Home,Table,3,2670,0,0.0,8010.0,Debit Card,2025-04-18
+1993,202,Vijay,Chennai,Home,Lamp,4,7246,10,2898.4,26085.6,Debit Card,2025-04-14
+1994,55,Kiran,Pune,Fashion,Shoes,5,14255,15,10691.25,60583.75,Cash on Delivery,2025-09-26
+1995,50,Kiran,Mumbai,Beauty,Cream,1,1252,20,250.4,1001.6,Debit Card,2025-03-18
+1996,357,Rahul,Bengaluru,Electronics,Laptop,3,11821,15,5319.45,30143.55,Cash on Delivery,2025-11-12
+1997,271,Rahul,Pune,Sports,Yoga Mat,5,4141,20,4141.0,16564.0,Credit Card,2025-09-02
+1998,4,Vijay,Bengaluru,Fashion,Jeans,5,34723,20,34723.0,138892.0,Debit Card,2025-07-25
+1999,84,Arjun,Bengaluru,Sports,Yoga Mat,4,4025,10,1610.0,14490.0,Cash on Delivery,2025-08-19
+2000,276,Divya,Bengaluru,Home,Table,2,32490,10,6498.0,58482.0,Debit Card,2025-12-09
